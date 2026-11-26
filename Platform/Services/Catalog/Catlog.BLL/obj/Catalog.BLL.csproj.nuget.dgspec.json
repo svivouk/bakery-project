@@ -55,11 +55,11 @@
           "dependencies": {
             "Aspire.RabbitMQ.Client": {
               "target": "Package",
-              "version": "[13.6.4, )"
+              "version": "[13.6.5, )"
             },
             "Microsoft.Extensions.Hosting.Abstractions": {
               "target": "Package",
-              "version": "[10.*, )"
+              "version": "[10.0.15, )"
             }
           },
           "imports": [

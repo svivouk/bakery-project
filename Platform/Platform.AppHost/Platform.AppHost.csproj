@@ -8,6 +8,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\Platform.IdentityServer\Platform.IdentityServer.csproj" />
     <ProjectReference Include="..\Services\Orders\Orders.Api\Orders.Api.csproj" />
     <ProjectReference Include="..\Services\Catalog\Catlog.API\Catalog.API.csproj" />
     <ProjectReference Include="..\Services\Reviews\Reviews.WebApi\Reviews.WebApi.csproj" />

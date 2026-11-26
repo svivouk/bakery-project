@@ -55,11 +55,11 @@
           "dependencies": {
             "Aspire.RabbitMQ.Client": {
               "target": "Package",
-              "version": "[13.6.4, )"
+              "version": "[13.6.5, )"
             },
             "Microsoft.Extensions.Hosting.Abstractions": {
               "target": "Package",
-              "version": "[10.*, )"
+              "version": "[10.0.15, )"
             }
           },
           "imports": [
@@ -407,11 +407,11 @@
           "dependencies": {
             "Microsoft.Extensions.Http.Resilience": {
               "target": "Package",
-              "version": "[10.10.0, )"
+              "version": "[11.0.1, )"
             },
             "Microsoft.Extensions.ServiceDiscovery": {
               "target": "Package",
-              "version": "[10.10.0, )"
+              "version": "[11.0.1, )"
             },
             "MongoDB.Driver.Core.Extensions.DiagnosticSources": {
               "target": "Package",
@@ -419,27 +419,27 @@
             },
             "OpenTelemetry.Exporter.OpenTelemetryProtocol": {
               "target": "Package",
-              "version": "[1.20.1, )"
+              "version": "[1.21.0, )"
             },
             "OpenTelemetry.Extensions.Hosting": {
               "target": "Package",
-              "version": "[1.20.1, )"
+              "version": "[1.21.0, )"
             },
             "OpenTelemetry.Instrumentation.AspNetCore": {
               "target": "Package",
-              "version": "[1.17.0, )"
+              "version": "[1.21.0, )"
             },
             "OpenTelemetry.Instrumentation.Http": {
               "target": "Package",
-              "version": "[1.17.0, )"
+              "version": "[1.21.0, )"
             },
             "OpenTelemetry.Instrumentation.Runtime": {
               "target": "Package",
-              "version": "[1.17.0, )"
+              "version": "[1.21.0, )"
             },
             "OpenTelemetry.Instrumentation.SqlClient": {
               "target": "Package",
-              "version": "[1.20.2, )"
+              "version": "[1.21.0, )"
             },
             "Serilog.AspNetCore": {
               "target": "Package",
@@ -950,7 +950,7 @@
           "dependencies": {
             "AutoMapper": {
               "target": "Package",
-              "version": "[16.2.0, )"
+              "version": "[17.0.0, )"
             },
             "FluentValidation": {
               "target": "Package",
@@ -962,19 +962,19 @@
             },
             "MediatR": {
               "target": "Package",
-              "version": "[14.2.0, )"
+              "version": "[15.0.0, )"
             },
             "Microsoft.Extensions.Caching.Abstractions": {
               "target": "Package",
-              "version": "[10.0.14, )"
+              "version": "[11.0.0, )"
             },
             "Microsoft.Extensions.Configuration": {
               "target": "Package",
-              "version": "[10.0.14, )"
+              "version": "[11.0.0, )"
             },
             "Microsoft.Extensions.Configuration.Binder": {
               "target": "Package",
-              "version": "[10.0.14, )"
+              "version": "[11.0.0, )"
             }
           },
           "imports": [
@@ -1322,7 +1322,7 @@
           "dependencies": {
             "MongoDB.Bson": {
               "target": "Package",
-              "version": "[3.13.0, )"
+              "version": "[3.14.1, )"
             }
           },
           "imports": [
@@ -1677,19 +1677,19 @@
           "dependencies": {
             "Microsoft.Extensions.Hosting": {
               "target": "Package",
-              "version": "[10.0.12, )"
+              "version": "[11.0.0, )"
             },
             "Microsoft.Extensions.Options.ConfigurationExtensions": {
               "target": "Package",
-              "version": "[10.0.14, )"
+              "version": "[11.0.0, )"
             },
             "MongoDB.Bson": {
               "target": "Package",
-              "version": "[3.13.0, )"
+              "version": "[3.14.1, )"
             },
             "MongoDB.Driver": {
               "target": "Package",
-              "version": "[3.13.0, )"
+              "version": "[3.14.1, )"
             },
             "MongoDB.Driver.Core.Extensions.DiagnosticSources": {
               "target": "Package",
@@ -2070,7 +2070,7 @@
             },
             "Aspire.StackExchange.Redis.DistributedCaching": {
               "target": "Package",
-              "version": "[13.6.4, )"
+              "version": "[17.0.0, )"
             },
             "Grpc.AspNetCore": {
               "target": "Package",
@@ -2080,21 +2080,13 @@
               "target": "Package",
               "version": "[2.85.0, )"
             },
-            "Microsoft.AspNetCore.OpenApi": {
-              "target": "Package",
-              "version": "[10.0.12, )"
-            },
             "Microsoft.Extensions.Caching.Memory": {
               "target": "Package",
-              "version": "[10.0.14, )"
+              "version": "[10.0.15, )"
             },
             "Swashbuckle.AspNetCore": {
               "target": "Package",
-              "version": "[10.3.1, )"
-            },
-            "Swashbuckle.AspNetCore.Swagger": {
-              "target": "Package",
-              "version": "[10.3.1, )"
+              "version": "[11.0.1, )"
             }
           },
           "imports": [

@@ -21,7 +21,9 @@ C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Catalog\Catlog.BLL\bin\Debug\net10.0\Catalog.BLL.pdb
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Catalog\Catlog.BLL\bin\Debug\net10.0\Catalog.DAL.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Catalog\Catlog.BLL\bin\Debug\net10.0\Catalog.Domain.dll
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Catalog\Catlog.BLL\bin\Debug\net10.0\Platform.EventBus.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Catalog\Catlog.BLL\bin\Debug\net10.0\Catalog.DAL.pdb
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Catalog\Catlog.BLL\bin\Debug\net10.0\Platform.EventBus.pdb
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Catalog\Catlog.BLL\bin\Debug\net10.0\Catalog.Domain.pdb
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Catalog\Catlog.BLL\obj\Debug\net10.0\Catalog.BLL.csproj.AssemblyReference.cache
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Catalog\Catlog.BLL\obj\Debug\net10.0\Catalog.BLL.GeneratedMSBuildEditorConfig.editorconfig
@@ -34,5 +36,3 @@ C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Catalog\Catlog.BLL\obj\Debug\net10.0\refint\Catalog.BLL.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Catalog\Catlog.BLL\obj\Debug\net10.0\Catalog.BLL.pdb
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Catalog\Catlog.BLL\obj\Debug\net10.0\ref\Catalog.BLL.dll
-C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Catalog\Catlog.BLL\bin\Debug\net10.0\Platform.EventBus.dll
-C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Catalog\Catlog.BLL\bin\Debug\net10.0\Platform.EventBus.pdb

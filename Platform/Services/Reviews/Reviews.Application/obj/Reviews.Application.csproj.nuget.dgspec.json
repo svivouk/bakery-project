@@ -59,7 +59,7 @@
           "dependencies": {
             "AutoMapper": {
               "target": "Package",
-              "version": "[16.2.0, )"
+              "version": "[17.0.0, )"
             },
             "FluentValidation": {
               "target": "Package",
@@ -71,19 +71,19 @@
             },
             "MediatR": {
               "target": "Package",
-              "version": "[14.2.0, )"
+              "version": "[15.0.0, )"
             },
             "Microsoft.Extensions.Caching.Abstractions": {
               "target": "Package",
-              "version": "[10.0.14, )"
+              "version": "[11.0.0, )"
             },
             "Microsoft.Extensions.Configuration": {
               "target": "Package",
-              "version": "[10.0.14, )"
+              "version": "[11.0.0, )"
             },
             "Microsoft.Extensions.Configuration.Binder": {
               "target": "Package",
-              "version": "[10.0.14, )"
+              "version": "[11.0.0, )"
             }
           },
           "imports": [
@@ -431,7 +431,7 @@
           "dependencies": {
             "MongoDB.Bson": {
               "target": "Package",
-              "version": "[3.13.0, )"
+              "version": "[3.14.1, )"
             }
           },
           "imports": [

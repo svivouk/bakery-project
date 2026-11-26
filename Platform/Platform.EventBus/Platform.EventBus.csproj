@@ -7,8 +7,9 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Aspire.RabbitMQ.Client" Version="13.6.4" />
-	  <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" Version="10.*" />
+
+	  <PackageReference Include="Aspire.RabbitMQ.Client" Version="13.6.5" />
+	  <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" Version="10.0.15" />
   </ItemGroup>
 
 </Project>

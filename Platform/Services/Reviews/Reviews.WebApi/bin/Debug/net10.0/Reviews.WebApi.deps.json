@@ -11,16 +11,14 @@
           "AspNetCore.HealthChecks.MongoDb": "9.0.0",
           "AspNetCore.HealthChecks.Redis": "9.0.0",
           "Aspire.RabbitMQ.Client": "13.6.5",
-          "Aspire.StackExchange.Redis.DistributedCaching": "13.6.4",
+          "Aspire.StackExchange.Redis.DistributedCaching": "17.0.0",
           "Grpc.AspNetCore": "2.85.0",
           "Grpc.AspNetCore.HealthChecks": "2.85.0",
-          "Microsoft.AspNetCore.OpenApi": "10.0.12",
           "Platform.EventBus": "1.0.0",
           "Platform.ServiceDefaults": "1.0.0",
           "Reviews.Application": "1.0.0",
           "Reviews.Infrastructure": "1.0.0",
-          "Swashbuckle.AspNetCore": "10.3.1",
-          "Swashbuckle.AspNetCore.Swagger": "10.3.1"
+          "Swashbuckle.AspNetCore": "11.0.1"
         },
         "runtime": {
           "Reviews.WebApi.dll": {}
@@ -29,8 +27,8 @@
       "Aspire.RabbitMQ.Client/13.6.5": {
         "dependencies": {
           "AspNetCore.HealthChecks.Rabbitmq": "9.0.0",
-          "Microsoft.Extensions.DependencyInjection.AutoActivation": "10.10.0",
-          "OpenTelemetry.Extensions.Hosting": "1.20.1",
+          "Microsoft.Extensions.DependencyInjection.AutoActivation": "11.0.1",
+          "OpenTelemetry.Extensions.Hosting": "1.21.0",
           "Polly.Core": "8.7.0",
           "RabbitMQ.Client": "7.2.2"
         },
@@ -42,43 +40,43 @@
           }
         }
       },
-      "Aspire.StackExchange.Redis/13.6.4": {
+      "Aspire.StackExchange.Redis/17.0.0": {
         "dependencies": {
           "AspNetCore.HealthChecks.Redis": "9.0.0",
-          "Microsoft.Extensions.DependencyInjection.AutoActivation": "10.10.0",
-          "OpenTelemetry.Extensions.Hosting": "1.20.1",
+          "Microsoft.Extensions.DependencyInjection.AutoActivation": "11.0.1",
+          "OpenTelemetry.Extensions.Hosting": "1.21.0",
           "StackExchange.Redis": "2.13.17",
-          "System.IO.Hashing": "10.0.12"
+          "System.IO.Hashing": "10.0.15"
         },
         "runtime": {
           "lib/net10.0/Aspire.StackExchange.Redis.dll": {
-            "assemblyVersion": "13.6.4.0",
-            "fileVersion": "13.600.426.52311",
+            "assemblyVersion": "17.0.0.0",
+            "fileVersion": "17.0.26.56705",
             "localPath": "Aspire.StackExchange.Redis.dll"
           }
         }
       },
-      "Aspire.StackExchange.Redis.DistributedCaching/13.6.4": {
+      "Aspire.StackExchange.Redis.DistributedCaching/17.0.0": {
         "dependencies": {
           "AspNetCore.HealthChecks.Redis": "9.0.0",
-          "Aspire.StackExchange.Redis": "13.6.4",
-          "Microsoft.Extensions.Caching.StackExchangeRedis": "10.0.12",
-          "Microsoft.Extensions.DependencyInjection.AutoActivation": "10.10.0",
-          "OpenTelemetry.Extensions.Hosting": "1.20.1",
+          "Aspire.StackExchange.Redis": "17.0.0",
+          "Microsoft.Extensions.Caching.StackExchangeRedis": "10.0.15",
+          "Microsoft.Extensions.DependencyInjection.AutoActivation": "11.0.1",
+          "OpenTelemetry.Extensions.Hosting": "1.21.0",
           "StackExchange.Redis": "2.13.17",
-          "System.IO.Hashing": "10.0.12"
+          "System.IO.Hashing": "10.0.15"
         },
         "runtime": {
           "lib/net10.0/Aspire.StackExchange.Redis.DistributedCaching.dll": {
-            "assemblyVersion": "13.6.4.0",
-            "fileVersion": "13.600.426.52311",
+            "assemblyVersion": "17.0.0.0",
+            "fileVersion": "17.0.26.56705",
             "localPath": "Aspire.StackExchange.Redis.DistributedCaching.dll"
           }
         }
       },
       "AspNetCore.HealthChecks.MongoDb/9.0.0": {
         "dependencies": {
-          "MongoDB.Driver": "3.13.0"
+          "MongoDB.Driver": "3.14.1"
         },
         "runtime": {
           "lib/net8.0/HealthChecks.MongoDb.dll": {
@@ -112,14 +110,14 @@
           }
         }
       },
-      "AutoMapper/16.2.0": {
+      "AutoMapper/17.0.0": {
         "dependencies": {
           "Microsoft.IdentityModel.JsonWebTokens": "8.14.0"
         },
         "runtime": {
           "lib/net10.0/AutoMapper.dll": {
-            "assemblyVersion": "16.0.0.0",
-            "fileVersion": "16.2.0.0",
+            "assemblyVersion": "17.0.0.0",
+            "fileVersion": "17.0.0.0",
             "localPath": "AutoMapper.dll"
           }
         }
@@ -265,15 +263,15 @@
           }
         }
       },
-      "MediatR/14.2.0": {
+      "MediatR/15.0.0": {
         "dependencies": {
           "MediatR.Contracts": "2.0.1",
           "Microsoft.IdentityModel.JsonWebTokens": "8.14.0"
         },
         "runtime": {
           "lib/net10.0/MediatR.dll": {
-            "assemblyVersion": "14.0.0.0",
-            "fileVersion": "14.2.0.0",
+            "assemblyVersion": "15.0.0.0",
+            "fileVersion": "15.0.0.0",
             "localPath": "MediatR.dll"
           }
         }
@@ -287,53 +285,197 @@
           }
         }
       },
-      "Microsoft.AspNetCore.OpenApi/10.0.12": {
-        "dependencies": {
-          "Microsoft.OpenApi": "2.12.0"
-        },
-        "runtime": {
-          "lib/net10.0/Microsoft.AspNetCore.OpenApi.dll": {
-            "assemblyVersion": "10.0.12.0",
-            "fileVersion": "10.0.1226.42308",
-            "localPath": "Microsoft.AspNetCore.OpenApi.dll"
-          }
-        }
-      },
-      "Microsoft.Extensions.AmbientMetadata.Application/10.10.0": {
+      "Microsoft.Extensions.AmbientMetadata.Application/11.0.1": {
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.AmbientMetadata.Application.dll": {
-            "assemblyVersion": "10.10.0.0",
-            "fileVersion": "10.1000.26.45902",
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57002",
             "localPath": "Microsoft.Extensions.AmbientMetadata.Application.dll"
           }
         }
       },
-      "Microsoft.Extensions.Caching.StackExchangeRedis/10.0.12": {
+      "Microsoft.Extensions.Caching.Abstractions/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Primitives": "11.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Caching.Abstractions.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Caching.Abstractions.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Caching.StackExchangeRedis/10.0.15": {
         "dependencies": {
           "StackExchange.Redis": "2.13.17"
         },
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.Caching.StackExchangeRedis.dll": {
-            "assemblyVersion": "10.0.12.0",
-            "fileVersion": "10.0.1226.42308",
+            "assemblyVersion": "10.0.15.0",
+            "fileVersion": "10.0.1526.53008",
             "localPath": "Microsoft.Extensions.Caching.StackExchangeRedis.dll"
           }
         }
       },
-      "Microsoft.Extensions.Compliance.Abstractions/10.10.0": {
+      "Microsoft.Extensions.Compliance.Abstractions/11.0.1": {
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.Compliance.Abstractions.dll": {
-            "assemblyVersion": "10.10.0.0",
-            "fileVersion": "10.1000.26.45902",
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57002",
             "localPath": "Microsoft.Extensions.Compliance.Abstractions.dll"
           }
         }
       },
-      "Microsoft.Extensions.DependencyInjection.AutoActivation/10.10.0": {
+      "Microsoft.Extensions.Compliance.Redaction/11.0.1": {
+        "dependencies": {
+          "Microsoft.Extensions.Compliance.Abstractions": "11.0.1"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Compliance.Redaction.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57002",
+            "localPath": "Microsoft.Extensions.Compliance.Redaction.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration.Abstractions": "11.0.0",
+          "Microsoft.Extensions.Primitives": "11.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Configuration.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Configuration.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration.Abstractions/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Primitives": "11.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Configuration.Abstractions.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Configuration.Abstractions.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration.Binder/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "11.0.0",
+          "Microsoft.Extensions.Configuration.Abstractions": "11.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Configuration.Binder.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Configuration.Binder.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration.CommandLine/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "11.0.0",
+          "Microsoft.Extensions.Configuration.Abstractions": "11.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Configuration.CommandLine.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Configuration.CommandLine.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration.EnvironmentVariables/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "11.0.0",
+          "Microsoft.Extensions.Configuration.Abstractions": "11.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Configuration.EnvironmentVariables.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Configuration.EnvironmentVariables.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration.FileExtensions/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "11.0.0",
+          "Microsoft.Extensions.Configuration.Abstractions": "11.0.0",
+          "Microsoft.Extensions.FileProviders.Abstractions": "11.0.0",
+          "Microsoft.Extensions.FileProviders.Physical": "11.0.0",
+          "Microsoft.Extensions.Primitives": "11.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Configuration.FileExtensions.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Configuration.FileExtensions.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration.Json/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "11.0.0",
+          "Microsoft.Extensions.Configuration.Abstractions": "11.0.0",
+          "Microsoft.Extensions.Configuration.FileExtensions": "11.0.0",
+          "Microsoft.Extensions.FileProviders.Abstractions": "11.0.0",
+          "System.Text.Json": "11.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Configuration.Json.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Configuration.Json.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration.UserSecrets/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration.Abstractions": "11.0.0",
+          "Microsoft.Extensions.Configuration.Json": "11.0.0",
+          "Microsoft.Extensions.FileProviders.Abstractions": "11.0.0",
+          "Microsoft.Extensions.FileProviders.Physical": "11.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Configuration.UserSecrets.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Configuration.UserSecrets.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "11.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.DependencyInjection.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.DependencyInjection.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection.Abstractions/11.0.0": {
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.DependencyInjection.Abstractions.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection.AutoActivation/11.0.1": {
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.DependencyInjection.AutoActivation.dll": {
-            "assemblyVersion": "10.10.0.0",
-            "fileVersion": "10.1000.26.45902",
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57002",
             "localPath": "Microsoft.Extensions.DependencyInjection.AutoActivation.dll"
           }
         }
@@ -347,98 +489,360 @@
           }
         }
       },
-      "Microsoft.Extensions.Diagnostics.ExceptionSummarization/10.10.0": {
+      "Microsoft.Extensions.Diagnostics/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "11.0.0",
+          "Microsoft.Extensions.Diagnostics.Abstractions": "11.0.0",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "11.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Diagnostics.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Diagnostics.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Diagnostics.Abstractions/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "11.0.0",
+          "Microsoft.Extensions.Options": "11.0.0",
+          "System.Diagnostics.DiagnosticSource": "11.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Diagnostics.Abstractions.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Diagnostics.Abstractions.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Diagnostics.ExceptionSummarization/11.0.1": {
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.Diagnostics.ExceptionSummarization.dll": {
-            "assemblyVersion": "10.10.0.0",
-            "fileVersion": "10.1000.26.45902",
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57002",
             "localPath": "Microsoft.Extensions.Diagnostics.ExceptionSummarization.dll"
           }
         }
       },
-      "Microsoft.Extensions.Http.Diagnostics/10.10.0": {
+      "Microsoft.Extensions.FileProviders.Abstractions/11.0.0": {
         "dependencies": {
-          "Microsoft.Extensions.Telemetry": "10.10.0"
+          "Microsoft.Extensions.Primitives": "11.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.FileProviders.Abstractions.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.FileProviders.Abstractions.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.FileProviders.Physical/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.FileProviders.Abstractions": "11.0.0",
+          "Microsoft.Extensions.FileSystemGlobbing": "11.0.0",
+          "Microsoft.Extensions.Primitives": "11.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.FileProviders.Physical.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.FileProviders.Physical.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.FileSystemGlobbing/11.0.0": {
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.FileSystemGlobbing.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.FileSystemGlobbing.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Hosting/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "11.0.0",
+          "Microsoft.Extensions.Configuration.Abstractions": "11.0.0",
+          "Microsoft.Extensions.Configuration.Binder": "11.0.0",
+          "Microsoft.Extensions.Configuration.CommandLine": "11.0.0",
+          "Microsoft.Extensions.Configuration.EnvironmentVariables": "11.0.0",
+          "Microsoft.Extensions.Configuration.FileExtensions": "11.0.0",
+          "Microsoft.Extensions.Configuration.Json": "11.0.0",
+          "Microsoft.Extensions.Configuration.UserSecrets": "11.0.0",
+          "Microsoft.Extensions.DependencyInjection": "11.0.0",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "11.0.0",
+          "Microsoft.Extensions.Diagnostics": "11.0.0",
+          "Microsoft.Extensions.FileProviders.Abstractions": "11.0.0",
+          "Microsoft.Extensions.FileProviders.Physical": "11.0.0",
+          "Microsoft.Extensions.Hosting.Abstractions": "11.0.0",
+          "Microsoft.Extensions.Logging": "11.0.0",
+          "Microsoft.Extensions.Logging.Abstractions": "11.0.0",
+          "Microsoft.Extensions.Logging.Configuration": "11.0.0",
+          "Microsoft.Extensions.Logging.Console": "11.0.0",
+          "Microsoft.Extensions.Logging.Debug": "11.0.0",
+          "Microsoft.Extensions.Logging.EventLog": "11.0.0",
+          "Microsoft.Extensions.Logging.EventSource": "11.0.0",
+          "Microsoft.Extensions.Options": "11.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Hosting.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Hosting.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Hosting.Abstractions/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration.Abstractions": "11.0.0",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "11.0.0",
+          "Microsoft.Extensions.Diagnostics.Abstractions": "11.0.0",
+          "Microsoft.Extensions.FileProviders.Abstractions": "11.0.0",
+          "Microsoft.Extensions.Logging.Abstractions": "11.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Hosting.Abstractions.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Hosting.Abstractions.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Http.Diagnostics/11.0.1": {
+        "dependencies": {
+          "Microsoft.Extensions.Compliance.Redaction": "11.0.1",
+          "Microsoft.Extensions.Telemetry": "11.0.1"
         },
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.Http.Diagnostics.dll": {
-            "assemblyVersion": "10.10.0.0",
-            "fileVersion": "10.1000.26.45902",
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57002",
             "localPath": "Microsoft.Extensions.Http.Diagnostics.dll"
           }
         }
       },
-      "Microsoft.Extensions.Http.Resilience/10.10.0": {
+      "Microsoft.Extensions.Http.Resilience/11.0.1": {
         "dependencies": {
-          "Microsoft.Extensions.Http.Diagnostics": "10.10.0",
-          "Microsoft.Extensions.Resilience": "10.10.0"
+          "Microsoft.Extensions.Http.Diagnostics": "11.0.1",
+          "Microsoft.Extensions.Resilience": "11.0.1"
         },
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.Http.Resilience.dll": {
-            "assemblyVersion": "10.10.0.0",
-            "fileVersion": "10.1000.26.45902",
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57002",
             "localPath": "Microsoft.Extensions.Http.Resilience.dll"
           }
         }
       },
-      "Microsoft.Extensions.Resilience/10.10.0": {
+      "Microsoft.Extensions.Logging/11.0.0": {
         "dependencies": {
-          "Microsoft.Extensions.Diagnostics.ExceptionSummarization": "10.10.0",
-          "Microsoft.Extensions.Telemetry.Abstractions": "10.10.0",
+          "Microsoft.Extensions.DependencyInjection": "11.0.0",
+          "Microsoft.Extensions.Logging.Abstractions": "11.0.0",
+          "Microsoft.Extensions.Options": "11.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Logging.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Logging.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Logging.Abstractions/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "11.0.0",
+          "System.Diagnostics.DiagnosticSource": "11.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Logging.Abstractions.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Logging.Abstractions.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Logging.Configuration/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "11.0.0",
+          "Microsoft.Extensions.Configuration.Abstractions": "11.0.0",
+          "Microsoft.Extensions.Configuration.Binder": "11.0.0",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "11.0.0",
+          "Microsoft.Extensions.Logging": "11.0.0",
+          "Microsoft.Extensions.Logging.Abstractions": "11.0.0",
+          "Microsoft.Extensions.Options": "11.0.0",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "11.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Logging.Configuration.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Logging.Configuration.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Logging.Console/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "11.0.0",
+          "Microsoft.Extensions.Logging": "11.0.0",
+          "Microsoft.Extensions.Logging.Abstractions": "11.0.0",
+          "Microsoft.Extensions.Logging.Configuration": "11.0.0",
+          "Microsoft.Extensions.Options": "11.0.0",
+          "System.Text.Json": "11.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Logging.Console.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Logging.Console.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Logging.Debug/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "11.0.0",
+          "Microsoft.Extensions.Logging": "11.0.0",
+          "Microsoft.Extensions.Logging.Abstractions": "11.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Logging.Debug.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Logging.Debug.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Logging.EventLog/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "11.0.0",
+          "Microsoft.Extensions.Logging": "11.0.0",
+          "Microsoft.Extensions.Logging.Abstractions": "11.0.0",
+          "Microsoft.Extensions.Logging.Configuration": "11.0.0",
+          "Microsoft.Extensions.Options": "11.0.0",
+          "System.Diagnostics.EventLog": "11.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Logging.EventLog.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Logging.EventLog.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Logging.EventSource/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "11.0.0",
+          "Microsoft.Extensions.Logging": "11.0.0",
+          "Microsoft.Extensions.Logging.Abstractions": "11.0.0",
+          "Microsoft.Extensions.Options": "11.0.0",
+          "Microsoft.Extensions.Primitives": "11.0.0",
+          "System.Text.Json": "11.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Logging.EventSource.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Logging.EventSource.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Options/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "11.0.0",
+          "Microsoft.Extensions.Primitives": "11.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Options.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Options.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Options.ConfigurationExtensions/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration.Abstractions": "11.0.0",
+          "Microsoft.Extensions.Configuration.Binder": "11.0.0",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "11.0.0",
+          "Microsoft.Extensions.Options": "11.0.0",
+          "Microsoft.Extensions.Primitives": "11.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Options.ConfigurationExtensions.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Options.ConfigurationExtensions.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Primitives/11.0.0": {
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Primitives.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Primitives.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Resilience/11.0.1": {
+        "dependencies": {
+          "Microsoft.Extensions.Diagnostics.ExceptionSummarization": "11.0.1",
+          "Microsoft.Extensions.Telemetry.Abstractions": "11.0.1",
           "Polly.Extensions": "8.4.2",
           "Polly.RateLimiting": "8.4.2"
         },
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.Resilience.dll": {
-            "assemblyVersion": "10.10.0.0",
-            "fileVersion": "10.1000.26.45902",
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57002",
             "localPath": "Microsoft.Extensions.Resilience.dll"
           }
         }
       },
-      "Microsoft.Extensions.ServiceDiscovery/10.10.0": {
+      "Microsoft.Extensions.ServiceDiscovery/11.0.1": {
         "dependencies": {
-          "Microsoft.Extensions.ServiceDiscovery.Abstractions": "10.10.0"
+          "Microsoft.Extensions.ServiceDiscovery.Abstractions": "11.0.1"
         },
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.ServiceDiscovery.dll": {
-            "assemblyVersion": "10.10.0.0",
-            "fileVersion": "10.1000.26.45902",
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57002",
             "localPath": "Microsoft.Extensions.ServiceDiscovery.dll"
           }
         }
       },
-      "Microsoft.Extensions.ServiceDiscovery.Abstractions/10.10.0": {
+      "Microsoft.Extensions.ServiceDiscovery.Abstractions/11.0.1": {
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.ServiceDiscovery.Abstractions.dll": {
-            "assemblyVersion": "10.10.0.0",
-            "fileVersion": "10.1000.26.45902",
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57002",
             "localPath": "Microsoft.Extensions.ServiceDiscovery.Abstractions.dll"
           }
         }
       },
-      "Microsoft.Extensions.Telemetry/10.10.0": {
+      "Microsoft.Extensions.Telemetry/11.0.1": {
         "dependencies": {
-          "Microsoft.Extensions.AmbientMetadata.Application": "10.10.0",
-          "Microsoft.Extensions.DependencyInjection.AutoActivation": "10.10.0",
-          "Microsoft.Extensions.Telemetry.Abstractions": "10.10.0"
+          "Microsoft.Extensions.AmbientMetadata.Application": "11.0.1",
+          "Microsoft.Extensions.DependencyInjection.AutoActivation": "11.0.1",
+          "Microsoft.Extensions.Telemetry.Abstractions": "11.0.1"
         },
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.Telemetry.dll": {
-            "assemblyVersion": "10.10.0.0",
-            "fileVersion": "10.1000.26.45902",
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57002",
             "localPath": "Microsoft.Extensions.Telemetry.dll"
           }
         }
       },
-      "Microsoft.Extensions.Telemetry.Abstractions/10.10.0": {
+      "Microsoft.Extensions.Telemetry.Abstractions/11.0.1": {
         "dependencies": {
-          "Microsoft.Extensions.Compliance.Abstractions": "10.10.0"
+          "Microsoft.Extensions.Compliance.Abstractions": "11.0.1"
         },
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.Telemetry.Abstractions.dll": {
-            "assemblyVersion": "10.10.0.0",
-            "fileVersion": "10.1000.26.45902",
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57002",
             "localPath": "Microsoft.Extensions.Telemetry.Abstractions.dll"
           }
         }
@@ -488,43 +892,43 @@
           }
         }
       },
-      "Microsoft.OpenApi/2.12.0": {
+      "Microsoft.OpenApi/3.11.0": {
         "runtime": {
           "lib/net8.0/Microsoft.OpenApi.dll": {
-            "assemblyVersion": "2.12.0.0",
-            "fileVersion": "2.12.0.0",
+            "assemblyVersion": "3.11.0.0",
+            "fileVersion": "3.11.0.0",
             "localPath": "Microsoft.OpenApi.dll"
           }
         }
       },
-      "MongoDB.Bson/3.13.0": {
+      "MongoDB.Bson/3.14.1": {
         "runtime": {
           "lib/net6.0/MongoDB.Bson.dll": {
-            "assemblyVersion": "3.13.0.0",
-            "fileVersion": "3.13.0.0",
+            "assemblyVersion": "3.14.1.0",
+            "fileVersion": "3.14.1.0",
             "localPath": "MongoDB.Bson.dll"
           }
         }
       },
-      "MongoDB.Driver/3.13.0": {
+      "MongoDB.Driver/3.14.1": {
         "dependencies": {
           "DnsClient": "1.6.1",
-          "MongoDB.Bson": "3.13.0",
+          "MongoDB.Bson": "3.14.1",
           "SharpCompress": "0.48.1",
           "Snappier": "1.3.1",
           "ZstdSharp.Port": "0.7.3"
         },
         "runtime": {
           "lib/net6.0/MongoDB.Driver.dll": {
-            "assemblyVersion": "3.13.0.0",
-            "fileVersion": "3.13.0.0",
+            "assemblyVersion": "3.14.1.0",
+            "fileVersion": "3.14.1.0",
             "localPath": "MongoDB.Driver.dll"
           }
         }
       },
       "MongoDB.Driver.Core.Extensions.DiagnosticSources/3.0.0": {
         "dependencies": {
-          "MongoDB.Driver": "3.13.0"
+          "MongoDB.Driver": "3.14.1"
         },
         "runtime": {
           "lib/net10.0/MongoDB.Driver.Core.Extensions.DiagnosticSources.dll": {
@@ -534,107 +938,110 @@
           }
         }
       },
-      "OpenTelemetry/1.20.1": {
+      "OpenTelemetry/1.21.0": {
         "dependencies": {
-          "OpenTelemetry.Api.ProviderBuilderExtensions": "1.20.1"
+          "OpenTelemetry.Api.ProviderBuilderExtensions": "1.21.0"
         },
         "runtime": {
           "lib/net10.0/OpenTelemetry.dll": {
             "assemblyVersion": "1.0.0.0",
-            "fileVersion": "1.20.1.2236",
+            "fileVersion": "1.21.0.2267",
             "localPath": "OpenTelemetry.dll"
           }
         }
       },
-      "OpenTelemetry.Api/1.20.1": {
+      "OpenTelemetry.Api/1.21.0": {
+        "dependencies": {
+          "System.Diagnostics.DiagnosticSource": "11.0.0"
+        },
         "runtime": {
           "lib/net10.0/OpenTelemetry.Api.dll": {
             "assemblyVersion": "1.0.0.0",
-            "fileVersion": "1.20.1.2236",
+            "fileVersion": "1.21.0.2267",
             "localPath": "OpenTelemetry.Api.dll"
           }
         }
       },
-      "OpenTelemetry.Api.ProviderBuilderExtensions/1.20.1": {
+      "OpenTelemetry.Api.ProviderBuilderExtensions/1.21.0": {
         "dependencies": {
-          "OpenTelemetry.Api": "1.20.1"
+          "OpenTelemetry.Api": "1.21.0"
         },
         "runtime": {
           "lib/net10.0/OpenTelemetry.Api.ProviderBuilderExtensions.dll": {
             "assemblyVersion": "1.0.0.0",
-            "fileVersion": "1.20.1.2236",
+            "fileVersion": "1.21.0.2267",
             "localPath": "OpenTelemetry.Api.ProviderBuilderExtensions.dll"
           }
         }
       },
-      "OpenTelemetry.Exporter.OpenTelemetryProtocol/1.20.1": {
+      "OpenTelemetry.Exporter.OpenTelemetryProtocol/1.21.0": {
         "dependencies": {
-          "OpenTelemetry": "1.20.1"
+          "OpenTelemetry": "1.21.0"
         },
         "runtime": {
           "lib/net10.0/OpenTelemetry.Exporter.OpenTelemetryProtocol.dll": {
             "assemblyVersion": "1.0.0.0",
-            "fileVersion": "1.20.1.2236",
+            "fileVersion": "1.21.0.2267",
             "localPath": "OpenTelemetry.Exporter.OpenTelemetryProtocol.dll"
           }
         }
       },
-      "OpenTelemetry.Extensions.Hosting/1.20.1": {
+      "OpenTelemetry.Extensions.Hosting/1.21.0": {
         "dependencies": {
-          "OpenTelemetry": "1.20.1"
+          "OpenTelemetry": "1.21.0"
         },
         "runtime": {
           "lib/net10.0/OpenTelemetry.Extensions.Hosting.dll": {
             "assemblyVersion": "1.0.0.0",
-            "fileVersion": "1.20.1.2236",
+            "fileVersion": "1.21.0.2267",
             "localPath": "OpenTelemetry.Extensions.Hosting.dll"
           }
         }
       },
-      "OpenTelemetry.Instrumentation.AspNetCore/1.17.0": {
+      "OpenTelemetry.Instrumentation.AspNetCore/1.21.0": {
         "dependencies": {
-          "OpenTelemetry.Api.ProviderBuilderExtensions": "1.20.1"
+          "OpenTelemetry.Api.ProviderBuilderExtensions": "1.21.0"
         },
         "runtime": {
           "lib/net10.0/OpenTelemetry.Instrumentation.AspNetCore.dll": {
-            "assemblyVersion": "1.17.0.1204",
-            "fileVersion": "1.17.0.1204",
+            "assemblyVersion": "1.21.0.1593",
+            "fileVersion": "1.21.0.1593",
             "localPath": "OpenTelemetry.Instrumentation.AspNetCore.dll"
           }
         }
       },
-      "OpenTelemetry.Instrumentation.Http/1.17.0": {
+      "OpenTelemetry.Instrumentation.Http/1.21.0": {
         "dependencies": {
-          "OpenTelemetry.Api.ProviderBuilderExtensions": "1.20.1"
+          "OpenTelemetry.Api.ProviderBuilderExtensions": "1.21.0"
         },
         "runtime": {
           "lib/net10.0/OpenTelemetry.Instrumentation.Http.dll": {
-            "assemblyVersion": "1.17.0.1210",
-            "fileVersion": "1.17.0.1210",
+            "assemblyVersion": "1.21.0.1601",
+            "fileVersion": "1.21.0.1601",
             "localPath": "OpenTelemetry.Instrumentation.Http.dll"
           }
         }
       },
-      "OpenTelemetry.Instrumentation.Runtime/1.17.0": {
+      "OpenTelemetry.Instrumentation.Runtime/1.21.0": {
         "dependencies": {
-          "OpenTelemetry.Api": "1.20.1"
+          "OpenTelemetry.Api": "1.21.0"
         },
         "runtime": {
           "lib/net10.0/OpenTelemetry.Instrumentation.Runtime.dll": {
-            "assemblyVersion": "1.17.0.1215",
-            "fileVersion": "1.17.0.1215",
+            "assemblyVersion": "1.21.0.1607",
+            "fileVersion": "1.21.0.1607",
             "localPath": "OpenTelemetry.Instrumentation.Runtime.dll"
           }
         }
       },
-      "OpenTelemetry.Instrumentation.SqlClient/1.20.2": {
+      "OpenTelemetry.Instrumentation.SqlClient/1.21.0": {
         "dependencies": {
-          "OpenTelemetry.Api.ProviderBuilderExtensions": "1.20.1"
+          "OpenTelemetry.Api.ProviderBuilderExtensions": "1.21.0"
         },
         "runtime": {
           "lib/net10.0/OpenTelemetry.Instrumentation.SqlClient.dll": {
-            "assemblyVersion": "1.20.2.1576",
-            "fileVersion": "1.20.2.1576",
+            "assemblyVersion": "1.21.0.1610",
+            "fileVersion": "1.21.0.1610",
             "localPath": "OpenTelemetry.Instrumentation.SqlClient.dll"
           }
         }
@@ -848,7 +1255,7 @@
       "StackExchange.Redis/2.13.17": {
         "dependencies": {
           "Pipelines.Sockets.Unofficial": "2.2.16",
-          "System.IO.Hashing": "10.0.12"
+          "System.IO.Hashing": "10.0.15"
         },
         "runtime": {
           "lib/net10.0/StackExchange.Redis.dll": {
@@ -858,52 +1265,126 @@
           }
         }
       },
-      "Swashbuckle.AspNetCore/10.3.1": {
+      "Swashbuckle.AspNetCore/11.0.1": {
         "dependencies": {
-          "Swashbuckle.AspNetCore.Swagger": "10.3.1",
-          "Swashbuckle.AspNetCore.SwaggerGen": "10.3.1",
-          "Swashbuckle.AspNetCore.SwaggerUI": "10.3.1"
+          "Swashbuckle.AspNetCore.Swagger": "11.0.1",
+          "Swashbuckle.AspNetCore.SwaggerGen": "11.0.1",
+          "Swashbuckle.AspNetCore.SwaggerUI": "11.0.1"
         }
       },
-      "Swashbuckle.AspNetCore.Swagger/10.3.1": {
+      "Swashbuckle.AspNetCore.Swagger/11.0.1": {
         "dependencies": {
-          "Microsoft.OpenApi": "2.12.0"
+          "Microsoft.OpenApi": "3.11.0"
         },
         "runtime": {
           "lib/net10.0/Swashbuckle.AspNetCore.Swagger.dll": {
-            "assemblyVersion": "10.3.1.0",
-            "fileVersion": "10.3.1.3201",
+            "assemblyVersion": "11.0.1.0",
+            "fileVersion": "11.0.1.3345",
             "localPath": "Swashbuckle.AspNetCore.Swagger.dll"
           }
         }
       },
-      "Swashbuckle.AspNetCore.SwaggerGen/10.3.1": {
+      "Swashbuckle.AspNetCore.SwaggerGen/11.0.1": {
         "dependencies": {
-          "Swashbuckle.AspNetCore.Swagger": "10.3.1"
+          "Swashbuckle.AspNetCore.Swagger": "11.0.1"
         },
         "runtime": {
           "lib/net10.0/Swashbuckle.AspNetCore.SwaggerGen.dll": {
-            "assemblyVersion": "10.3.1.0",
-            "fileVersion": "10.3.1.3201",
+            "assemblyVersion": "11.0.1.0",
+            "fileVersion": "11.0.1.3345",
             "localPath": "Swashbuckle.AspNetCore.SwaggerGen.dll"
           }
         }
       },
-      "Swashbuckle.AspNetCore.SwaggerUI/10.3.1": {
+      "Swashbuckle.AspNetCore.SwaggerUI/11.0.1": {
         "runtime": {
           "lib/net10.0/Swashbuckle.AspNetCore.SwaggerUI.dll": {
-            "assemblyVersion": "10.3.1.0",
-            "fileVersion": "10.3.1.3201",
+            "assemblyVersion": "11.0.1.0",
+            "fileVersion": "11.0.1.3345",
             "localPath": "Swashbuckle.AspNetCore.SwaggerUI.dll"
           }
         }
       },
-      "System.IO.Hashing/10.0.12": {
+      "System.Diagnostics.DiagnosticSource/11.0.0": {
+        "runtime": {
+          "lib/net10.0/System.Diagnostics.DiagnosticSource.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "System.Diagnostics.DiagnosticSource.dll"
+          }
+        }
+      },
+      "System.Diagnostics.EventLog/11.0.0": {
+        "runtime": {
+          "lib/net10.0/System.Diagnostics.EventLog.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "System.Diagnostics.EventLog.dll"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net10.0/System.Diagnostics.EventLog.Messages.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/win/lib/net10.0/System.Diagnostics.EventLog.Messages.dll"
+          },
+          "runtimes/win/lib/net10.0/System.Diagnostics.EventLog.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "runtimes/win/lib/net10.0/System.Diagnostics.EventLog.dll"
+          }
+        }
+      },
+      "System.IO.Hashing/10.0.15": {
         "runtime": {
           "lib/net10.0/System.IO.Hashing.dll": {
-            "assemblyVersion": "10.0.0.12",
-            "fileVersion": "10.0.1226.42308",
+            "assemblyVersion": "10.0.0.15",
+            "fileVersion": "10.0.1526.53008",
             "localPath": "System.IO.Hashing.dll"
+          }
+        }
+      },
+      "System.IO.Pipelines/11.0.0": {
+        "runtime": {
+          "lib/net10.0/System.IO.Pipelines.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "System.IO.Pipelines.dll"
+          }
+        }
+      },
+      "System.Text.Encodings.Web/11.0.0": {
+        "runtime": {
+          "lib/net10.0/System.Text.Encodings.Web.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "System.Text.Encodings.Web.dll"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/browser/lib/net10.0/System.Text.Encodings.Web.dll": {
+            "rid": "browser",
+            "assetType": "runtime",
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "runtimes/browser/lib/net10.0/System.Text.Encodings.Web.dll"
+          }
+        }
+      },
+      "System.Text.Json/11.0.0": {
+        "dependencies": {
+          "System.IO.Pipelines": "11.0.0",
+          "System.Text.Encodings.Web": "11.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/System.Text.Json.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "System.Text.Json.dll"
           }
         }
       },
@@ -929,15 +1410,15 @@
       },
       "Platform.ServiceDefaults/1.0.0": {
         "dependencies": {
-          "Microsoft.Extensions.Http.Resilience": "10.10.0",
-          "Microsoft.Extensions.ServiceDiscovery": "10.10.0",
+          "Microsoft.Extensions.Http.Resilience": "11.0.1",
+          "Microsoft.Extensions.ServiceDiscovery": "11.0.1",
           "MongoDB.Driver.Core.Extensions.DiagnosticSources": "3.0.0",
-          "OpenTelemetry.Exporter.OpenTelemetryProtocol": "1.20.1",
-          "OpenTelemetry.Extensions.Hosting": "1.20.1",
-          "OpenTelemetry.Instrumentation.AspNetCore": "1.17.0",
-          "OpenTelemetry.Instrumentation.Http": "1.17.0",
-          "OpenTelemetry.Instrumentation.Runtime": "1.17.0",
-          "OpenTelemetry.Instrumentation.SqlClient": "1.20.2",
+          "OpenTelemetry.Exporter.OpenTelemetryProtocol": "1.21.0",
+          "OpenTelemetry.Extensions.Hosting": "1.21.0",
+          "OpenTelemetry.Instrumentation.AspNetCore": "1.21.0",
+          "OpenTelemetry.Instrumentation.Http": "1.21.0",
+          "OpenTelemetry.Instrumentation.Runtime": "1.21.0",
+          "OpenTelemetry.Instrumentation.SqlClient": "1.21.0",
           "Serilog.AspNetCore": "10.0.0",
           "Serilog.Enrichers.Environment": "3.0.1",
           "Serilog.Enrichers.Thread": "4.0.0",
@@ -952,10 +1433,13 @@
       },
       "Reviews.Application/1.0.0": {
         "dependencies": {
-          "AutoMapper": "16.2.0",
+          "AutoMapper": "17.0.0",
           "FluentValidation": "12.2.0",
           "FluentValidation.DependencyInjectionExtensions": "12.2.0",
-          "MediatR": "14.2.0",
+          "MediatR": "15.0.0",
+          "Microsoft.Extensions.Caching.Abstractions": "11.0.0",
+          "Microsoft.Extensions.Configuration": "11.0.0",
+          "Microsoft.Extensions.Configuration.Binder": "11.0.0",
           "Reviews.Domain": "1.0.0"
         },
         "runtime": {
@@ -967,7 +1451,7 @@
       },
       "Reviews.Domain/1.0.0": {
         "dependencies": {
-          "MongoDB.Bson": "3.13.0"
+          "MongoDB.Bson": "3.14.1"
         },
         "runtime": {
           "Reviews.Domain.dll": {
@@ -978,8 +1462,10 @@
       },
       "Reviews.Infrastructure/1.0.0": {
         "dependencies": {
-          "MongoDB.Bson": "3.13.0",
-          "MongoDB.Driver": "3.13.0",
+          "Microsoft.Extensions.Hosting": "11.0.0",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "11.0.0",
+          "MongoDB.Bson": "3.14.1",
+          "MongoDB.Driver": "3.14.1",
           "MongoDB.Driver.Core.Extensions.DiagnosticSources": "3.0.0",
           "Reviews.Application": "1.0.0",
           "Reviews.Domain": "1.0.0",
@@ -1007,19 +1493,19 @@
       "path": "aspire.rabbitmq.client/13.6.5",
       "hashPath": "aspire.rabbitmq.client.13.6.5.nupkg.sha512"
     },
-    "Aspire.StackExchange.Redis/13.6.4": {
+    "Aspire.StackExchange.Redis/17.0.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-DvCqdDJxkQWsMxSWklp4d0b8DvcZtNj0d+Bt+h6mqrS2pB887V+ZeX3fUKA3EuSW/ghpC9yrNMa93ZxBqGHzvA==",
-      "path": "aspire.stackexchange.redis/13.6.4",
-      "hashPath": "aspire.stackexchange.redis.13.6.4.nupkg.sha512"
+      "sha512": "sha512-0yTg4yzLtV5eddGzPoDeopSnBwhNMjMp3U5gg3XuCP9DOi+FK/rWfHH9yF3u/yvQKFHu/tHZ2CFq76VYwSqsKA==",
+      "path": "aspire.stackexchange.redis/17.0.0",
+      "hashPath": "aspire.stackexchange.redis.17.0.0.nupkg.sha512"
     },
-    "Aspire.StackExchange.Redis.DistributedCaching/13.6.4": {
+    "Aspire.StackExchange.Redis.DistributedCaching/17.0.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-8A2L8+R2d3+4E00fAFQi+meQcZIp5Hkib2joh34ZFix9VD8918ECUXvQBZW6RD8jfrOhhrVt6lB1XIH3kKtZfg==",
-      "path": "aspire.stackexchange.redis.distributedcaching/13.6.4",
-      "hashPath": "aspire.stackexchange.redis.distributedcaching.13.6.4.nupkg.sha512"
+      "sha512": "sha512-9B6XojCXxG4Wis37DD41NwLHq5lfuSO8bEdOqI5FkXoa3uSbvG/SBbszpfkzYH/Evwv2oA1Hv397JAqqQQuSEw==",
+      "path": "aspire.stackexchange.redis.distributedcaching/17.0.0",
+      "hashPath": "aspire.stackexchange.redis.distributedcaching.17.0.0.nupkg.sha512"
     },
     "AspNetCore.HealthChecks.MongoDb/9.0.0": {
       "type": "package",
@@ -1042,12 +1528,12 @@
       "path": "aspnetcore.healthchecks.redis/9.0.0",
       "hashPath": "aspnetcore.healthchecks.redis.9.0.0.nupkg.sha512"
     },
-    "AutoMapper/16.2.0": {
+    "AutoMapper/17.0.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-PE8HgPc5BZJnAFwjvDTE72gWL6YrYib+V7+vxtLXDYz0CH/fFgbVcwLUC9UHk5ALwspZ6Vbmoo6PHvseIk/0ZA==",
-      "path": "automapper/16.2.0",
-      "hashPath": "automapper.16.2.0.nupkg.sha512"
+      "sha512": "sha512-SQaIR+EKMkvyPqO1siHJXk286tjSSVSpZavFYxhMV4eq9DAL8sXMjNwqEZcu+C1R52aucNEnPkphhtGpGqoTVA==",
+      "path": "automapper/17.0.0",
+      "hashPath": "automapper.17.0.0.nupkg.sha512"
     },
     "DnsClient/1.6.1": {
       "type": "package",
@@ -1140,12 +1626,12 @@
       "path": "grpc.net.common/2.85.0",
       "hashPath": "grpc.net.common.2.85.0.nupkg.sha512"
     },
-    "MediatR/14.2.0": {
+    "MediatR/15.0.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-1vqNVS6ijU0IF78vDfIE99pi0iTa+M/1ztRlM98P+KL+Loi/O4knaR2+ex0AqbT5xBl01VFryjuYUAFtvGwzOQ==",
-      "path": "mediatr/14.2.0",
-      "hashPath": "mediatr.14.2.0.nupkg.sha512"
+      "sha512": "sha512-ZVDHVA90YI6sur4BJrYguTbcyY4YxygrePQS9MMDxCytYCdyLYZlk1zv8ych/z550uJpOKDGVbWAIGQUaMDw8Q==",
+      "path": "mediatr/15.0.0",
+      "hashPath": "mediatr.15.0.0.nupkg.sha512"
     },
     "MediatR.Contracts/2.0.1": {
       "type": "package",
@@ -1154,40 +1640,117 @@
       "path": "mediatr.contracts/2.0.1",
       "hashPath": "mediatr.contracts.2.0.1.nupkg.sha512"
     },
-    "Microsoft.AspNetCore.OpenApi/10.0.12": {
+    "Microsoft.Extensions.AmbientMetadata.Application/11.0.1": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-7RnQ/UKn+kK3JDLmTpW+vVqNErWthGPAVAy1aIiBzv4ucQ6g9NFvOJUuT0PHcpvcJxGVxctMxj6t+NESWMrgHQ==",
-      "path": "microsoft.aspnetcore.openapi/10.0.12",
-      "hashPath": "microsoft.aspnetcore.openapi.10.0.12.nupkg.sha512"
+      "sha512": "sha512-tm28s2ODWZ6RdysP06NI3B23DUY5OfHG35ihMHxVAO3hywZAczDVjrkYMfBY//J4HQqfDHS5op84BhnF7ROseQ==",
+      "path": "microsoft.extensions.ambientmetadata.application/11.0.1",
+      "hashPath": "microsoft.extensions.ambientmetadata.application.11.0.1.nupkg.sha512"
     },
-    "Microsoft.Extensions.AmbientMetadata.Application/10.10.0": {
+    "Microsoft.Extensions.Caching.Abstractions/11.0.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-Sa4xD2ab5yNRJYt4piS05C9b5Gpd1G3TZpvVJFgHyqLYdRThUNLcLHpREI4yjkmElCjHXoPcF+SHUim9cZ8cvQ==",
-      "path": "microsoft.extensions.ambientmetadata.application/10.10.0",
-      "hashPath": "microsoft.extensions.ambientmetadata.application.10.10.0.nupkg.sha512"
+      "sha512": "sha512-L+eahU5QGaFaCau3Y9qqY7WThUsR18sHASVDD1KuaSx2dy73NOY9U5Qz5eOe6bJOF3wHzkEaCl2LZhgwtlClyw==",
+      "path": "microsoft.extensions.caching.abstractions/11.0.0",
+      "hashPath": "microsoft.extensions.caching.abstractions.11.0.0.nupkg.sha512"
     },
-    "Microsoft.Extensions.Caching.StackExchangeRedis/10.0.12": {
+    "Microsoft.Extensions.Caching.StackExchangeRedis/10.0.15": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-iQoMgbt02dl49cv7GLNeh771xstAbg9xKpuWosYmnOU0CJ9ni10F3+1IrgvbjyaV0JGulauGRrNir50QKWonKQ==",
-      "path": "microsoft.extensions.caching.stackexchangeredis/10.0.12",
-      "hashPath": "microsoft.extensions.caching.stackexchangeredis.10.0.12.nupkg.sha512"
+      "sha512": "sha512-7ZI9pkvD5ZKupKBFkF5KzRm6Gn9RYQKC+BINblaOv194zdZFnGnmWNGqg1EEYZ9N7kAftlPNY6ZtGP662MXnbQ==",
+      "path": "microsoft.extensions.caching.stackexchangeredis/10.0.15",
+      "hashPath": "microsoft.extensions.caching.stackexchangeredis.10.0.15.nupkg.sha512"
     },
-    "Microsoft.Extensions.Compliance.Abstractions/10.10.0": {
+    "Microsoft.Extensions.Compliance.Abstractions/11.0.1": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-Sh3ujDRJpCMNY4x+43ljCROt4qBOoWfsL8l816RPYZS1S+Tw277r5002rbB15Sh6hFcCT8mGYBO7NtpfSYrQ0Q==",
-      "path": "microsoft.extensions.compliance.abstractions/10.10.0",
-      "hashPath": "microsoft.extensions.compliance.abstractions.10.10.0.nupkg.sha512"
+      "sha512": "sha512-DUwdXgIxJKH9zBNg/SUBqOX0FpXCq7w80CIzrr0Jcw5tBXS926AtCcidoAsEHq5e/c6KQ8rWhSt7NxFxak8N/Q==",
+      "path": "microsoft.extensions.compliance.abstractions/11.0.1",
+      "hashPath": "microsoft.extensions.compliance.abstractions.11.0.1.nupkg.sha512"
     },
-    "Microsoft.Extensions.DependencyInjection.AutoActivation/10.10.0": {
+    "Microsoft.Extensions.Compliance.Redaction/11.0.1": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-AJ2lFnzzJkN2ZRvfPBKQ5k3EJFkhmsm1tEhWzK58KsxU+WK3GVOh/5WHUhQ56TWjnxGZCGgr0+U1QUuJ4rJVuA==",
-      "path": "microsoft.extensions.dependencyinjection.autoactivation/10.10.0",
-      "hashPath": "microsoft.extensions.dependencyinjection.autoactivation.10.10.0.nupkg.sha512"
+      "sha512": "sha512-2rwe98yZEn4+aXjAg5DdcROMg6m2w3tejf/mRk4/fBCHKM2EWCaFTmbHLtz1BfyBxMY00/08XFoN0wzWYNiSiQ==",
+      "path": "microsoft.extensions.compliance.redaction/11.0.1",
+      "hashPath": "microsoft.extensions.compliance.redaction.11.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-VQS/GkFU9oLQmXZv0AR/zluF0YAbEAoUQ5aYMqcRc2TWeKa6m2AjInAOnDhCcoWI5a6LQUCzTcl8B3DZZaPZLg==",
+      "path": "microsoft.extensions.configuration/11.0.0",
+      "hashPath": "microsoft.extensions.configuration.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration.Abstractions/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-oyBSWnEsEi9SZTiwAfuKIdVIiEZ7TvNOtdFaGqyzF9WtomNV+uZHCqhQbnz/ipjtM50BYJ4s0MWbYafolq2mAg==",
+      "path": "microsoft.extensions.configuration.abstractions/11.0.0",
+      "hashPath": "microsoft.extensions.configuration.abstractions.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration.Binder/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-3eoaKF4Stat1PSN+KFwqmy04sM9DwGuHM1o1lHwuNFM/TqwQ+PCIvaQHS4lcT3kJl5rwvDK4w/rIlR0wc024eQ==",
+      "path": "microsoft.extensions.configuration.binder/11.0.0",
+      "hashPath": "microsoft.extensions.configuration.binder.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration.CommandLine/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-CQiIl05oA1jGjuPTWzJ8TDydEUJHk0L6FmiWfCDfsAul3N3F2esPqh2ukwkdGCwkh7i+3st3HfpHQoGxbd8bJQ==",
+      "path": "microsoft.extensions.configuration.commandline/11.0.0",
+      "hashPath": "microsoft.extensions.configuration.commandline.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration.EnvironmentVariables/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Cctea20Fzc9Rc1zx6QYhvu9NJJHv8mUGUmWEtKkA0Tz4JQKReSKugVYi/sHuxXG1IndFSybG6cWC06DvGgs+mA==",
+      "path": "microsoft.extensions.configuration.environmentvariables/11.0.0",
+      "hashPath": "microsoft.extensions.configuration.environmentvariables.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration.FileExtensions/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ViBZDt2Y7TfVIxiWG5HKfP1KHTzsxn7a31ikZSg/1mdOfGyGAPj278v63NOU+n4UqvaOR43t9MOCUfadSohjQA==",
+      "path": "microsoft.extensions.configuration.fileextensions/11.0.0",
+      "hashPath": "microsoft.extensions.configuration.fileextensions.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration.Json/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-WsNcEnVlq43lXBHAXtQg1b7job819SUf9BPtJrq44vhthL9Ijl2mkRBx5L3hIU1p2AN+wiRg47yhYj+vQxEgeQ==",
+      "path": "microsoft.extensions.configuration.json/11.0.0",
+      "hashPath": "microsoft.extensions.configuration.json.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration.UserSecrets/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-O+nOpNgplvFmnaHrehoyRkL0x/IuXLDjo1kzp2hmU4Vbxl2MEunOx2mYY5k1CH9wYVQAz0F466P756IBtHzEcQ==",
+      "path": "microsoft.extensions.configuration.usersecrets/11.0.0",
+      "hashPath": "microsoft.extensions.configuration.usersecrets.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyInjection/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-KygQMITBDDPXw7+AAgdwQvVAaTXuDsc1iCAuvhO73ERxKX+d92cdbgZmpoYF7DIUq2hfs/yO2KD87uIreRy3MA==",
+      "path": "microsoft.extensions.dependencyinjection/11.0.0",
+      "hashPath": "microsoft.extensions.dependencyinjection.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyInjection.Abstractions/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-a2c4Kp55miXT6G+DSb75pczXQJHgNMzPyZEyMxrrKxuQrgvctcDWJWD9fVe/uGbQdu4Z0c3B7AVKp1DXmD64nQ==",
+      "path": "microsoft.extensions.dependencyinjection.abstractions/11.0.0",
+      "hashPath": "microsoft.extensions.dependencyinjection.abstractions.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyInjection.AutoActivation/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-OuVIF5TmsfonN2Fqmi2zlUtbFQNqQiflhgo/rh64ptrqYrB4wZLwKbXr/HzrQXMf+h3jIbWrjIdJFspGqcvuuQ==",
+      "path": "microsoft.extensions.dependencyinjection.autoactivation/11.0.1",
+      "hashPath": "microsoft.extensions.dependencyinjection.autoactivation.11.0.1.nupkg.sha512"
     },
     "Microsoft.Extensions.DependencyModel/10.0.0": {
       "type": "package",
@@ -1196,61 +1759,180 @@
       "path": "microsoft.extensions.dependencymodel/10.0.0",
       "hashPath": "microsoft.extensions.dependencymodel.10.0.0.nupkg.sha512"
     },
-    "Microsoft.Extensions.Diagnostics.ExceptionSummarization/10.10.0": {
+    "Microsoft.Extensions.Diagnostics/11.0.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-/6C1XjuRYRXst3QUoFnQdL0Q2ZihDlxr8PQ4jei8MyjVRZEGFg+le6N90d/CdpdgIbDz/h8JIKY1psACYDhPRQ==",
-      "path": "microsoft.extensions.diagnostics.exceptionsummarization/10.10.0",
-      "hashPath": "microsoft.extensions.diagnostics.exceptionsummarization.10.10.0.nupkg.sha512"
+      "sha512": "sha512-tX8piU+KbYHXIf5F70leczIWwtTkPKhyjRqjbo6D2uTA1PwrhcMD+Ls7rzqSMkx1U3osyrD4/kCrZeF13Lkgnw==",
+      "path": "microsoft.extensions.diagnostics/11.0.0",
+      "hashPath": "microsoft.extensions.diagnostics.11.0.0.nupkg.sha512"
     },
-    "Microsoft.Extensions.Http.Diagnostics/10.10.0": {
+    "Microsoft.Extensions.Diagnostics.Abstractions/11.0.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-yt9uQJSwh3hJag5NSDGEyWFbPKHaYem0w17TlSgv533NP8Kn56c5si870grJWGSL7aQyeUqxfKvDZxZpFaQUhw==",
-      "path": "microsoft.extensions.http.diagnostics/10.10.0",
-      "hashPath": "microsoft.extensions.http.diagnostics.10.10.0.nupkg.sha512"
+      "sha512": "sha512-o188Hh1AqAI91K+R8eY3REW5HzofGastQk8OPLIy4uS8FnJo4Niok/X+HH/nHRO1ApsxW7q1yYFoHDpAZC36fA==",
+      "path": "microsoft.extensions.diagnostics.abstractions/11.0.0",
+      "hashPath": "microsoft.extensions.diagnostics.abstractions.11.0.0.nupkg.sha512"
     },
-    "Microsoft.Extensions.Http.Resilience/10.10.0": {
+    "Microsoft.Extensions.Diagnostics.ExceptionSummarization/11.0.1": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-KZw4jCU4RxHwjOXS7BUal3CnaupEJdGkJ9tPzE1Y2CR5x6IHMuxc6vNNWDiFIlnMa1TKGkta/Dfz3DQiFF1fxQ==",
-      "path": "microsoft.extensions.http.resilience/10.10.0",
-      "hashPath": "microsoft.extensions.http.resilience.10.10.0.nupkg.sha512"
+      "sha512": "sha512-mqqpmAFNRLa4cozN3RvT/T81k4aarwMc8xb8VVQgLqUE7AAoN/WWayZAvP+4hy9+KujP3dfn3taU06fZJPIbgA==",
+      "path": "microsoft.extensions.diagnostics.exceptionsummarization/11.0.1",
+      "hashPath": "microsoft.extensions.diagnostics.exceptionsummarization.11.0.1.nupkg.sha512"
     },
-    "Microsoft.Extensions.Resilience/10.10.0": {
+    "Microsoft.Extensions.FileProviders.Abstractions/11.0.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-aYIiuCSqsIqpaqya2JchArkaWibMhiXTNj4+wkjv0s7A/Uy1dvc4MsCPTOtvOU3ffz0+vYRHi7GHcXqynZfdbQ==",
-      "path": "microsoft.extensions.resilience/10.10.0",
-      "hashPath": "microsoft.extensions.resilience.10.10.0.nupkg.sha512"
+      "sha512": "sha512-e3NvNYCuKZ42qlNCryuSmo+xxlhBZeS2Sh5sIPCn+wRSHc0F9N8oAC+r0ki1Yh/KMfw4H6KLh4p9u4TGWye7fw==",
+      "path": "microsoft.extensions.fileproviders.abstractions/11.0.0",
+      "hashPath": "microsoft.extensions.fileproviders.abstractions.11.0.0.nupkg.sha512"
     },
-    "Microsoft.Extensions.ServiceDiscovery/10.10.0": {
+    "Microsoft.Extensions.FileProviders.Physical/11.0.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-YdTl+XNxLiy8OYCFsYuSKkTGE9VyBaJlL+hlN+g9fSLwn77z37mkkdsjMnw3JhUZLd5nHotl9yQMI4s57FX1Dw==",
-      "path": "microsoft.extensions.servicediscovery/10.10.0",
-      "hashPath": "microsoft.extensions.servicediscovery.10.10.0.nupkg.sha512"
+      "sha512": "sha512-lHezhjI8zoTpltXwNy6QMr4/6lIhbXsAYZnCrgRDNNzMHCKvh+x95mkBVXLMzs8axrw7J5Cy21K8lM5YHCfgAw==",
+      "path": "microsoft.extensions.fileproviders.physical/11.0.0",
+      "hashPath": "microsoft.extensions.fileproviders.physical.11.0.0.nupkg.sha512"
     },
-    "Microsoft.Extensions.ServiceDiscovery.Abstractions/10.10.0": {
+    "Microsoft.Extensions.FileSystemGlobbing/11.0.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-4zhzINrA/ChIzU47J5EaJdVenCJvSXpcNPo7arvTXy8VrUijkjWqOksBSdoxTmlpSo1XBK/H4pKoNbNdLL4n1w==",
-      "path": "microsoft.extensions.servicediscovery.abstractions/10.10.0",
-      "hashPath": "microsoft.extensions.servicediscovery.abstractions.10.10.0.nupkg.sha512"
+      "sha512": "sha512-Ycwu/y22NK/ZyJpaFRJc4FB88mjOnsttk2AVHaKgEeShq0vodXZ4FJErpMM2Jju3r3t/2VYWrcHuIxj3ZT/aow==",
+      "path": "microsoft.extensions.filesystemglobbing/11.0.0",
+      "hashPath": "microsoft.extensions.filesystemglobbing.11.0.0.nupkg.sha512"
     },
-    "Microsoft.Extensions.Telemetry/10.10.0": {
+    "Microsoft.Extensions.Hosting/11.0.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-GeJofTliWSVoYAeTfRbnp+TaOUl502yZIcZ+qHFiyOoAIzwTk12eKypnSR9uN2oiHgGW32Y0XN1i+VaQizl0IQ==",
-      "path": "microsoft.extensions.telemetry/10.10.0",
-      "hashPath": "microsoft.extensions.telemetry.10.10.0.nupkg.sha512"
+      "sha512": "sha512-LdeOXnM83/KIGJjS+P4UgbCMLyVC3iFPy00PsbKXxmHATRjSoV4u7V2iWjYVVpUXOYHaM32gARi56/buUqnhCQ==",
+      "path": "microsoft.extensions.hosting/11.0.0",
+      "hashPath": "microsoft.extensions.hosting.11.0.0.nupkg.sha512"
     },
-    "Microsoft.Extensions.Telemetry.Abstractions/10.10.0": {
+    "Microsoft.Extensions.Hosting.Abstractions/11.0.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-I76SAZ95I5lYh4whVZvLpKhpvHI1o21FfGqiASU85GtIVA4ULv+TVIE5+swKhnC63+xI4XjCcIWa9LbyR3pFNw==",
-      "path": "microsoft.extensions.telemetry.abstractions/10.10.0",
-      "hashPath": "microsoft.extensions.telemetry.abstractions.10.10.0.nupkg.sha512"
+      "sha512": "sha512-n8YORzstMpX1d+Ey1IgXWKqxqGai7YVn18nHiSY19AGlpIXnNxErbtBuUbaMRuUMu1QlplQoB2QHYHRYR7s1Aw==",
+      "path": "microsoft.extensions.hosting.abstractions/11.0.0",
+      "hashPath": "microsoft.extensions.hosting.abstractions.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Http.Diagnostics/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-mKHY0oFYL3fkAOhBNi2LqWPuEdUJ+HiF28KKUwBkQG2sgXAUdFDDqvJAfu2PcYgtAwsAtl58zuk4SElpPzbCvA==",
+      "path": "microsoft.extensions.http.diagnostics/11.0.1",
+      "hashPath": "microsoft.extensions.http.diagnostics.11.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Http.Resilience/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-5VawCrg+VgVT2hNurSSEWUnq0pvNoH+Zt82s5Wpl/8jdnmU8DpRlr+M3DcdtVgeBG7mRyk3GtSRbf8PB/HrL3w==",
+      "path": "microsoft.extensions.http.resilience/11.0.1",
+      "hashPath": "microsoft.extensions.http.resilience.11.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Logging/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-zsse8MOgo0bj2KAEsSkg9WtNAfZbHbTlGeqfhy5PGozomM3zQM0XzumSQzQ0451IWNSJWLqYaSIQEpCi2j1sCA==",
+      "path": "microsoft.extensions.logging/11.0.0",
+      "hashPath": "microsoft.extensions.logging.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Logging.Abstractions/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-MTMO2V1eT9Dm5VIpJGLNwIjAjoBErUlfuB+DEaZ0tb8J+Nf/Xlj8he5AztK9p1iOJPIyuBeOrVy2u/CSdsfzPw==",
+      "path": "microsoft.extensions.logging.abstractions/11.0.0",
+      "hashPath": "microsoft.extensions.logging.abstractions.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Logging.Configuration/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-zI04chEUw5Z14Jtfq4gWq/D3nnvWTqu1RMhdEMQb+gyRmMMNmeaBGL6kKvSNJ/C+lbsvhThKzYBjzdmhGn4rHg==",
+      "path": "microsoft.extensions.logging.configuration/11.0.0",
+      "hashPath": "microsoft.extensions.logging.configuration.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Logging.Console/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-V4f0ON4Sg7j70MYeVb5hZn7Szmn0va2OfTgCqWdHkDoxaf9IyKNlKSCAEfGOS7ualCp+q7WbA6C2++svrzPziQ==",
+      "path": "microsoft.extensions.logging.console/11.0.0",
+      "hashPath": "microsoft.extensions.logging.console.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Logging.Debug/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-HPSW9js0C8PZUVG9Vl6mZXQyNIF/YDov99OwpTYHzTjIIa57QFRRoQW3sKCzVEGaIAEz++mErAF6IgVlf+Cw0g==",
+      "path": "microsoft.extensions.logging.debug/11.0.0",
+      "hashPath": "microsoft.extensions.logging.debug.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Logging.EventLog/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-SV2ntogzRxqDLxkYZMdfpRGMTn+yp7LsJjrlTx2lQLYRp2OZstkkfR6RqfKKXGIcbLwbUSoDjLpwdyXEH/uK7Q==",
+      "path": "microsoft.extensions.logging.eventlog/11.0.0",
+      "hashPath": "microsoft.extensions.logging.eventlog.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Logging.EventSource/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-rA2de438tUBJkZ44nVTmZxQYpt4NQ/wGkQJzA593IBYRVc2yNRCN0GoIdnXWW/MkKzoxYsGxHuASHnAUy5JL/g==",
+      "path": "microsoft.extensions.logging.eventsource/11.0.0",
+      "hashPath": "microsoft.extensions.logging.eventsource.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Options/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-AaNswJ3NqdNCNqQVlU7iTkvrrrzqrSSxkOC3bLlrwv/CPN7YRz3HoJk7o4ey5v6U8bOHocHsyYoJ7ihK1KUWyQ==",
+      "path": "microsoft.extensions.options/11.0.0",
+      "hashPath": "microsoft.extensions.options.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Options.ConfigurationExtensions/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-s4JrxDPwxk8pE6LFVj+M5TrDHxOVIoCnQBy5lexs5uAYeggPYwAc/pSDNgVuZN14pCmZGCInygI/2ylCdLYShw==",
+      "path": "microsoft.extensions.options.configurationextensions/11.0.0",
+      "hashPath": "microsoft.extensions.options.configurationextensions.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Primitives/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-HH2akbW2HeY/xeZJA5UceuQQX+1Pv/Kxrz/x4XPoH6wYDtgPIlBeOTZlQXlT+b50b1Ym/xfP+WJCX9FW4uLBXQ==",
+      "path": "microsoft.extensions.primitives/11.0.0",
+      "hashPath": "microsoft.extensions.primitives.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Resilience/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-xgKof6iwAByZNrxWOa7Drk4A953L7U2HleTmx7EXE2Vf6j1crp4RsvNlIVsJMtHKf3ftGKd9gOhR3xES9vxUgg==",
+      "path": "microsoft.extensions.resilience/11.0.1",
+      "hashPath": "microsoft.extensions.resilience.11.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.ServiceDiscovery/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-xtMflRY1xgKiUj2dDe/thmBtne+Exy3oCrmdH/DDTAB4zuROP4eJLT3GTDv8xR+sIBeBbAX1cIVilb2JlS8oew==",
+      "path": "microsoft.extensions.servicediscovery/11.0.1",
+      "hashPath": "microsoft.extensions.servicediscovery.11.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.ServiceDiscovery.Abstractions/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-icA94ton/GTUMFXg2dY5H29vrYFu4p5cdOrjxc9hoMs1C68aDqCYQmrYO/ZIxMHcyK9ZeP85zn+HcH2m0TT7oQ==",
+      "path": "microsoft.extensions.servicediscovery.abstractions/11.0.1",
+      "hashPath": "microsoft.extensions.servicediscovery.abstractions.11.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Telemetry/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-9uuA8entTC9m00m59h6CACSt4IQh9KknB+hPvCteXUTiG67lqJ8BI65fEUJSPSfT3ZDDi01Zg2aY5kRUvD4HPw==",
+      "path": "microsoft.extensions.telemetry/11.0.1",
+      "hashPath": "microsoft.extensions.telemetry.11.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Telemetry.Abstractions/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-qINZz4G01Wxumqd0hLr6YdzPa3s7jexQWN28EenaiJQnmKdsR9FnBaKENdRRElLc+A5bJKQ+jYw/WHG4ZpIyAg==",
+      "path": "microsoft.extensions.telemetry.abstractions/11.0.1",
+      "hashPath": "microsoft.extensions.telemetry.abstractions.11.0.1.nupkg.sha512"
     },
     "Microsoft.IdentityModel.Abstractions/8.14.0": {
       "type": "package",
@@ -1280,26 +1962,26 @@
       "path": "microsoft.identitymodel.tokens/8.14.0",
       "hashPath": "microsoft.identitymodel.tokens.8.14.0.nupkg.sha512"
     },
-    "Microsoft.OpenApi/2.12.0": {
+    "Microsoft.OpenApi/3.11.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-0xB/be+f6qYOhvQPUrVsLrau+fkowYv6gt9RIkajMhwT7sZnqtcA797yW3bS5kgSje+AQW4xZgyLnW641YFioQ==",
-      "path": "microsoft.openapi/2.12.0",
-      "hashPath": "microsoft.openapi.2.12.0.nupkg.sha512"
+      "sha512": "sha512-kvQz+mL/fnDw2VaE8zMyQhbMv7FmOYUydIhCVNKxQdrLu9XiMT/07DHwJ5YkRO2uzcxTFvMAKFKKywxoyLKHcA==",
+      "path": "microsoft.openapi/3.11.0",
+      "hashPath": "microsoft.openapi.3.11.0.nupkg.sha512"
     },
-    "MongoDB.Bson/3.13.0": {
+    "MongoDB.Bson/3.14.1": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-jb4fGQIS1bTFSK2336FP3rBHDQ+UiVKdTAZcoWHeed1xlxvmclnHA8Y4CAQa+Y2KWw3Fz9OIAkXH/KXJL9yRGg==",
-      "path": "mongodb.bson/3.13.0",
-      "hashPath": "mongodb.bson.3.13.0.nupkg.sha512"
+      "sha512": "sha512-ljmATiszGAAQC1nYudvdCTBJF96x2nOy1c4CBDw7vfUggDTL9NOdO93b2C8t7IAycerWNveDLwsfeELYRDxhjw==",
+      "path": "mongodb.bson/3.14.1",
+      "hashPath": "mongodb.bson.3.14.1.nupkg.sha512"
     },
-    "MongoDB.Driver/3.13.0": {
+    "MongoDB.Driver/3.14.1": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-1Ae+OaZRKVsb4KI39tV9rkV48Bth+3pGaEpXVNCu9ueWUF7zVe00GQzK9jjyNDsScIUZJQleHr5ceNaRnWKJqw==",
-      "path": "mongodb.driver/3.13.0",
-      "hashPath": "mongodb.driver.3.13.0.nupkg.sha512"
+      "sha512": "sha512-cQcNL4H5XxIPEjkkSvPMl/LBEjqt4mUpaoodwpQq3Z/yxyVjqR6SbFa3ISKeanLfWVgOr50OgJZghOVlOyOMvg==",
+      "path": "mongodb.driver/3.14.1",
+      "hashPath": "mongodb.driver.3.14.1.nupkg.sha512"
     },
     "MongoDB.Driver.Core.Extensions.DiagnosticSources/3.0.0": {
       "type": "package",
@@ -1308,68 +1990,68 @@
       "path": "mongodb.driver.core.extensions.diagnosticsources/3.0.0",
       "hashPath": "mongodb.driver.core.extensions.diagnosticsources.3.0.0.nupkg.sha512"
     },
-    "OpenTelemetry/1.20.1": {
+    "OpenTelemetry/1.21.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-+XDw3fYbiv1a40aFnDJSQleeuUJciXuhoIA19XmcGhT47Hy/xZRqk8NCjHUDKrg72Ixjthicecp8ygBDNeH/Jw==",
-      "path": "opentelemetry/1.20.1",
-      "hashPath": "opentelemetry.1.20.1.nupkg.sha512"
+      "sha512": "sha512-ynAzNO/ebDTPxARbz4z/HgL8azMk/iDk4GXFuIRQ6krr1+a5QMC4eoiXRl+e7COd+3RLyL/yTuE6bevwqbv4Bw==",
+      "path": "opentelemetry/1.21.0",
+      "hashPath": "opentelemetry.1.21.0.nupkg.sha512"
     },
-    "OpenTelemetry.Api/1.20.1": {
+    "OpenTelemetry.Api/1.21.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-QO9hlwadOdJGR4vDpJyDnl9B62v7epIBSTIHUA4C+bCtrRaB4TWmYSnu3QVOIe7caH8dt7NaHRei6zebESJJyw==",
-      "path": "opentelemetry.api/1.20.1",
-      "hashPath": "opentelemetry.api.1.20.1.nupkg.sha512"
+      "sha512": "sha512-KptD6ThegQORUzwot75zW2AUH6IDyKXH1R2yhovJPYfrzqSgHQidMfVfKLjaYEnJa5ySQgQm0RjuM6X+TCJ9yw==",
+      "path": "opentelemetry.api/1.21.0",
+      "hashPath": "opentelemetry.api.1.21.0.nupkg.sha512"
     },
-    "OpenTelemetry.Api.ProviderBuilderExtensions/1.20.1": {
+    "OpenTelemetry.Api.ProviderBuilderExtensions/1.21.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-eDzDY/jTBqRytkYECmVKF7ZP5sKmCIqv1SSnA5BSWltIIvc3931TOMRyCW1qCGNIgmtldtJhISnsmFNxOCfauQ==",
-      "path": "opentelemetry.api.providerbuilderextensions/1.20.1",
-      "hashPath": "opentelemetry.api.providerbuilderextensions.1.20.1.nupkg.sha512"
+      "sha512": "sha512-ZcBCBTGbzjj8Y+9UnZKbSjnRyKc2ub2IvvU68fFHKmyKzTS4hU+4/f0PO1GoIf7FTYLKTyw+l/EwLL/PPIDkxg==",
+      "path": "opentelemetry.api.providerbuilderextensions/1.21.0",
+      "hashPath": "opentelemetry.api.providerbuilderextensions.1.21.0.nupkg.sha512"
     },
-    "OpenTelemetry.Exporter.OpenTelemetryProtocol/1.20.1": {
+    "OpenTelemetry.Exporter.OpenTelemetryProtocol/1.21.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-IlO8F0Y01ki0N5hJaeFJ5j3MVYJdbyNpDF9g7goU8wA3o8r/+ir9WJNnmte7QlUzM3iSV/aIuev1fqwF1CZOqg==",
-      "path": "opentelemetry.exporter.opentelemetryprotocol/1.20.1",
-      "hashPath": "opentelemetry.exporter.opentelemetryprotocol.1.20.1.nupkg.sha512"
+      "sha512": "sha512-Xo/3lqiZhv+an00t5N9Jxt3U2vIOcY6/bu0wo5LiQrrRIwd/8dv9FdlIVB3k3ypiyG1VkbCXhWH1tiC48HQS4w==",
+      "path": "opentelemetry.exporter.opentelemetryprotocol/1.21.0",
+      "hashPath": "opentelemetry.exporter.opentelemetryprotocol.1.21.0.nupkg.sha512"
     },
-    "OpenTelemetry.Extensions.Hosting/1.20.1": {
+    "OpenTelemetry.Extensions.Hosting/1.21.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-wnoK07COxyQBR47QwP80SIO4cpD2xeF4PrBDYFXDMnhDLmOP4nN0Szy1wCBLo5UABU1I4xwWRGzZM0bFdCbRog==",
-      "path": "opentelemetry.extensions.hosting/1.20.1",
-      "hashPath": "opentelemetry.extensions.hosting.1.20.1.nupkg.sha512"
+      "sha512": "sha512-+cOZFDBLktHT8V/aUb2SXQVFNP5JrcX/F24TgHcbD2kd4SFcKlBMChYeU/K+Tg3nuL+4HAS7dcR7Y2+tcSnFbQ==",
+      "path": "opentelemetry.extensions.hosting/1.21.0",
+      "hashPath": "opentelemetry.extensions.hosting.1.21.0.nupkg.sha512"
     },
-    "OpenTelemetry.Instrumentation.AspNetCore/1.17.0": {
+    "OpenTelemetry.Instrumentation.AspNetCore/1.21.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-rGbmk1vuy1kvgZmE0ps7Vb99YZvDap6AalrrF60FwnNit1uW/PbeFZj1cpb0T8MPkYmjhBrRJ1/JB6QqXkRjHA==",
-      "path": "opentelemetry.instrumentation.aspnetcore/1.17.0",
-      "hashPath": "opentelemetry.instrumentation.aspnetcore.1.17.0.nupkg.sha512"
+      "sha512": "sha512-mHX+dOb0uGLGuVJxoKdYTsndz8pNg+Uxe7YqTp6IY3No9tmoLCiUjXf/fI82IrTRnF1PraVzU+VWymzLR1CmFw==",
+      "path": "opentelemetry.instrumentation.aspnetcore/1.21.0",
+      "hashPath": "opentelemetry.instrumentation.aspnetcore.1.21.0.nupkg.sha512"
     },
-    "OpenTelemetry.Instrumentation.Http/1.17.0": {
+    "OpenTelemetry.Instrumentation.Http/1.21.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-uTwVtxIJ/xB96wGYTaDsbkJVeCFdUxTwvrlDUn2YJixy0UuKc8DvQMzwKNJMTzNFiiyYO9c40id6tUHTmWs33A==",
-      "path": "opentelemetry.instrumentation.http/1.17.0",
-      "hashPath": "opentelemetry.instrumentation.http.1.17.0.nupkg.sha512"
+      "sha512": "sha512-sThY0J9yMUZ4yWX5/JWpRlFN0LedPpA2ZTj35Z2unkxXLcCiXxDmmlL8UkqFDR6I16E+o/bTFC1HPylr/CbJ8A==",
+      "path": "opentelemetry.instrumentation.http/1.21.0",
+      "hashPath": "opentelemetry.instrumentation.http.1.21.0.nupkg.sha512"
     },
-    "OpenTelemetry.Instrumentation.Runtime/1.17.0": {
+    "OpenTelemetry.Instrumentation.Runtime/1.21.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-HyYenisDn/xdtyVXdjImsCl+RNC2gq01N0rvSR7tsYAylXR2sxX/YgMsyTajMXA27+r1vB7lNU8cWRhV0fwL+Q==",
-      "path": "opentelemetry.instrumentation.runtime/1.17.0",
-      "hashPath": "opentelemetry.instrumentation.runtime.1.17.0.nupkg.sha512"
+      "sha512": "sha512-CpkfBbVIHR6Jn8QrGwt7RtOEDyKOHL2rs9HL+5ckzvlsvQiJ5lHD/qvB7NqJuFZIvXnACSYB7AD0ycXITPQFPg==",
+      "path": "opentelemetry.instrumentation.runtime/1.21.0",
+      "hashPath": "opentelemetry.instrumentation.runtime.1.21.0.nupkg.sha512"
     },
-    "OpenTelemetry.Instrumentation.SqlClient/1.20.2": {
+    "OpenTelemetry.Instrumentation.SqlClient/1.21.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-EajqIfveiR5tQjuDkN8KAdR2Wh9lz9G2yCfAjtZ/veQm18jnKMtY6qdp2teODRf92qZvJWtN5Qx4wuUVvHMVMQ==",
-      "path": "opentelemetry.instrumentation.sqlclient/1.20.2",
-      "hashPath": "opentelemetry.instrumentation.sqlclient.1.20.2.nupkg.sha512"
+      "sha512": "sha512-NTKS35ivMLpqWPOJlHZaNkc6y9BSw2xQ6yg4WppVgFPQmEZ2S1+GUtGzexj+usDAyiLPIXyClLEW1Bas5r2vyQ==",
+      "path": "opentelemetry.instrumentation.sqlclient/1.21.0",
+      "hashPath": "opentelemetry.instrumentation.sqlclient.1.21.0.nupkg.sha512"
     },
     "Pipelines.Sockets.Unofficial/2.2.16": {
       "type": "package",
@@ -1504,40 +2186,75 @@
       "path": "stackexchange.redis/2.13.17",
       "hashPath": "stackexchange.redis.2.13.17.nupkg.sha512"
     },
-    "Swashbuckle.AspNetCore/10.3.1": {
+    "Swashbuckle.AspNetCore/11.0.1": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-aCaJQAUxU2SZhN0lXqTfa+6/hJ7RdofjtbWu4oXSmsQ+z7WFJQvAAPrvn5rQI/ly8M/Vu381wtlbA1FUYseHPg==",
-      "path": "swashbuckle.aspnetcore/10.3.1",
-      "hashPath": "swashbuckle.aspnetcore.10.3.1.nupkg.sha512"
+      "sha512": "sha512-udw95V+yj51HjaSs0+OiLYO9KrSylm2ebPH/7N41e8qQ+k/mCtXwiWaMbAW3kOPfE4yhe5sFOd1hNV+M8fXiqA==",
+      "path": "swashbuckle.aspnetcore/11.0.1",
+      "hashPath": "swashbuckle.aspnetcore.11.0.1.nupkg.sha512"
     },
-    "Swashbuckle.AspNetCore.Swagger/10.3.1": {
+    "Swashbuckle.AspNetCore.Swagger/11.0.1": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-ZBsi9PZbuy25lUIs+4/V8pmuMqospRAX9zVmxzCm1ZRyKiXjsUL9YCyqdi7ezfDwxKuef6P0fUgVan9sLRcDJA==",
-      "path": "swashbuckle.aspnetcore.swagger/10.3.1",
-      "hashPath": "swashbuckle.aspnetcore.swagger.10.3.1.nupkg.sha512"
+      "sha512": "sha512-tTcRgM4wIEYZEHMUi0f3miviaIBrsmLtyT6Hl+cp3VBsMHkGbXgDal3QEOaMg6wU36radS2iXZakN7xMFt5u1w==",
+      "path": "swashbuckle.aspnetcore.swagger/11.0.1",
+      "hashPath": "swashbuckle.aspnetcore.swagger.11.0.1.nupkg.sha512"
     },
-    "Swashbuckle.AspNetCore.SwaggerGen/10.3.1": {
+    "Swashbuckle.AspNetCore.SwaggerGen/11.0.1": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-DMamYj+m40rOgnGdAp+4iQ+NXIMup2oYVs/zIOZtal0Dar6CXjCF9/SkepEn42TKNO29wAx0xyLfOXj1VjEIXg==",
-      "path": "swashbuckle.aspnetcore.swaggergen/10.3.1",
-      "hashPath": "swashbuckle.aspnetcore.swaggergen.10.3.1.nupkg.sha512"
+      "sha512": "sha512-QRnhVGmkzSiD+9WAlYWfCjwD1erUjQjP1Y73Q2yaw0a5RqCvXsOMqyY7gyaSAIx/Q4TWmGpcAPjWk7Z6dPipAQ==",
+      "path": "swashbuckle.aspnetcore.swaggergen/11.0.1",
+      "hashPath": "swashbuckle.aspnetcore.swaggergen.11.0.1.nupkg.sha512"
     },
-    "Swashbuckle.AspNetCore.SwaggerUI/10.3.1": {
+    "Swashbuckle.AspNetCore.SwaggerUI/11.0.1": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-kXuMIVJBDD6qMwG78VUrKy4x5Ke98HU0Q023Sf2iSBO/x45c5BuByYPAExIs9UeVsjdGGgvLWU5jK8l6MO2Z0Q==",
-      "path": "swashbuckle.aspnetcore.swaggerui/10.3.1",
-      "hashPath": "swashbuckle.aspnetcore.swaggerui.10.3.1.nupkg.sha512"
+      "sha512": "sha512-Mu0j015xm7W/Axz6J6bXrh+/qEiyUGQUIGrWWvivv732yO1LtnmyV3zRwWB1dOFvlrU/CWUZqIYe1+hIcsCacg==",
+      "path": "swashbuckle.aspnetcore.swaggerui/11.0.1",
+      "hashPath": "swashbuckle.aspnetcore.swaggerui.11.0.1.nupkg.sha512"
     },
-    "System.IO.Hashing/10.0.12": {
+    "System.Diagnostics.DiagnosticSource/11.0.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-jDix4bBMYnpZdSPcnY+KDV6ik3SRMzpMKby/bZl/XUwIiflwRNAFZ0oOl61R/pSaveIJ8t1gs2BUlrGsPs/bcg==",
-      "path": "system.io.hashing/10.0.12",
-      "hashPath": "system.io.hashing.10.0.12.nupkg.sha512"
+      "sha512": "sha512-+boRR9uSKiIPtFeRLGwO5xylhDF80xpwM+dmk5jgIqqeUKLbujGkGICMTKqQrBzKO6fIp8BU8DV6YZkQukqo3A==",
+      "path": "system.diagnostics.diagnosticsource/11.0.0",
+      "hashPath": "system.diagnostics.diagnosticsource.11.0.0.nupkg.sha512"
+    },
+    "System.Diagnostics.EventLog/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-lKore9DXE1q8o6ss6/M7++xBpn2FMS0axaAypBspYLqY5OT1ZRPLzFGwF18l61aXfXTPpwkx5tYh4zMUHoAv/g==",
+      "path": "system.diagnostics.eventlog/11.0.0",
+      "hashPath": "system.diagnostics.eventlog.11.0.0.nupkg.sha512"
+    },
+    "System.IO.Hashing/10.0.15": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-8dyz8adVemyDILwoEFTCq2NsB6XgqOgVHbnv0XgnttQac76XUR3S5L2qcIkJJqOw97mjQttCTWccyk4DKtfm3Q==",
+      "path": "system.io.hashing/10.0.15",
+      "hashPath": "system.io.hashing.10.0.15.nupkg.sha512"
+    },
+    "System.IO.Pipelines/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-F3biHUDT5JWIKhEcZrRjKuYy7XGZOe3GOU2N6rSOQeZBx+Ko/PY7K+VaC3BwD+ofQ9k0MXIhEB7uqJSRkZAkQQ==",
+      "path": "system.io.pipelines/11.0.0",
+      "hashPath": "system.io.pipelines.11.0.0.nupkg.sha512"
+    },
+    "System.Text.Encodings.Web/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-yNdu/KHBHq1rCu0d6TwKWNL1SvomZB4c/S0l4XKF1PX0gOIlPfnGVeBg7sQ3dmgy5e3UA+JGidak3abyBdlYAQ==",
+      "path": "system.text.encodings.web/11.0.0",
+      "hashPath": "system.text.encodings.web.11.0.0.nupkg.sha512"
+    },
+    "System.Text.Json/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-hyLfq7fRYbq8m3ENGqgEYkqxLeLx2xmNMlf6UG1a7RQo9OsTsfm4Ch/E6O+A5vYQ2ThneLUn1CHF644lmH5QhA==",
+      "path": "system.text.json/11.0.0",
+      "hashPath": "system.text.json.11.0.0.nupkg.sha512"
     },
     "ZstdSharp.Port/0.7.3": {
       "type": "package",

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Catalog.DAL")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+312b1375a2fc345a6f89f8070e09cd39cb24fcdf")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+903d9092dae96cedc5d3ae7878f535d3ce8c49e5")]
 [assembly: System.Reflection.AssemblyProductAttribute("Catalog.DAL")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Catalog.DAL")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -356,5 +356,5 @@
     }
   },
   "type": "object",
-  "SourceSegments": "C:\\Users\\krnkr\\.nuget\\packages\\aspire.rabbitmq.client\\13.6.4\\ConfigurationSchema.json"
+  "SourceSegments": "C:\\Users\\krnkr\\.nuget\\packages\\aspire.rabbitmq.client\\13.6.5\\ConfigurationSchema.json"
 }

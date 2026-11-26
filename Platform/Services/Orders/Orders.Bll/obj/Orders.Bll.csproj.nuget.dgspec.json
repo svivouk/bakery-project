@@ -55,11 +55,11 @@
           "dependencies": {
             "Aspire.RabbitMQ.Client": {
               "target": "Package",
-              "version": "[13.6.4, )"
+              "version": "[13.6.5, )"
             },
             "Microsoft.Extensions.Hosting.Abstractions": {
               "target": "Package",
-              "version": "[10.*, )"
+              "version": "[10.0.15, )"
             }
           },
           "imports": [
@@ -1154,11 +1154,11 @@
             },
             "Microsoft.Data.SqlClient": {
               "target": "Package",
-              "version": "[7.1.1, )"
+              "version": "[7.1.2, )"
             },
             "Microsoft.Extensions.Logging.Abstractions": {
               "target": "Package",
-              "version": "[10.0.13, )"
+              "version": "[11.0.0, )"
             }
           },
           "imports": [
