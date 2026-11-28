@@ -17,7 +17,11 @@ using Platform.EventBus;
 using Platform.EventBus.Outbox;
 
 var builder = WebApplication.CreateBuilder(args);
+
 builder.AddServiceDefaults();
+builder.AddPlatformJwtAuthentication();
+builder.AddBearerTokenForwarding();
+
 builder.AddEventBus();
 builder.Services.AddSingleton<DatabaseInitializer>();
 builder.Services.AddOutboxRelay<CatalogOutboxStore, CatalogOutboxMapper>();
@@ -83,6 +87,7 @@ var app = builder.Build();
 await app.Services.GetRequiredService<DatabaseInitializer>().InitializeAsync();
 app.UseCorrelationId();
 app.UseMiddleware<ExceptionHandlingMiddleware>();
+
 app.MapGrpcHealthChecksService();
 if (app.Environment.IsDevelopment())
 {
@@ -92,6 +97,9 @@ if (app.Environment.IsDevelopment())
     scope.ServiceProvider.GetRequiredService<IMapper>().ConfigurationProvider.AssertConfigurationIsValid();
 }
 app.MapDefaultEndpoints();
+
+app.UseAuthentication();               
+app.UseAuthorization();
 
 app.MapControllers();
 app.MapGrpcService<CatalogGrpcService>();  

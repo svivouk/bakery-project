@@ -9,6 +9,8 @@ using System.Text.Json.Serialization;
 
 var builder = WebApplication.CreateBuilder(args);
 builder.AddServiceDefaults();
+builder.AddPlatformJwtAuthentication();
+builder.AddBearerTokenForwarding();
 
 builder.Services.AddProblemDetails();
 builder.Services.ConfigureHttpJsonOptions(o =>
@@ -39,6 +41,8 @@ builder.Services.AddHealthChecks()
         failureStatus: HealthStatus.Degraded, tags: ["grpc", "downstream"], args: ["reviews-api"]);
 
 var app = builder.Build();
+app.UseAuthentication();
+app.UseAuthorization();
 app.Logger.LogInformation("Aggregator transport: {Transport}", GrpcClientsExtensions.TransportName(app.Configuration));
 app.UseCorrelationId();
 

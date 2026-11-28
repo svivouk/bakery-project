@@ -9,6 +9,7 @@ using Orders.Api.Messaging;
 using Orders.Api.Messaging.Handlers;
 using Orders.Api.Metrics;
 using Orders.Api.Middleware;
+using Orders.Api.Security;
 using Orders.Bll;
 using Orders.Dal;
 using Orders.Dal.Seeding;
@@ -27,6 +28,10 @@ try
 {
     var builder = WebApplication.CreateBuilder(args);
     builder.AddServiceDefaults();
+    builder.AddPlatformJwtAuthentication();
+    builder.AddBearerTokenForwarding();
+
+    builder.Services.AddScoped<ICurrentCustomer, CurrentCustomer>();
     builder.AddEventBus();
     builder.Services.AddEventHandler<ProductCreatedEvent, ProductCreatedHandler>();
     builder.Services.AddEventHandler<ProductPriceChangedEvent, ProductPriceChangedHandler>();
@@ -127,6 +132,9 @@ try
     if (!app.Environment.IsDevelopment())
         app.UseHttpsRedirection();
 
+    app.UseAuthentication();
+    app.UseAuthorization();
+    
     app.MapDefaultEndpoints();
     app.MapControllers();
     app.Run();

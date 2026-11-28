@@ -1984,8 +1984,10 @@
         "type": "project",
         "framework": ".NETCoreApp,Version=v10.0",
         "dependencies": {
+          "Microsoft.AspNetCore.Authentication.JwtBearer": "10.0.15",
           "Microsoft.Extensions.Http.Resilience": "11.0.1",
           "Microsoft.Extensions.ServiceDiscovery": "11.0.1",
+          "Microsoft.IdentityModel.Tokens": "8.19.2",
           "MongoDB.Driver.Core.Extensions.DiagnosticSources": "3.0.0",
           "OpenTelemetry.Exporter.OpenTelemetryProtocol": "1.21.0",
           "OpenTelemetry.Extensions.Hosting": "1.21.0",

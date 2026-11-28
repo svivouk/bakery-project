@@ -12,19 +12,14 @@ using System;
 using System.Reflection;
 
 [assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("87031c82-a757-42ac-99c0-e848bd6171d3")]
-[assembly: System.Reflection.AssemblyMetadata("dcpclipath", "C:\\Users\\krnkr\\.aspire\\bundle\\dcp\\dcp.exe")]
-[assembly: System.Reflection.AssemblyMetadata("dcpextensionpaths", "C:\\Users\\krnkr\\.aspire\\bundle\\dcp\\ext\\")]
 [assembly: System.Reflection.AssemblyMetadata("apphostprojectpath", "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.AppHost")]
 [assembly: System.Reflection.AssemblyMetadata("apphostprojectname", "Platform.AppHost.csproj")]
-[assembly: System.Reflection.AssemblyMetadata("aspiredashboardpath", "C:\\Users\\krnkr\\.aspire\\bundle\\dashboard\\Aspire.Dashboard.exe")]
-[assembly: System.Reflection.AssemblyMetadata("aspireterminalhostpath", "C:\\Users\\krnkr\\.aspire\\bundle\\managed\\aspire-managed.exe")]
-[assembly: System.Reflection.AssemblyMetadata("aspireterminalhostinvocationargs", "terminalhost")]
 [assembly: System.Reflection.AssemblyMetadataAttribute("apphostprojectbaseintermediateoutputpath", "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.AppHost\\obj" +
     "\\")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("Platform.AppHost")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+903d9092dae96cedc5d3ae7878f535d3ce8c49e5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+706276612016242270f7bfb2b7d7bee9f58cf3d7")]
 [assembly: System.Reflection.AssemblyProductAttribute("Platform.AppHost")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Platform.AppHost")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

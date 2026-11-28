@@ -20,6 +20,9 @@ using System.Text.Json.Serialization;
 
 var builder = WebApplication.CreateBuilder(args);
 builder.AddServiceDefaults();
+builder.AddPlatformJwtAuthentication();
+builder.AddBearerTokenForwarding();
+
 builder.AddRabbitMQClient("messaging");
 builder.AddEventBus();
 builder.Services.AddEventHandler<ProductRenamedEvent, ProductRenamedHandler>();
@@ -104,6 +107,9 @@ if (app.Environment.IsDevelopment())
     app.UseSwagger();
     app.UseSwaggerUI();      
 }
+app.UseAuthentication();
+app.UseAuthorization();
+
 app.MapGrpcHealthChecksService();
 app.UseAuthorization();
 app.MapControllers();
