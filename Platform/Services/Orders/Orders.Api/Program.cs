@@ -28,9 +28,17 @@ try
 {
     var builder = WebApplication.CreateBuilder(args);
     builder.AddServiceDefaults();
-    builder.AddPlatformJwtAuthentication();
     builder.AddBearerTokenForwarding();
+   
+    builder.Services.AddAuthentication()
+    .AddKeycloakJwtBearer(serviceName: "keycloak", realm: "DevRealmDrivers", options =>
+    {
+        options.Audience = "orders_api";                 
+        if (builder.Environment.IsDevelopment())
+            options.RequireHttpsMetadata = false;         
+    });
 
+    builder.Services.AddAuthorization();
     builder.Services.AddScoped<ICurrentCustomer, CurrentCustomer>();
     builder.AddEventBus();
     builder.Services.AddEventHandler<ProductCreatedEvent, ProductCreatedHandler>();
@@ -66,6 +74,7 @@ try
             context.ProblemDetails.Instance ??= context.HttpContext.Request.Path;
             context.ProblemDetails.Extensions["traceId"] = Activity.Current?.Id ?? context.HttpContext.TraceIdentifier;
         });
+
     builder.Services.AddHostedService<CatalogEventsConsumer>();
     builder.Services.AddExceptionHandler<GlobalExceptionHandler>();
     builder.Services.AddMemoryCache(o => o.SizeLimit = 10_000);
@@ -94,6 +103,8 @@ try
     });
 
     var app = builder.Build();
+    app.UseAuthentication();
+    app.UseAuthorization();
     app.UseCorrelationId();
     var dbOptions = app.Configuration.GetSection(DatabaseOptions.SectionName).Get<DatabaseOptions>() ?? new DatabaseOptions();
     var isProduction = app.Environment.IsProduction();

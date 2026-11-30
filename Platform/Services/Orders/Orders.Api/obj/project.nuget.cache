@@ -1,9 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "qU9GqHiapMM=",
+  "dgSpecHash": "HO3jjt24/ao=",
   "success": true,
   "projectFilePath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Orders\\Orders.Api\\Orders.Api.csproj",
   "expectedPackageFiles": [
+    "C:\\Users\\krnkr\\.nuget\\packages\\aspire.keycloak.authentication\\17.0.0-preview.1.26567.5\\aspire.keycloak.authentication.17.0.0-preview.1.26567.5.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\aspire.rabbitmq.client\\13.6.5\\aspire.rabbitmq.client.13.6.5.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\aspire.stackexchange.redis\\13.6.4\\aspire.stackexchange.redis.13.6.4.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\aspire.stackexchange.redis.distributedcaching\\13.6.4\\aspire.stackexchange.redis.distributedcaching.13.6.4.nupkg.sha512",
@@ -30,8 +31,9 @@
     "C:\\Users\\krnkr\\.nuget\\packages\\microelements.openapi.fluentvalidation\\7.2.2\\microelements.openapi.fluentvalidation.7.2.2.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\microelements.swashbuckle.fluentvalidation\\7.2.2\\microelements.swashbuckle.fluentvalidation.7.2.2.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\microsoft.aspnetcore.authentication.jwtbearer\\10.0.15\\microsoft.aspnetcore.authentication.jwtbearer.10.0.15.nupkg.sha512",
+    "C:\\Users\\krnkr\\.nuget\\packages\\microsoft.aspnetcore.authentication.openidconnect\\10.0.15\\microsoft.aspnetcore.authentication.openidconnect.10.0.15.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.14\\microsoft.aspnetcore.openapi.10.0.14.nupkg.sha512",
-    "C:\\Users\\krnkr\\.nuget\\packages\\microsoft.bcl.cryptography\\10.0.2\\microsoft.bcl.cryptography.10.0.2.nupkg.sha512",
+    "C:\\Users\\krnkr\\.nuget\\packages\\microsoft.bcl.cryptography\\10.0.15\\microsoft.bcl.cryptography.10.0.15.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\microsoft.build.framework\\18.0.2\\microsoft.build.framework.18.0.2.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\microsoft.codeanalysis.analyzers\\3.11.0\\microsoft.codeanalysis.analyzers.3.11.0.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\microsoft.codeanalysis.common\\5.0.0\\microsoft.codeanalysis.common.5.0.0.nupkg.sha512",

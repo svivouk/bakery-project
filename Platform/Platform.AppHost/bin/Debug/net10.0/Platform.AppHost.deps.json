@@ -9,6 +9,7 @@
       "Platform.AppHost/1.0.0": {
         "dependencies": {
           "Aspire.Hosting.AppHost": "13.6.4",
+          "Aspire.Hosting.Keycloak": "17.0.0-preview.1.26567.5",
           "Aspire.Hosting.MongoDB": "13.6.4",
           "Aspire.Hosting.RabbitMQ": "13.6.4",
           "Aspire.Hosting.Redis": "13.6.4",
@@ -18,82 +19,82 @@
           "Platform.AppHost.dll": {}
         }
       },
-      "Aspire.Hosting/13.6.4": {
+      "Aspire.Hosting/17.0.0": {
         "dependencies": {
           "AspNetCore.HealthChecks.Uris": "9.0.0",
           "Google.Protobuf": "3.36.1",
           "Grpc.AspNetCore": "2.83.0",
           "Grpc.Net.ClientFactory": "2.83.0",
-          "Hex1b": "0.168.0",
+          "Hex1b": "0.173.0",
           "KubernetesClient": "19.0.2",
           "MessagePack": "2.5.307",
           "ModelContextProtocol": "1.4.1",
           "Newtonsoft.Json": "13.0.4",
-          "OpenTelemetry.Exporter.OpenTelemetryProtocol": "1.17.0",
-          "OpenTelemetry.Extensions.Hosting": "1.17.0",
+          "OpenTelemetry.Exporter.OpenTelemetryProtocol": "1.18.0",
+          "OpenTelemetry.Extensions.Hosting": "1.18.0",
           "Polly.Core": "8.7.0",
           "Semver": "3.0.0",
           "StreamJsonRpc": "2.25.29",
-          "System.IO.Hashing": "10.0.12",
+          "System.IO.Hashing": "10.0.15",
           "YamlDotNet": "18.1.0"
         },
         "runtime": {
-          "lib/net8.0/Aspire.Hosting.dll": {
-            "assemblyVersion": "13.6.4.0",
-            "fileVersion": "13.600.426.52311",
+          "lib/net10.0/Aspire.Hosting.dll": {
+            "assemblyVersion": "17.0.0.0",
+            "fileVersion": "17.0.26.56705",
             "localPath": "Aspire.Hosting.dll"
           }
         },
         "resources": {
-          "lib/net8.0/cs/Aspire.Hosting.resources.dll": {
+          "lib/net10.0/cs/Aspire.Hosting.resources.dll": {
             "locale": "cs",
             "localPath": "cs/Aspire.Hosting.resources.dll"
           },
-          "lib/net8.0/de/Aspire.Hosting.resources.dll": {
+          "lib/net10.0/de/Aspire.Hosting.resources.dll": {
             "locale": "de",
             "localPath": "de/Aspire.Hosting.resources.dll"
           },
-          "lib/net8.0/es/Aspire.Hosting.resources.dll": {
+          "lib/net10.0/es/Aspire.Hosting.resources.dll": {
             "locale": "es",
             "localPath": "es/Aspire.Hosting.resources.dll"
           },
-          "lib/net8.0/fr/Aspire.Hosting.resources.dll": {
+          "lib/net10.0/fr/Aspire.Hosting.resources.dll": {
             "locale": "fr",
             "localPath": "fr/Aspire.Hosting.resources.dll"
           },
-          "lib/net8.0/it/Aspire.Hosting.resources.dll": {
+          "lib/net10.0/it/Aspire.Hosting.resources.dll": {
             "locale": "it",
             "localPath": "it/Aspire.Hosting.resources.dll"
           },
-          "lib/net8.0/ja/Aspire.Hosting.resources.dll": {
+          "lib/net10.0/ja/Aspire.Hosting.resources.dll": {
             "locale": "ja",
             "localPath": "ja/Aspire.Hosting.resources.dll"
           },
-          "lib/net8.0/ko/Aspire.Hosting.resources.dll": {
+          "lib/net10.0/ko/Aspire.Hosting.resources.dll": {
             "locale": "ko",
             "localPath": "ko/Aspire.Hosting.resources.dll"
           },
-          "lib/net8.0/pl/Aspire.Hosting.resources.dll": {
+          "lib/net10.0/pl/Aspire.Hosting.resources.dll": {
             "locale": "pl",
             "localPath": "pl/Aspire.Hosting.resources.dll"
           },
-          "lib/net8.0/pt-BR/Aspire.Hosting.resources.dll": {
+          "lib/net10.0/pt-BR/Aspire.Hosting.resources.dll": {
             "locale": "pt-BR",
             "localPath": "pt-BR/Aspire.Hosting.resources.dll"
           },
-          "lib/net8.0/ru/Aspire.Hosting.resources.dll": {
+          "lib/net10.0/ru/Aspire.Hosting.resources.dll": {
             "locale": "ru",
             "localPath": "ru/Aspire.Hosting.resources.dll"
           },
-          "lib/net8.0/tr/Aspire.Hosting.resources.dll": {
+          "lib/net10.0/tr/Aspire.Hosting.resources.dll": {
             "locale": "tr",
             "localPath": "tr/Aspire.Hosting.resources.dll"
           },
-          "lib/net8.0/zh-Hans/Aspire.Hosting.resources.dll": {
+          "lib/net10.0/zh-Hans/Aspire.Hosting.resources.dll": {
             "locale": "zh-Hans",
             "localPath": "zh-Hans/Aspire.Hosting.resources.dll"
           },
-          "lib/net8.0/zh-Hant/Aspire.Hosting.resources.dll": {
+          "lib/net10.0/zh-Hant/Aspire.Hosting.resources.dll": {
             "locale": "zh-Hant",
             "localPath": "zh-Hant/Aspire.Hosting.resources.dll"
           }
@@ -102,21 +103,21 @@
       "Aspire.Hosting.AppHost/13.6.4": {
         "dependencies": {
           "AspNetCore.HealthChecks.Uris": "9.0.0",
-          "Aspire.Hosting": "13.6.4",
+          "Aspire.Hosting": "17.0.0",
           "Google.Protobuf": "3.36.1",
           "Grpc.AspNetCore": "2.83.0",
           "Grpc.Net.ClientFactory": "2.83.0",
-          "Hex1b": "0.168.0",
+          "Hex1b": "0.173.0",
           "KubernetesClient": "19.0.2",
           "MessagePack": "2.5.307",
           "ModelContextProtocol": "1.4.1",
           "Newtonsoft.Json": "13.0.4",
-          "OpenTelemetry.Exporter.OpenTelemetryProtocol": "1.17.0",
-          "OpenTelemetry.Extensions.Hosting": "1.17.0",
+          "OpenTelemetry.Exporter.OpenTelemetryProtocol": "1.18.0",
+          "OpenTelemetry.Extensions.Hosting": "1.18.0",
           "Polly.Core": "8.7.0",
           "Semver": "3.0.0",
           "StreamJsonRpc": "2.25.29",
-          "System.IO.Hashing": "10.0.12",
+          "System.IO.Hashing": "10.0.15",
           "YamlDotNet": "18.1.0"
         },
         "runtime": {
@@ -127,27 +128,55 @@
           }
         }
       },
+      "Aspire.Hosting.Keycloak/17.0.0-preview.1.26567.5": {
+        "dependencies": {
+          "AspNetCore.HealthChecks.Uris": "9.0.0",
+          "Aspire.Hosting": "17.0.0",
+          "Google.Protobuf": "3.36.1",
+          "Grpc.AspNetCore": "2.83.0",
+          "Grpc.Net.ClientFactory": "2.83.0",
+          "Hex1b": "0.173.0",
+          "KubernetesClient": "19.0.2",
+          "MessagePack": "2.5.307",
+          "ModelContextProtocol": "1.4.1",
+          "Newtonsoft.Json": "13.0.4",
+          "OpenTelemetry.Exporter.OpenTelemetryProtocol": "1.18.0",
+          "OpenTelemetry.Extensions.Hosting": "1.18.0",
+          "Polly.Core": "8.7.0",
+          "Semver": "3.0.0",
+          "StreamJsonRpc": "2.25.29",
+          "System.IO.Hashing": "10.0.15",
+          "YamlDotNet": "18.1.0"
+        },
+        "runtime": {
+          "lib/net10.0/Aspire.Hosting.Keycloak.dll": {
+            "assemblyVersion": "17.0.0.0",
+            "fileVersion": "17.0.26.56705",
+            "localPath": "Aspire.Hosting.Keycloak.dll"
+          }
+        }
+      },
       "Aspire.Hosting.MongoDB/13.6.4": {
         "dependencies": {
           "AspNetCore.HealthChecks.MongoDb": "9.0.0",
           "AspNetCore.HealthChecks.Uris": "9.0.0",
-          "Aspire.Hosting": "13.6.4",
+          "Aspire.Hosting": "17.0.0",
           "DnsClient": "1.8.0",
           "Google.Protobuf": "3.36.1",
           "Grpc.AspNetCore": "2.83.0",
           "Grpc.Net.ClientFactory": "2.83.0",
-          "Hex1b": "0.168.0",
+          "Hex1b": "0.173.0",
           "KubernetesClient": "19.0.2",
           "MessagePack": "2.5.307",
           "ModelContextProtocol": "1.4.1",
           "MongoDB.Driver": "3.9.0",
           "Newtonsoft.Json": "13.0.4",
-          "OpenTelemetry.Exporter.OpenTelemetryProtocol": "1.17.0",
-          "OpenTelemetry.Extensions.Hosting": "1.17.0",
+          "OpenTelemetry.Exporter.OpenTelemetryProtocol": "1.18.0",
+          "OpenTelemetry.Extensions.Hosting": "1.18.0",
           "Polly.Core": "8.7.0",
           "Semver": "3.0.0",
           "StreamJsonRpc": "2.25.29",
-          "System.IO.Hashing": "10.0.12",
+          "System.IO.Hashing": "10.0.15",
           "YamlDotNet": "18.1.0"
         },
         "runtime": {
@@ -162,22 +191,22 @@
         "dependencies": {
           "AspNetCore.HealthChecks.Rabbitmq": "9.0.0",
           "AspNetCore.HealthChecks.Uris": "9.0.0",
-          "Aspire.Hosting": "13.6.4",
+          "Aspire.Hosting": "17.0.0",
           "Google.Protobuf": "3.36.1",
           "Grpc.AspNetCore": "2.83.0",
           "Grpc.Net.ClientFactory": "2.83.0",
-          "Hex1b": "0.168.0",
+          "Hex1b": "0.173.0",
           "KubernetesClient": "19.0.2",
           "MessagePack": "2.5.307",
           "ModelContextProtocol": "1.4.1",
           "Newtonsoft.Json": "13.0.4",
-          "OpenTelemetry.Exporter.OpenTelemetryProtocol": "1.17.0",
-          "OpenTelemetry.Extensions.Hosting": "1.17.0",
+          "OpenTelemetry.Exporter.OpenTelemetryProtocol": "1.18.0",
+          "OpenTelemetry.Extensions.Hosting": "1.18.0",
           "Polly.Core": "8.7.0",
           "RabbitMQ.Client": "7.2.2",
           "Semver": "3.0.0",
           "StreamJsonRpc": "2.25.29",
-          "System.IO.Hashing": "10.0.12",
+          "System.IO.Hashing": "10.0.15",
           "YamlDotNet": "18.1.0"
         },
         "runtime": {
@@ -192,22 +221,22 @@
         "dependencies": {
           "AspNetCore.HealthChecks.Redis": "9.0.0",
           "AspNetCore.HealthChecks.Uris": "9.0.0",
-          "Aspire.Hosting": "13.6.4",
+          "Aspire.Hosting": "17.0.0",
           "Google.Protobuf": "3.36.1",
           "Grpc.AspNetCore": "2.83.0",
           "Grpc.Net.ClientFactory": "2.83.0",
-          "Hex1b": "0.168.0",
+          "Hex1b": "0.173.0",
           "KubernetesClient": "19.0.2",
           "MessagePack": "2.5.307",
           "ModelContextProtocol": "1.4.1",
           "Newtonsoft.Json": "13.0.4",
-          "OpenTelemetry.Exporter.OpenTelemetryProtocol": "1.17.0",
-          "OpenTelemetry.Extensions.Hosting": "1.17.0",
+          "OpenTelemetry.Exporter.OpenTelemetryProtocol": "1.18.0",
+          "OpenTelemetry.Extensions.Hosting": "1.18.0",
           "Polly.Core": "8.7.0",
           "Semver": "3.0.0",
           "StackExchange.Redis": "2.13.17",
           "StreamJsonRpc": "2.25.29",
-          "System.IO.Hashing": "10.0.12",
+          "System.IO.Hashing": "10.0.15",
           "YamlDotNet": "18.1.0"
         },
         "runtime": {
@@ -222,23 +251,23 @@
         "dependencies": {
           "AspNetCore.HealthChecks.SqlServer": "9.0.0",
           "AspNetCore.HealthChecks.Uris": "9.0.0",
-          "Aspire.Hosting": "13.6.4",
+          "Aspire.Hosting": "17.0.0",
           "Google.Protobuf": "3.36.1",
           "Grpc.AspNetCore": "2.83.0",
           "Grpc.Net.ClientFactory": "2.83.0",
-          "Hex1b": "0.168.0",
+          "Hex1b": "0.173.0",
           "KubernetesClient": "19.0.2",
           "MessagePack": "2.5.307",
           "Microsoft.Bcl.Cryptography": "10.0.12",
           "Microsoft.Data.SqlClient": "7.0.2",
           "ModelContextProtocol": "1.4.1",
           "Newtonsoft.Json": "13.0.4",
-          "OpenTelemetry.Exporter.OpenTelemetryProtocol": "1.17.0",
-          "OpenTelemetry.Extensions.Hosting": "1.17.0",
+          "OpenTelemetry.Exporter.OpenTelemetryProtocol": "1.18.0",
+          "OpenTelemetry.Extensions.Hosting": "1.18.0",
           "Polly.Core": "8.7.0",
           "Semver": "3.0.0",
           "StreamJsonRpc": "2.25.29",
-          "System.IO.Hashing": "10.0.12",
+          "System.IO.Hashing": "10.0.15",
           "YamlDotNet": "18.1.0"
         },
         "runtime": {
@@ -409,9 +438,9 @@
           }
         }
       },
-      "Hex1b/0.168.0": {
+      "Hex1b/0.173.0": {
         "dependencies": {
-          "QRCoder": "1.7.0"
+          "QRCoder": "1.8.0"
         },
         "runtime": {
           "lib/net8.0/Hex1b.dll": {
@@ -994,59 +1023,59 @@
           }
         }
       },
-      "OpenTelemetry/1.17.0": {
+      "OpenTelemetry/1.18.0": {
         "dependencies": {
-          "OpenTelemetry.Api.ProviderBuilderExtensions": "1.17.0"
+          "OpenTelemetry.Api.ProviderBuilderExtensions": "1.18.0"
         },
         "runtime": {
           "lib/net10.0/OpenTelemetry.dll": {
             "assemblyVersion": "1.0.0.0",
-            "fileVersion": "1.17.0.2115",
+            "fileVersion": "1.18.0.2160",
             "localPath": "OpenTelemetry.dll"
           }
         }
       },
-      "OpenTelemetry.Api/1.17.0": {
+      "OpenTelemetry.Api/1.18.0": {
         "runtime": {
           "lib/net10.0/OpenTelemetry.Api.dll": {
             "assemblyVersion": "1.0.0.0",
-            "fileVersion": "1.17.0.2115",
+            "fileVersion": "1.18.0.2160",
             "localPath": "OpenTelemetry.Api.dll"
           }
         }
       },
-      "OpenTelemetry.Api.ProviderBuilderExtensions/1.17.0": {
+      "OpenTelemetry.Api.ProviderBuilderExtensions/1.18.0": {
         "dependencies": {
-          "OpenTelemetry.Api": "1.17.0"
+          "OpenTelemetry.Api": "1.18.0"
         },
         "runtime": {
           "lib/net10.0/OpenTelemetry.Api.ProviderBuilderExtensions.dll": {
             "assemblyVersion": "1.0.0.0",
-            "fileVersion": "1.17.0.2115",
+            "fileVersion": "1.18.0.2160",
             "localPath": "OpenTelemetry.Api.ProviderBuilderExtensions.dll"
           }
         }
       },
-      "OpenTelemetry.Exporter.OpenTelemetryProtocol/1.17.0": {
+      "OpenTelemetry.Exporter.OpenTelemetryProtocol/1.18.0": {
         "dependencies": {
-          "OpenTelemetry": "1.17.0"
+          "OpenTelemetry": "1.18.0"
         },
         "runtime": {
           "lib/net10.0/OpenTelemetry.Exporter.OpenTelemetryProtocol.dll": {
             "assemblyVersion": "1.0.0.0",
-            "fileVersion": "1.17.0.2115",
+            "fileVersion": "1.18.0.2160",
             "localPath": "OpenTelemetry.Exporter.OpenTelemetryProtocol.dll"
           }
         }
       },
-      "OpenTelemetry.Extensions.Hosting/1.17.0": {
+      "OpenTelemetry.Extensions.Hosting/1.18.0": {
         "dependencies": {
-          "OpenTelemetry": "1.17.0"
+          "OpenTelemetry": "1.18.0"
         },
         "runtime": {
           "lib/net10.0/OpenTelemetry.Extensions.Hosting.dll": {
             "assemblyVersion": "1.0.0.0",
-            "fileVersion": "1.17.0.2115",
+            "fileVersion": "1.18.0.2160",
             "localPath": "OpenTelemetry.Extensions.Hosting.dll"
           }
         }
@@ -1078,14 +1107,14 @@
           }
         }
       },
-      "QRCoder/1.7.0": {
+      "QRCoder/1.8.0": {
         "dependencies": {
           "System.Drawing.Common": "6.0.0"
         },
         "runtime": {
           "lib/net6.0/QRCoder.dll": {
-            "assemblyVersion": "1.7.0.0",
-            "fileVersion": "1.7.0.0",
+            "assemblyVersion": "1.8.0.0",
+            "fileVersion": "1.8.0.0",
             "localPath": "QRCoder.dll"
           }
         }
@@ -1129,7 +1158,7 @@
       "StackExchange.Redis/2.13.17": {
         "dependencies": {
           "Pipelines.Sockets.Unofficial": "2.2.16",
-          "System.IO.Hashing": "10.0.12"
+          "System.IO.Hashing": "10.0.15"
         },
         "runtime": {
           "lib/net10.0/StackExchange.Redis.dll": {
@@ -1263,11 +1292,11 @@
           }
         }
       },
-      "System.IO.Hashing/10.0.12": {
+      "System.IO.Hashing/10.0.15": {
         "runtime": {
           "lib/net10.0/System.IO.Hashing.dll": {
-            "assemblyVersion": "10.0.0.12",
-            "fileVersion": "10.0.1226.42308",
+            "assemblyVersion": "10.0.0.15",
+            "fileVersion": "10.0.1526.53008",
             "localPath": "System.IO.Hashing.dll"
           }
         }
@@ -1307,12 +1336,12 @@
       "serviceable": false,
       "sha512": ""
     },
-    "Aspire.Hosting/13.6.4": {
+    "Aspire.Hosting/17.0.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-B9H7ttsmjUB+6dbkPTZ6yck25+RRj7gAGWRlqPbeWnn1FtoENET3QFgx8NZ8McFzTzSyPcmgy7OmsaYepEJ3GQ==",
-      "path": "aspire.hosting/13.6.4",
-      "hashPath": "aspire.hosting.13.6.4.nupkg.sha512"
+      "sha512": "sha512-Yk+rWXPLZ195FQFs2OWrGLBdvtzKiG6Y6HYlE2pxppLaoKdbv+GZe18Ez/1L0YbSRzAcuYI5342+CG5mYFirPg==",
+      "path": "aspire.hosting/17.0.0",
+      "hashPath": "aspire.hosting.17.0.0.nupkg.sha512"
     },
     "Aspire.Hosting.AppHost/13.6.4": {
       "type": "package",
@@ -1320,6 +1349,13 @@
       "sha512": "sha512-bHDwJmvFRVsOTFhgaIUDIQO8Qqq22ZcnUfDflTiaq95rDBBiNjattsAATkwpHDp6/JuKHF0dBB/nF22V0/rUtA==",
       "path": "aspire.hosting.apphost/13.6.4",
       "hashPath": "aspire.hosting.apphost.13.6.4.nupkg.sha512"
+    },
+    "Aspire.Hosting.Keycloak/17.0.0-preview.1.26567.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-gEC65BVJ3M54JM2L81xGahC4TvoIHQ6MdpVPFqlCmASEaen8GwbeoU+bHZ5EUqy4Dsgo3LSdkCWDhMrEgjzq9g==",
+      "path": "aspire.hosting.keycloak/17.0.0-preview.1.26567.5",
+      "hashPath": "aspire.hosting.keycloak.17.0.0-preview.1.26567.5.nupkg.sha512"
     },
     "Aspire.Hosting.MongoDB/13.6.4": {
       "type": "package",
@@ -1454,12 +1490,12 @@
       "path": "grpc.net.common/2.83.0",
       "hashPath": "grpc.net.common.2.83.0.nupkg.sha512"
     },
-    "Hex1b/0.168.0": {
+    "Hex1b/0.173.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-I68ObMxgg1IieXpiq2KlWaBFKquSxmaLH1j8AtyjEqqfunzf8bsDKpp+JVEseXHVUILR/e49lbreQ2OBnVqrZw==",
-      "path": "hex1b/0.168.0",
-      "hashPath": "hex1b.0.168.0.nupkg.sha512"
+      "sha512": "sha512-OFt0LpfwHb4ZTNuDQ7Sez9kHvcWk9R9TSo6/yQ7T86CfVYdlndw6HZAzHxXj099jXK5t0ukPDp+EGKazfRLFVg==",
+      "path": "hex1b/0.173.0",
+      "hashPath": "hex1b.0.173.0.nupkg.sha512"
     },
     "KubernetesClient/19.0.2": {
       "type": "package",
@@ -1650,40 +1686,40 @@
       "path": "newtonsoft.json/13.0.4",
       "hashPath": "newtonsoft.json.13.0.4.nupkg.sha512"
     },
-    "OpenTelemetry/1.17.0": {
+    "OpenTelemetry/1.18.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-rMLOTftlMlTm7+MSrvXDHnJRjVkROFNKXHZrYjOsX+LankaFG7QSflx7qRRGjoqZoirohnxmJQ7GEb9occO4Gg==",
-      "path": "opentelemetry/1.17.0",
-      "hashPath": "opentelemetry.1.17.0.nupkg.sha512"
+      "sha512": "sha512-13AKxycK+olOLe061MjliPTNBR/DUkjyRr0b9zwUhKyMjFS8lXS7G31R85rkbM55up2YFmdykWdAw2giBDJpiQ==",
+      "path": "opentelemetry/1.18.0",
+      "hashPath": "opentelemetry.1.18.0.nupkg.sha512"
     },
-    "OpenTelemetry.Api/1.17.0": {
+    "OpenTelemetry.Api/1.18.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-mSBxzomZgHIJu9CyVNqyDu/n2JHEtqVgfcCD1Br0cV5iLYogjZOMqhlVLt99PEp+0KGBNUR3GXgeOdN2GR3F9g==",
-      "path": "opentelemetry.api/1.17.0",
-      "hashPath": "opentelemetry.api.1.17.0.nupkg.sha512"
+      "sha512": "sha512-Dhzm5oughIY9EWckt2J1yXcEbXpki5WCL2q7prJoYxzH6C7jdkfGtPMTkUVZZ4AhjJKzQnlC+kLSIlmIVwC4Vw==",
+      "path": "opentelemetry.api/1.18.0",
+      "hashPath": "opentelemetry.api.1.18.0.nupkg.sha512"
     },
-    "OpenTelemetry.Api.ProviderBuilderExtensions/1.17.0": {
+    "OpenTelemetry.Api.ProviderBuilderExtensions/1.18.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-Xgc3Qf9B9TFMFpx6exTdGqMWuYIT2miNzkdMPutVvT9YuMFaEovXWke1Gb6z8NxYaQbbGF38vYLuSg1JCeui5Q==",
-      "path": "opentelemetry.api.providerbuilderextensions/1.17.0",
-      "hashPath": "opentelemetry.api.providerbuilderextensions.1.17.0.nupkg.sha512"
+      "sha512": "sha512-io6A6PJFp3vIObRGf6oPjdHsdglkinXt/0SpTDJHrVnsLxUtOzwh/QwTsnhBJ43wJ6QcGMkyNzsSSY8XEB1Q5Q==",
+      "path": "opentelemetry.api.providerbuilderextensions/1.18.0",
+      "hashPath": "opentelemetry.api.providerbuilderextensions.1.18.0.nupkg.sha512"
     },
-    "OpenTelemetry.Exporter.OpenTelemetryProtocol/1.17.0": {
+    "OpenTelemetry.Exporter.OpenTelemetryProtocol/1.18.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-R1omQOrQpGlS0Cp5UIr/TAiuEA48JrPlgr1NPV5gESiTU7HhWU+ILe2EBSYb1fKdsSavZ7nZkHcUxAzofPqr2A==",
-      "path": "opentelemetry.exporter.opentelemetryprotocol/1.17.0",
-      "hashPath": "opentelemetry.exporter.opentelemetryprotocol.1.17.0.nupkg.sha512"
+      "sha512": "sha512-Et3WAviooKGObZjUZN8d6eTsdJs1YM3ZoN+KlWSAHksTmHG1nyGi9XGo2wb0fkFMWK0g80FOPdR1njg52Dm+aw==",
+      "path": "opentelemetry.exporter.opentelemetryprotocol/1.18.0",
+      "hashPath": "opentelemetry.exporter.opentelemetryprotocol.1.18.0.nupkg.sha512"
     },
-    "OpenTelemetry.Extensions.Hosting/1.17.0": {
+    "OpenTelemetry.Extensions.Hosting/1.18.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-t1OwL/4qgboGMobYVT+UV5zgWnFqCp4Pw8lcsmzh8m2K8PQsTKkyxrC32tqYTMYny3GOW4q5cltE3dTVzLmRew==",
-      "path": "opentelemetry.extensions.hosting/1.17.0",
-      "hashPath": "opentelemetry.extensions.hosting.1.17.0.nupkg.sha512"
+      "sha512": "sha512-u+JMA82H65MKwMvd2qUpL8C2qE4Jux2nvX9hmy036UK/Apv2YyIRYCttF/vlX6nMPcAKI8BXkscmL4QG3C69fw==",
+      "path": "opentelemetry.extensions.hosting/1.18.0",
+      "hashPath": "opentelemetry.extensions.hosting.1.18.0.nupkg.sha512"
     },
     "Pipelines.Sockets.Unofficial/2.2.16": {
       "type": "package",
@@ -1706,12 +1742,12 @@
       "path": "polytype/1.3.1",
       "hashPath": "polytype.1.3.1.nupkg.sha512"
     },
-    "QRCoder/1.7.0": {
+    "QRCoder/1.8.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-6R3hQkayihGIDjp3F1nLRDBWG+nqahGyOY2+fH4Rll16Vad67oaUUfHkOiMWKiJFnGh+PIGDfUos+0R9m54O1g==",
-      "path": "qrcoder/1.7.0",
-      "hashPath": "qrcoder.1.7.0.nupkg.sha512"
+      "sha512": "sha512-RuvX3PEXU6pbY/I5ItAk800jm62r+YnoPLgyS2WTgwxkOnGkOfU9ORiipHUF0LkLyqM8rlroUCA319JjRYfRFQ==",
+      "path": "qrcoder/1.8.0",
+      "hashPath": "qrcoder.1.8.0.nupkg.sha512"
     },
     "RabbitMQ.Client/7.2.2": {
       "type": "package",
@@ -1776,12 +1812,12 @@
       "path": "system.identitymodel.tokens.jwt/8.16.0",
       "hashPath": "system.identitymodel.tokens.jwt.8.16.0.nupkg.sha512"
     },
-    "System.IO.Hashing/10.0.12": {
+    "System.IO.Hashing/10.0.15": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-jDix4bBMYnpZdSPcnY+KDV6ik3SRMzpMKby/bZl/XUwIiflwRNAFZ0oOl61R/pSaveIJ8t1gs2BUlrGsPs/bcg==",
-      "path": "system.io.hashing/10.0.12",
-      "hashPath": "system.io.hashing.10.0.12.nupkg.sha512"
+      "sha512": "sha512-8dyz8adVemyDILwoEFTCq2NsB6XgqOgVHbnv0XgnttQac76XUR3S5L2qcIkJJqOw97mjQttCTWccyk4DKtfm3Q==",
+      "path": "system.io.hashing/10.0.15",
+      "hashPath": "system.io.hashing.10.0.15.nupkg.sha512"
     },
     "System.Security.Cryptography.ProtectedData/9.0.13": {
       "type": "package",

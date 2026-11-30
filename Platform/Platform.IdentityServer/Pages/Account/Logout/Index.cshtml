@@ -1,0 +1,10 @@
+@page
+@model IdentityServer.Pages.Account.Logout.IndexModel
+<div class="card">
+    <h1>Вихід</h1>
+    <p>Ви справді хочете вийти?</p>
+    <form method="post">
+        <input type="hidden" asp-for="LogoutId" />
+        <button class="btn primary">Так, вийти</button>
+    </form>
+</div>

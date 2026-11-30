@@ -1,0 +1,7 @@
+@page
+@model IdentityServer.Pages.Home.Error.IndexModel
+<div class="card">
+    <h1>Сталася помилка</h1>
+    <p>@Model.Error</p>
+    @if (!string.IsNullOrEmpty(Model.Description)) { <p>@Model.Description</p> }
+</div>

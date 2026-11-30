@@ -19,7 +19,9 @@ C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\bin\Debug\net10.0\Grpc.Net.Client.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\bin\Debug\net10.0\Grpc.Net.ClientFactory.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\bin\Debug\net10.0\Grpc.Net.Common.dll
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\bin\Debug\net10.0\Microsoft.Extensions.AmbientMetadata.Application.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\bin\Debug\net10.0\Microsoft.Extensions.Caching.StackExchangeRedis.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\bin\Debug\net10.0\Microsoft.Extensions.Compliance.Abstractions.dll
@@ -34,6 +36,12 @@ C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\bin\Debug\net10.0\Microsoft.Extensions.ServiceDiscovery.Abstractions.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\bin\Debug\net10.0\Microsoft.Extensions.Telemetry.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\bin\Debug\net10.0\Microsoft.Extensions.Telemetry.Abstractions.dll
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\bin\Debug\net10.0\Microsoft.OpenApi.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\bin\Debug\net10.0\MongoDB.Bson.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\bin\Debug\net10.0\MongoDB.Driver.dll
@@ -66,6 +74,7 @@ C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\bin\Debug\net10.0\Snappier.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\bin\Debug\net10.0\StackExchange.Redis.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\bin\Debug\net10.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\bin\Debug\net10.0\System.IO.Hashing.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\bin\Debug\net10.0\ZstdSharp.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\bin\Debug\net10.0\Platform.ServiceDefaults.dll
@@ -105,4 +114,4 @@ C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\obj\Debug\net10.0\Platform.Aggregator.pdb
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\obj\Debug\net10.0\Platform.Aggregator.genruntimeconfig.cache
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\obj\Debug\net10.0\ref\Platform.Aggregator.dll
-C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\obj\Debug\net10.0\compressed\inh50xmsun-{0}-przxbdeyjy-przxbdeyjy.gz
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\obj\Debug\net10.0\compressed\inh50xmsun-{0}-k9eshj8z0n-k9eshj8z0n.gz

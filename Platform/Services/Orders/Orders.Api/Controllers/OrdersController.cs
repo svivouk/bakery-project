@@ -14,6 +14,7 @@ namespace Orders.Api.Controllers
     public sealed class OrdersController(IOrderService service, ICurrentCustomer currentCustomer) : ControllerBase
     {
         [HttpPost]
+        [Authorize(Policy = PlatformScopes.OrdersWrite)]
         [ProducesResponseType(typeof(OrderDto), StatusCodes.Status201Created)]
         [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status400BadRequest)]
         [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status403Forbidden)]
@@ -21,8 +22,7 @@ namespace Orders.Api.Controllers
         [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status409Conflict)]
         public async Task<ActionResult<OrderDto>> Place(PlaceOrderRequest request, CancellationToken cancellationToken)
         {
-            // Замовлення можна оформити лише на себе (Admin: на будь-кого).
-            if (!User.IsAdmin())
+            if (!HasFullAccess)
             {
                 var customerId = await currentCustomer.GetIdAsync(User, cancellationToken);
                 if (customerId is null) return NoCustomerProfile();
@@ -36,22 +36,24 @@ namespace Orders.Api.Controllers
         }
 
         [HttpGet]
+        [Authorize(Policy = PlatformScopes.OrdersRead)]
         [ProducesResponseType(typeof(PagedResult<OrderSummaryDto>), StatusCodes.Status200OK)]
         [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status403Forbidden)]
         public async Task<ActionResult<PagedResult<OrderSummaryDto>>> List(
             [FromQuery] OrderListQuery query, CancellationToken cancellationToken)
         {
-            if (!User.IsAdmin())
+            if (!HasFullAccess)
             {
                 var customerId = await currentCustomer.GetIdAsync(User, cancellationToken);
                 if (customerId is null) return NoCustomerProfile();
-                query.CustomerId = customerId;          
+                query.CustomerId = customerId;         
             }
 
             return Ok(await service.ListAsync(query, cancellationToken));
         }
 
         [HttpGet("{id:guid}")]
+        [Authorize(Policy = PlatformScopes.OrdersRead)]
         [ProducesResponseType(typeof(OrderDto), StatusCodes.Status200OK)]
         [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status403Forbidden)]
         [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status404NotFound)]
@@ -59,14 +61,15 @@ namespace Orders.Api.Controllers
         {
             var order = await service.GetAsync(id, cancellationToken);
 
-            if (!User.IsAdmin() && await currentCustomer.GetIdAsync(User, cancellationToken) != order.CustomerId)
+            if (!HasFullAccess && await currentCustomer.GetIdAsync(User, cancellationToken) != order.CustomerId)
                 return Problem(statusCode: 403, title: "Доступ заборонено", detail: "Це замовлення належить іншому користувачу.");
 
             return Ok(order);
         }
 
         [HttpPut("{id:guid}/status")]
-        [Authorize(Roles = PlatformRoles.Admin)]
+        [Authorize(Policy = PlatformScopes.OrdersWrite)]
+        [Authorize(Roles = PlatformRoles.Admin)]     
         [ProducesResponseType(StatusCodes.Status204NoContent)]
         [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status400BadRequest)]
         [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status403Forbidden)]
@@ -77,6 +80,8 @@ namespace Orders.Api.Controllers
             await service.ChangeStatusAsync(id, request, cancellationToken);
             return NoContent();
         }
+
+        private bool HasFullAccess => User.IsAdmin() || User.IsMachine();
 
         private ObjectResult NoCustomerProfile() => Problem(statusCode: 403, title: "Немає профілю клієнта",
             detail: "Для email вашого облікового запису немає клієнта в системі замовлень.");

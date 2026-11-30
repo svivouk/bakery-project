@@ -6,6 +6,7 @@ C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.AppHost\bin\Debug\net10.0\Platform.AppHost.pdb
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.AppHost\bin\Debug\net10.0\Aspire.Hosting.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.AppHost\bin\Debug\net10.0\Aspire.Hosting.AppHost.dll
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.AppHost\bin\Debug\net10.0\Aspire.Hosting.Keycloak.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.AppHost\bin\Debug\net10.0\Aspire.Hosting.MongoDB.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.AppHost\bin\Debug\net10.0\Aspire.Hosting.RabbitMQ.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.AppHost\bin\Debug\net10.0\Aspire.Hosting.Redis.dll
@@ -162,11 +163,12 @@ C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.AppHost\obj\Debug\net10.0\Platform.AppHost.AssemblyInfoInputs.cache
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.AppHost\obj\Debug\net10.0\Platform.AppHost.AssemblyInfo.cs
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.AppHost\obj\Debug\net10.0\Platform.AppHost.csproj.CoreCompileInputs.cache
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.AppHost\obj\Debug\net10.0\Aspire\references\Platform_ApiGateway.ProjectMetadata.g.cs
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.AppHost\obj\Debug\net10.0\Aspire\references\Platform_IdentityServer.ProjectMetadata.g.cs
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.AppHost\obj\Debug\net10.0\Aspire\references\Auth_Api.ProjectMetadata.g.cs
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.AppHost\obj\Debug\net10.0\Aspire\references\Orders_Api.ProjectMetadata.g.cs
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.AppHost\obj\Debug\net10.0\Aspire\references\Catalog_API.ProjectMetadata.g.cs
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.AppHost\obj\Debug\net10.0\Aspire\references\Reviews_WebApi.ProjectMetadata.g.cs
-C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.AppHost\obj\Debug\net10.0\Aspire\references\Platform_ApiGateway.ProjectMetadata.g.cs
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.AppHost\obj\Debug\net10.0\Aspire\references\Platform_Aggregator.ProjectMetadata.g.cs
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.AppHost\obj\Debug\net10.0\Aspire\references\_AppHost.ProjectMetadata.g.cs
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.AppHost\obj\Debug\net10.0\Platform.AppHost.sourcelink.json

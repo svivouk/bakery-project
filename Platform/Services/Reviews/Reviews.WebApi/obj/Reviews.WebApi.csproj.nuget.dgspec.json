@@ -2072,6 +2072,10 @@
               "target": "Package",
               "version": "[9.0.0, )"
             },
+            "Aspire.Keycloak.Authentication": {
+              "target": "Package",
+              "version": "[17.0.0-preview.1.26567.5, )"
+            },
             "Aspire.RabbitMQ.Client": {
               "target": "Package",
               "version": "[13.6.5, )"

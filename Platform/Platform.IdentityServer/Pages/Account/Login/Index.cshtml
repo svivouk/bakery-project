@@ -1,0 +1,32 @@
+@page
+@model IdentityServer.Pages.Account.Login.IndexModel
+<div class="card">
+    <h1>Вхід</h1>
+    @if (!string.IsNullOrEmpty(Model.ClientName))
+    {
+        <p>Застосунок <strong>@Model.ClientName</strong> просить вас увійти.</p>
+    }
+
+    @if (Model.Error is not null)
+    {
+        <div class="error">@Model.Error</div>
+    }
+    <div asp-validation-summary="ModelOnly" class="error"></div>
+
+    <form method="post">
+        <input type="hidden" asp-for="Input.ReturnUrl" />
+
+        <label asp-for="Input.Username">Логін або email</label>
+        <input type="text" asp-for="Input.Username" autocomplete="username" autofocus />
+        <span asp-validation-for="Input.Username" class="error"></span>
+
+        <label asp-for="Input.Password">Пароль</label>
+        <input type="password" asp-for="Input.Password" autocomplete="current-password" />
+        <span asp-validation-for="Input.Password" class="error"></span>
+
+        <label><input type="checkbox" asp-for="Input.RememberLogin" /> Запам'ятати мене</label>
+
+        <button class="btn primary" name="Input.Button" value="login">Увійти</button>
+        <button class="btn" name="Input.Button" value="cancel" formnovalidate>Скасувати</button>
+    </form>
+</div>

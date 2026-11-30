@@ -1,0 +1,14 @@
+@page
+@model IdentityServer.Pages.Account.Logout.LoggedOutModel
+<div class="card">
+    <h1>Ви вийшли</h1>
+    <p>Сеанс завершено.</p>
+    @if (!string.IsNullOrEmpty(Model.PostLogoutRedirectUri))
+    {
+        <a class="btn primary" href="@Model.PostLogoutRedirectUri">Повернутися до @Model.ClientName</a>
+    }
+    @if (!string.IsNullOrEmpty(Model.SignOutIframeUrl))
+    {
+        <iframe width="0" height="0" class="signout" src="@Model.SignOutIframeUrl" style="display:none"></iframe>
+    }
+</div>

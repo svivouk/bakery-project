@@ -3,6 +3,13 @@ using Platform.AppHost;
 var builder = DistributedApplication.CreateBuilder(args);
 var jwtSecret = builder.AddParameter("jwt-secret", secret: true);
 
+var keycloakAdmin = builder.AddParameter("keycloak-admin", "admin");
+var keycloakPassword = builder.AddParameter("keycloak-admin-password", "admin", secret: true);
+
+var keycloak = builder.AddKeycloak("keycloak", 8080, keycloakAdmin, keycloakPassword)
+    .WithDataVolume()
+    .WithEndpoint("http", endpoint => endpoint.IsProxied = false);
+
 var sqlPassword = builder.AddParameter("sql-password", secret: true);
 var sql = builder.AddSqlServer("sql", sqlPassword).WithDataVolume();
 var ordersDb = sql.AddDatabase("OrdersDb");
@@ -18,24 +25,28 @@ var rabbit = builder.AddRabbitMQ("messaging")
 var orders = builder.AddProject<Projects.Orders_Api>("orders-api")
     .WithReference(ordersDb).WaitFor(ordersDb)
     .WithReference(redis).WaitFor(redis)
-    .WithJwtSettings(jwtSecret)
+    .WithReference(keycloak).WaitFor(keycloak)
+    .WithAuthority()
     .WithHttpHealthCheck("/health/ready");
 
 var catalog = builder.AddProject<Projects.Catalog_API>("catalog-api")
     .WithReference(catalogDb).WaitFor(catalogDb)
     .WithReference(redis).WaitFor(redis)
-    .WithJwtSettings(jwtSecret)
+    .WithReference(keycloak).WaitFor(keycloak)
+    .WithAuthority()
     .WithHttpHealthCheck("/health/ready");
 
 var reviews = builder.AddProject<Projects.Reviews_WebApi>("reviews-api")
     .WithReference(reviewsDb).WaitFor(reviewsDb)
     .WithReference(redis).WaitFor(redis)
-    .WithJwtSettings(jwtSecret)
+    .WithReference(keycloak).WaitFor(keycloak)
+    .WithAuthority()
     .WithHttpHealthCheck("/health/ready");
 
-var identityServer = builder.AddProject<Projects.Platform_IdentityServer>("identity-server")
+var identityServer = builder.AddProject<Projects.Auth_Api>("authentication-api")
     .WithReference(identityDb).WaitFor(identityDb)
-    .WithJwtSettings(jwtSecret)
+    .WithReference(keycloak).WaitFor(keycloak)
+    .WithAuthority()
     .WithHttpHealthCheck("/health");
 
 var aggregator = builder.AddProject<Projects.Platform_Aggregator>("aggregator")
@@ -43,18 +54,27 @@ var aggregator = builder.AddProject<Projects.Platform_Aggregator>("aggregator")
     .WithReference(catalog).WaitFor(catalog)
     .WithReference(reviews)
     .WithReference(redis).WaitFor(redis)
-    .WithJwtSettings(jwtSecret)
+    .WithAuthority()
     .WithHttpHealthCheck("/health/ready");
 
-var gateway = builder.AddProject<Projects.ApiGateway>("api-gateway")
+var gateway = builder.AddProject<Projects.Platform_ApiGateway>("api-gateway")
     .WithReference(identityServer).WaitFor(identityServer)
     .WithReference(orders)
     .WithReference(catalog)
     .WithReference(reviews)
     .WithReference(aggregator).WaitFor(aggregator)
-    .WithJwtSettings(jwtSecret)
+    .WithReference(keycloak).WaitFor(keycloak)
+    .WithAuthority()
     .WithExternalHttpEndpoints()
     .WithHttpHealthCheck("/health/ready");
+
+var identityServerDb = builder.AddSqlServer("identityserver-sql", sqlPassword)
+    .WithDataVolume()
+    .AddDatabase("IdentityServerDb");
+
+var duende = builder.AddProject<Projects.Platform_IdentityServer>("identityserver")
+    .WithReference(identityServerDb).WaitFor(identityServerDb)
+    .WithHttpHealthCheck("/health");
 
 catalog.WithReference(rabbit).WaitFor(rabbit);
 orders.WithReference(rabbit).WaitFor(rabbit);

@@ -1,9 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "+6pWtmQh+Bg=",
+  "dgSpecHash": "xJ0F1LxYg3c=",
   "success": true,
   "projectFilePath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Reviews\\Reviews.WebApi\\Reviews.WebApi.csproj",
   "expectedPackageFiles": [
+    "C:\\Users\\krnkr\\.nuget\\packages\\aspire.keycloak.authentication\\17.0.0-preview.1.26567.5\\aspire.keycloak.authentication.17.0.0-preview.1.26567.5.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\aspire.rabbitmq.client\\13.6.5\\aspire.rabbitmq.client.13.6.5.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\aspire.stackexchange.redis\\17.0.0\\aspire.stackexchange.redis.17.0.0.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\aspire.stackexchange.redis.distributedcaching\\17.0.0\\aspire.stackexchange.redis.distributedcaching.17.0.0.nupkg.sha512",
@@ -28,7 +29,8 @@
     "C:\\Users\\krnkr\\.nuget\\packages\\mediatr\\15.0.0\\mediatr.15.0.0.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\mediatr.contracts\\2.0.1\\mediatr.contracts.2.0.1.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\microsoft.aspnetcore.authentication.jwtbearer\\10.0.15\\microsoft.aspnetcore.authentication.jwtbearer.10.0.15.nupkg.sha512",
-    "C:\\Users\\krnkr\\.nuget\\packages\\microsoft.bcl.cryptography\\10.0.2\\microsoft.bcl.cryptography.10.0.2.nupkg.sha512",
+    "C:\\Users\\krnkr\\.nuget\\packages\\microsoft.aspnetcore.authentication.openidconnect\\10.0.15\\microsoft.aspnetcore.authentication.openidconnect.10.0.15.nupkg.sha512",
+    "C:\\Users\\krnkr\\.nuget\\packages\\microsoft.bcl.cryptography\\10.0.15\\microsoft.bcl.cryptography.10.0.15.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\microsoft.extensions.ambientmetadata.application\\11.0.1\\microsoft.extensions.ambientmetadata.application.11.0.1.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\microsoft.extensions.apidescription.server\\10.0.0\\microsoft.extensions.apidescription.server.10.0.0.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\microsoft.extensions.caching.abstractions\\11.0.0\\microsoft.extensions.caching.abstractions.11.0.0.nupkg.sha512",

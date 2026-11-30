@@ -19,8 +19,6 @@ using Platform.EventBus.Outbox;
 var builder = WebApplication.CreateBuilder(args);
 
 builder.AddServiceDefaults();
-builder.AddPlatformJwtAuthentication();
-builder.AddBearerTokenForwarding();
 
 builder.AddEventBus();
 builder.Services.AddSingleton<DatabaseInitializer>();
@@ -48,6 +46,14 @@ builder.Services.AddGrpcHealthChecks(o =>
     o.Services.Map("", r => r.Tags.Contains("ready"));
 });
 
+builder.Services.AddAuthentication()
+.AddKeycloakJwtBearer(serviceName: "keycloak", realm: "DevRealmDrivers",
+    options =>
+    {
+        options.Audience = "products-api";
+        if (builder.Environment.IsDevelopment())
+            options.RequireHttpsMetadata = false;
+    });
 builder.AddRedisDistributedCache("redis", configureOptions: o =>
 {
     o.ConnectTimeout = 1000;

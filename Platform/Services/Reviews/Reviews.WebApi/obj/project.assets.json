@@ -2,6 +2,24 @@
   "version": 4,
   "targets": {
     "net10.0": {
+      "Aspire.Keycloak.Authentication/17.0.0-preview.1.26567.5": {
+        "type": "package",
+        "dependencies": {
+          "Microsoft.AspNetCore.Authentication.JwtBearer": "10.0.15",
+          "Microsoft.AspNetCore.Authentication.OpenIdConnect": "10.0.15",
+          "Microsoft.Bcl.Cryptography": "10.0.15"
+        },
+        "compile": {
+          "lib/net10.0/Aspire.Keycloak.Authentication.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/Aspire.Keycloak.Authentication.dll": {
+            "related": ".xml"
+          }
+        }
+      },
       "Aspire.RabbitMQ.Client/13.6.5": {
         "type": "package",
         "dependencies": {
@@ -399,7 +417,26 @@
           "Microsoft.AspNetCore.App"
         ]
       },
-      "Microsoft.Bcl.Cryptography/10.0.2": {
+      "Microsoft.AspNetCore.Authentication.OpenIdConnect/10.0.15": {
+        "type": "package",
+        "dependencies": {
+          "Microsoft.IdentityModel.Protocols.OpenIdConnect": "8.19.2"
+        },
+        "compile": {
+          "lib/net10.0/Microsoft.AspNetCore.Authentication.OpenIdConnect.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.AspNetCore.Authentication.OpenIdConnect.dll": {
+            "related": ".xml"
+          }
+        },
+        "frameworkReferences": [
+          "Microsoft.AspNetCore.App"
+        ]
+      },
+      "Microsoft.Bcl.Cryptography/10.0.15": {
         "type": "package",
         "compile": {
           "lib/net10.0/Microsoft.Bcl.Cryptography.dll": {
@@ -2171,6 +2208,24 @@
     }
   },
   "libraries": {
+    "Aspire.Keycloak.Authentication/17.0.0-preview.1.26567.5": {
+      "sha512": "4ENiTh2B9o+EnkhzfkwUXIakMQhBgL8BP97mfid6vbTgrpQaxN93S7Y9lDL1o4rvdKlfas7QRg/0PC6joTbOFQ==",
+      "type": "package",
+      "path": "aspire.keycloak.authentication/17.0.0-preview.1.26567.5",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "README.md",
+        "THIRD-PARTY-NOTICES.TXT",
+        "aspire.keycloak.authentication.17.0.0-preview.1.26567.5.nupkg.sha512",
+        "aspire.keycloak.authentication.nuspec",
+        "lib/net10.0/Aspire.Keycloak.Authentication.dll",
+        "lib/net10.0/Aspire.Keycloak.Authentication.xml",
+        "lib/net11.0/Aspire.Keycloak.Authentication.dll",
+        "lib/net11.0/Aspire.Keycloak.Authentication.xml"
+      ]
+    },
     "Aspire.RabbitMQ.Client/13.6.5": {
       "sha512": "79UjVya2EXzXhc1INyWTixKv0dP4K9h/duTESRc2QRashp+UkIxCPkycTnBOLiLeUsMK4moRQ62ahIMrtST4Pw==",
       "type": "package",
@@ -2699,10 +2754,26 @@
         "microsoft.aspnetcore.authentication.jwtbearer.nuspec"
       ]
     },
-    "Microsoft.Bcl.Cryptography/10.0.2": {
-      "sha512": "LG9Yll3B5aNpxv0+D47g6LiOiKBIlodhcHdQwcYzo8VeexFLGqx5ymetmA2aBRyo9cCcWsQWrFsdbsr8LvmWDw==",
+    "Microsoft.AspNetCore.Authentication.OpenIdConnect/10.0.15": {
+      "sha512": "e+YnssZ13Vs9wMi4Jvw+nA46oh+0I3bZKASmASHX4x2IQh4Ns9ilcNw30YC1lnyMLF6mIF4Fe7U0Mn0WJbr3Hg==",
       "type": "package",
-      "path": "microsoft.bcl.cryptography/10.0.2",
+      "path": "microsoft.aspnetcore.authentication.openidconnect/10.0.15",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "PACKAGE.md",
+        "THIRD-PARTY-NOTICES.TXT",
+        "lib/net10.0/Microsoft.AspNetCore.Authentication.OpenIdConnect.dll",
+        "lib/net10.0/Microsoft.AspNetCore.Authentication.OpenIdConnect.xml",
+        "microsoft.aspnetcore.authentication.openidconnect.10.0.15.nupkg.sha512",
+        "microsoft.aspnetcore.authentication.openidconnect.nuspec"
+      ]
+    },
+    "Microsoft.Bcl.Cryptography/10.0.15": {
+      "sha512": "hJw6ERV3MBPjI/nhGPAUQMLBhc0xu2UPxcUuKPgrhsGiV0uKEcZknXICvo14PL+v37U9SdZFCUYo19qbkvLg3A==",
+      "type": "package",
+      "path": "microsoft.bcl.cryptography/10.0.15",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -2725,7 +2796,7 @@
         "lib/netstandard2.0/Microsoft.Bcl.Cryptography.xml",
         "lib/netstandard2.1/Microsoft.Bcl.Cryptography.dll",
         "lib/netstandard2.1/Microsoft.Bcl.Cryptography.xml",
-        "microsoft.bcl.cryptography.10.0.2.nupkg.sha512",
+        "microsoft.bcl.cryptography.10.0.15.nupkg.sha512",
         "microsoft.bcl.cryptography.nuspec",
         "useSharedDesignerContext.txt"
       ]
@@ -5499,6 +5570,7 @@
     "net10.0": [
       "AspNetCore.HealthChecks.MongoDb >= 9.0.0",
       "AspNetCore.HealthChecks.Redis >= 9.0.0",
+      "Aspire.Keycloak.Authentication >= 17.0.0-preview.1.26567.5",
       "Aspire.RabbitMQ.Client >= 13.6.5",
       "Aspire.StackExchange.Redis.DistributedCaching >= 17.0.0",
       "Grpc.AspNetCore >= 2.85.0",
@@ -5584,6 +5656,10 @@
           "AspNetCore.HealthChecks.Redis": {
             "target": "Package",
             "version": "[9.0.0, )"
+          },
+          "Aspire.Keycloak.Authentication": {
+            "target": "Package",
+            "version": "[17.0.0-preview.1.26567.5, )"
           },
           "Aspire.RabbitMQ.Client": {
             "target": "Package",

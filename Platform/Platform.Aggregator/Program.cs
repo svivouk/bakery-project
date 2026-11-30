@@ -8,9 +8,11 @@ using Platform.Aggregator.Services;
 using System.Text.Json.Serialization;
 
 var builder = WebApplication.CreateBuilder(args);
+
 builder.AddServiceDefaults();
-builder.AddPlatformJwtAuthentication();
+builder.AddGatewayJwtAuthentication();
 builder.AddBearerTokenForwarding();
+
 
 builder.Services.AddProblemDetails();
 builder.Services.ConfigureHttpJsonOptions(o =>

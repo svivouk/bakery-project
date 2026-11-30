@@ -1,0 +1,17 @@
+name: Platform
+description: C# Pulumi program keycloak
+runtime: dotnet
+config:
+  keycloakUrl:
+    type: string
+    default: http://localhost:8080
+  adminUser:
+    type: string
+    default: admin
+  realmName:
+    type: string
+    default: DevRealmDrivers
+
+  pulumi:tags:
+    value:
+      pulumi:template: csharp

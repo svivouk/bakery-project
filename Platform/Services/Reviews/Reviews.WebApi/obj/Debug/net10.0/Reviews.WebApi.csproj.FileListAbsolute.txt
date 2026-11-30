@@ -127,6 +127,7 @@ C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Reviews\Reviews.WebApi\bin\Debug\net10.0\Reviews.WebApi.runtimeconfig.dev.json
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Reviews\Reviews.WebApi\bin\Debug\net10.0\Reviews.WebApi.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Reviews\Reviews.WebApi\bin\Debug\net10.0\Reviews.WebApi.pdb
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Reviews\Reviews.WebApi\bin\Debug\net10.0\Aspire.Keycloak.Authentication.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Reviews\Reviews.WebApi\bin\Debug\net10.0\Aspire.RabbitMQ.Client.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Reviews\Reviews.WebApi\bin\Debug\net10.0\Aspire.StackExchange.Redis.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Reviews\Reviews.WebApi\bin\Debug\net10.0\Aspire.StackExchange.Redis.DistributedCaching.dll
@@ -148,6 +149,9 @@ C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Reviews\Reviews.WebApi\bin\Debug\net10.0\Grpc.Net.Common.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Reviews\Reviews.WebApi\bin\Debug\net10.0\MediatR.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Reviews\Reviews.WebApi\bin\Debug\net10.0\MediatR.Contracts.dll
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Reviews\Reviews.WebApi\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Reviews\Reviews.WebApi\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.OpenIdConnect.dll
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Reviews\Reviews.WebApi\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Reviews\Reviews.WebApi\bin\Debug\net10.0\Microsoft.Extensions.AmbientMetadata.Application.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Reviews\Reviews.WebApi\bin\Debug\net10.0\Microsoft.Extensions.Caching.Abstractions.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Reviews\Reviews.WebApi\bin\Debug\net10.0\Microsoft.Extensions.Caching.StackExchangeRedis.dll
@@ -193,6 +197,8 @@ C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Reviews\Reviews.WebApi\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Reviews\Reviews.WebApi\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Reviews\Reviews.WebApi\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Reviews\Reviews.WebApi\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Reviews\Reviews.WebApi\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Reviews\Reviews.WebApi\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Reviews\Reviews.WebApi\bin\Debug\net10.0\Microsoft.OpenApi.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Reviews\Reviews.WebApi\bin\Debug\net10.0\MongoDB.Bson.dll
@@ -231,6 +237,7 @@ C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Reviews\Reviews.WebApi\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Reviews\Reviews.WebApi\bin\Debug\net10.0\System.Diagnostics.DiagnosticSource.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Reviews\Reviews.WebApi\bin\Debug\net10.0\System.Diagnostics.EventLog.dll
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Reviews\Reviews.WebApi\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Reviews\Reviews.WebApi\bin\Debug\net10.0\System.IO.Hashing.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Reviews\Reviews.WebApi\bin\Debug\net10.0\System.IO.Pipelines.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Reviews\Reviews.WebApi\bin\Debug\net10.0\System.Text.Encodings.Web.dll
@@ -284,4 +291,4 @@ C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Reviews\Reviews.WebApi\obj\Debug\net10.0\Reviews.WebApi.pdb
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Reviews\Reviews.WebApi\obj\Debug\net10.0\Reviews.WebApi.genruntimeconfig.cache
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Reviews\Reviews.WebApi\obj\Debug\net10.0\ref\Reviews.WebApi.dll
-C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Reviews\Reviews.WebApi\obj\Debug\net10.0\compressed\p4cisvrwgo-{0}-19eqwyeffd-19eqwyeffd.gz
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Reviews\Reviews.WebApi\obj\Debug\net10.0\compressed\p4cisvrwgo-{0}-pwb6qr7rbd-pwb6qr7rbd.gz

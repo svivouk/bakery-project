@@ -1,6 +1,7 @@
 ﻿<Project Sdk="Aspire.AppHost.Sdk/13.6.4">
 
   <ItemGroup>
+    <PackageReference Include="Aspire.Hosting.Keycloak" Version="17.0.0-preview.1.26567.5" />
     <PackageReference Include="Aspire.Hosting.MongoDB" Version="13.6.4" />
     <PackageReference Include="Aspire.Hosting.RabbitMQ" Version="13.6.4" />
     <PackageReference Include="Aspire.Hosting.Redis" Version="13.6.4" />
@@ -8,8 +9,9 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\ApiGateway\ApiGateway.csproj" />
+    <ProjectReference Include="..\ApiGateway\Platform.ApiGateway.csproj" />
     <ProjectReference Include="..\Platform.IdentityServer\Platform.IdentityServer.csproj" />
+    <ProjectReference Include="..\Services\AuthService\Auth.Api.csproj" />
     <ProjectReference Include="..\Services\Orders\Orders.Api\Orders.Api.csproj" />
     <ProjectReference Include="..\Services\Catalog\Catlog.API\Catalog.API.csproj" />
     <ProjectReference Include="..\Services\Reviews\Reviews.WebApi\Reviews.WebApi.csproj" />

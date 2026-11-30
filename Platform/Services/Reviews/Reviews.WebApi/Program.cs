@@ -19,16 +19,23 @@ using System.Reflection;
 using System.Text.Json.Serialization;
 
 var builder = WebApplication.CreateBuilder(args);
+
 builder.AddServiceDefaults();
-builder.AddPlatformJwtAuthentication();
-builder.AddBearerTokenForwarding();
 
 builder.AddRabbitMQClient("messaging");
 builder.AddEventBus();
 builder.Services.AddEventHandler<ProductRenamedEvent, ProductRenamedHandler>();
 builder.Services.AddEventHandler<ProductDeletedEvent, ProductDeletedHandler>();
-builder.Services.AddHostedService<CatalogEventsConsumer>();  
+builder.Services.AddHostedService<CatalogEventsConsumer>();
 
+builder.Services.AddAuthentication()
+.AddKeycloakJwtBearer(serviceName: "keycloak", realm: "DevRealmDrivers",
+    options =>
+    {
+        options.Audience = "reviews-api";
+        if (builder.Environment.IsDevelopment())
+            options.RequireHttpsMetadata = false;
+    });
 builder.Services.AddHealthChecks()
     .AddMongoDb(
         sp => sp.GetRequiredService<IMongoClient>(),
@@ -44,11 +51,9 @@ builder.Services.AddHealthChecks()
         timeout: TimeSpan.FromSeconds(3));
 
 builder.Services.AddApplication(builder.Configuration);
-// MongoDB: контекст, транзакції, запис (MongoReviewRepository) і читання (ReviewQueries)
 builder.Services.AddInfrastructure(builder.Configuration);
 builder.AddRedisDistributedCache("redis");
 builder.Services.AddMemoryCache(o => o.SizeLimit = 10_000);
-// Aspire передає рядок підключення як ConnectionStrings:ReviewsDb (база береться з нього).
 builder.Services.PostConfigure<MongoDbSettings>(o =>
 {
     var cs = builder.Configuration.GetConnectionString("ReviewsDb");
@@ -64,7 +69,6 @@ builder.Services.AddGrpcHealthChecks(o =>
 });
 builder.Services.AddSingleton<ReviewsMetrics>();
 
-// AutoMapper: профіль сутність → DTO (Application) і HTTP-контракт → команда (WebApi); один реєстр на обидві збірки.
 builder.Services.AddAutoMapper(
     cfg => cfg.LicenseKey = builder.Configuration["LuckyPenny:LicenseKey"],
     typeof(Reviews.Application.DependencyInjection).Assembly,
@@ -72,10 +76,8 @@ builder.Services.AddAutoMapper(
 
 builder.Services
     .AddControllers()
-    // enum передаються рядками ("Pending", "Newest"), а не числами
     .AddJsonOptions(o => o.JsonSerializerOptions.Converters.Add(new JsonStringEnumConverter()));
 
-// Єдиний формат помилок (ProblemDetails): винятки обробляє GlobalExceptionHandler, порожні 404/405 — UseStatusCodePages.
 builder.Services.AddProblemDetails(options =>
     options.CustomizeProblemDetails = context =>
         context.ProblemDetails.Extensions["traceId"] = Activity.Current?.Id ?? context.HttpContext.TraceIdentifier);

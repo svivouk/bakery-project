@@ -97,6 +97,7 @@ C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Catalog\Catlog.API\bin\Debug\net10.0\Catalog.API.runtimeconfig.dev.json
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Catalog\Catlog.API\bin\Debug\net10.0\Catalog.API.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Catalog\Catlog.API\bin\Debug\net10.0\Catalog.API.pdb
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Catalog\Catlog.API\bin\Debug\net10.0\Aspire.Keycloak.Authentication.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Catalog\Catlog.API\bin\Debug\net10.0\Aspire.RabbitMQ.Client.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Catalog\Catlog.API\bin\Debug\net10.0\Aspire.StackExchange.Redis.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Catalog\Catlog.API\bin\Debug\net10.0\Aspire.StackExchange.Redis.DistributedCaching.dll
@@ -115,6 +116,8 @@ C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Catalog\Catlog.API\bin\Debug\net10.0\Grpc.Net.Client.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Catalog\Catlog.API\bin\Debug\net10.0\Grpc.Net.ClientFactory.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Catalog\Catlog.API\bin\Debug\net10.0\Grpc.Net.Common.dll
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Catalog\Catlog.API\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Catalog\Catlog.API\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.OpenIdConnect.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Catalog\Catlog.API\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Catalog\Catlog.API\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Catalog\Catlog.API\bin\Debug\net10.0\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
@@ -244,4 +247,4 @@ C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Catalog\Catlog.API\obj\Debug\net10.0\Catalog.API.pdb
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Catalog\Catlog.API\obj\Debug\net10.0\Catalog.API.genruntimeconfig.cache
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Catalog\Catlog.API\obj\Debug\net10.0\ref\Catalog.API.dll
-C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Catalog\Catlog.API\obj\Debug\net10.0\compressed\nblceqmrti-{0}-oqwfml9nau-oqwfml9nau.gz
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Catalog\Catlog.API\obj\Debug\net10.0\compressed\nblceqmrti-{0}-yvc6hptcse-yvc6hptcse.gz

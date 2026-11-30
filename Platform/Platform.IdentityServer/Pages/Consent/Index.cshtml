@@ -1,0 +1,54 @@
+@page
+@model IdentityServer.Pages.Consent.IndexModel
+<div class="card">
+    <h1>Дозвіл на доступ</h1>
+    <p><strong>@Model.ClientName</strong> просить доступ до вашого облікового запису.</p>
+
+    <div asp-validation-summary="ModelOnly" class="error"></div>
+
+    <form method="post">
+        <input type="hidden" asp-for="Input.ReturnUrl" />
+
+        @if (Model.IdentityScopes.Count > 0)
+        {
+            <h2>Особисті дані</h2>
+            @foreach (var scope in Model.IdentityScopes)
+            {
+                <div class="scope">
+                    <label>
+                        <input type="checkbox" name="Input.ScopesConsented" value="@scope.Value"
+                               checked="@scope.Checked" disabled="@scope.Required" />
+                        @scope.DisplayName @(scope.Required ? "(обов'язково)" : "")
+                    </label>
+                    @if (!string.IsNullOrEmpty(scope.Description)) { <small>@scope.Description</small> }
+                    @if (scope.Required) { <input type="hidden" name="Input.ScopesConsented" value="@scope.Value" /> }
+                </div>
+            }
+        }
+
+        @if (Model.ApiScopes.Count > 0)
+        {
+            <h2>Доступ до API</h2>
+            @foreach (var scope in Model.ApiScopes)
+            {
+                <div class="scope">
+                    <label>
+                        <input type="checkbox" name="Input.ScopesConsented" value="@scope.Value"
+                               checked="@scope.Checked" disabled="@scope.Required" />
+                        @scope.DisplayName @(scope.Required ? "(обов'язково)" : "")
+                    </label>
+                    @if (!string.IsNullOrEmpty(scope.Description)) { <small>@scope.Description</small> }
+                    @if (scope.Required) { <input type="hidden" name="Input.ScopesConsented" value="@scope.Value" /> }
+                </div>
+            }
+        }
+
+        @if (Model.AllowRememberConsent)
+        {
+            <label><input type="checkbox" asp-for="Input.RememberConsent" /> Запам'ятати моє рішення</label>
+        }
+
+        <button class="btn primary" name="Input.Button" value="yes">Дозволити</button>
+        <button class="btn" name="Input.Button" value="no">Не дозволяти</button>
+    </form>
+</div>

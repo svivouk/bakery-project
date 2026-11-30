@@ -12,6 +12,7 @@ C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Orders\Orders.Api\bin\Debug\net10.0\Orders.Api.runtimeconfig.dev.json
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Orders\Orders.Api\bin\Debug\net10.0\Orders.Api.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Orders\Orders.Api\bin\Debug\net10.0\Orders.Api.pdb
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Orders\Orders.Api\bin\Debug\net10.0\Aspire.Keycloak.Authentication.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Orders\Orders.Api\bin\Debug\net10.0\Aspire.RabbitMQ.Client.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Orders\Orders.Api\bin\Debug\net10.0\Aspire.StackExchange.Redis.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Orders\Orders.Api\bin\Debug\net10.0\Aspire.StackExchange.Redis.DistributedCaching.dll
@@ -35,6 +36,8 @@ C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Orders\Orders.Api\bin\Debug\net10.0\Humanizer.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Orders\Orders.Api\bin\Debug\net10.0\MicroElements.OpenApi.FluentValidation.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Orders\Orders.Api\bin\Debug\net10.0\MicroElements.Swashbuckle.FluentValidation.dll
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Orders\Orders.Api\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Orders\Orders.Api\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.OpenIdConnect.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Orders\Orders.Api\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Orders\Orders.Api\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Orders\Orders.Api\bin\Debug\net10.0\Microsoft.Build.Framework.dll

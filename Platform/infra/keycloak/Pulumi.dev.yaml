@@ -1,0 +1,6 @@
+encryptionsalt: v1:XABxz9Ze4b0=:v1:9/RIK2Gs82iITA9g:RcZY3H9sH4Dk5XXGWoJaDAvSl2aw2g==
+config:
+  Platform:adminPassword:
+    secure: v1:CU8jWMtu38oc0QcK:1x2uP2cxGS54CIrgqweLjbmV4RhK
+  Platform:realmName: DevRealmDrivers
+  Platform:keycloakUrl: https://localhost:8080

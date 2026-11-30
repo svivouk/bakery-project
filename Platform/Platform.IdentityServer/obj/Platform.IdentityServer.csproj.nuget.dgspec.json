@@ -57,31 +57,27 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "dependencies": {
-            "Aspire.Microsoft.EntityFrameworkCore.SqlServer": {
+            "Duende.IdentityServer.AspNetIdentity": {
               "target": "Package",
-              "version": "[13.6.5, )"
+              "version": "[8.0.11, )"
             },
-            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+            "Duende.IdentityServer.EntityFramework": {
               "target": "Package",
-              "version": "[10.0.*, )"
+              "version": "[8.0.11, )"
             },
             "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
               "target": "Package",
-              "version": "[10.0.*, )"
+              "version": "[10.0.15, )"
             },
             "Microsoft.EntityFrameworkCore.Design": {
               "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
               "suppressParent": "All",
               "target": "Package",
-              "version": "[10.0.*, )"
+              "version": "[10.0.15, )"
             },
             "Microsoft.EntityFrameworkCore.SqlServer": {
               "target": "Package",
-              "version": "[10.0.*, )"
-            },
-            "Swashbuckle.AspNetCore": {
-              "target": "Package",
-              "version": "[11.0.1, )"
+              "version": "[10.0.15, )"
             }
           },
           "imports": [

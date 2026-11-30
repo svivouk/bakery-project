@@ -1,59 +1,71 @@
+using Duende.IdentityServer.EntityFramework.DbContexts;
+using IdentityServer.Data;
+using IdentityServer.Models;
+using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
-using Platform.IdentityServer.Data;
-using Platform.IdentityServer.Extensions;
 
 var builder = WebApplication.CreateBuilder(args);
 
 builder.AddServiceDefaults();
 
-builder.AddSqlServerDbContext<ApplicationDbContext>("IdentityDb");
+var connectionString = builder.Configuration.GetConnectionString("IdentityServerDb")
+    ?? "Server=(localdb)\\mssqllocaldb;Database=IdentityServerDb-design;Trusted_Connection=True;";
+var migrationsAssembly = typeof(Program).Assembly.GetName().Name;
 
-builder.Services.AddIdentityServices();
-builder.Services.AddJwtAuthentication(builder.Configuration);
-builder.Services.AddTokenServices();
-builder.Services.AddAccountServices(builder.Configuration);
+builder.Services.AddDbContext<ApplicationDbContext>(options =>
+    options.UseSqlServer(connectionString, sql => sql.MigrationsAssembly(migrationsAssembly)));
 
-builder.Services.AddControllers();
-builder.Services.AddEndpointsApiExplorer();
-builder.Services.AddSwaggerWithBearer();
+builder.Services.AddIdentity<ApplicationUser, IdentityRole>(options =>
+{
+    options.Password.RequiredLength = 8;
+    options.Password.RequireDigit = true;
+    options.Password.RequireLowercase = true;
+    options.Password.RequireUppercase = true;
+    options.Password.RequireNonAlphanumeric = false;
+
+    options.Lockout.AllowedForNewUsers = true;
+    options.Lockout.MaxFailedAccessAttempts = 5;
+    options.Lockout.DefaultLockoutTimeSpan = TimeSpan.FromMinutes(15);
+
+    options.User.RequireUniqueEmail = true;
+})
+    .AddEntityFrameworkStores<ApplicationDbContext>()
+    .AddDefaultTokenProviders();
+
+builder.Services.AddIdentityServer(options =>
+{
+    var licenseKey = builder.Configuration["Duende:LicenseKey"];
+    if (!string.IsNullOrWhiteSpace(licenseKey)) options.LicenseKey = licenseKey;
+
+    options.Events.RaiseErrorEvents = true;
+    options.Events.RaiseInformationEvents = true;
+    options.Events.RaiseFailureEvents = true;
+    options.Events.RaiseSuccessEvents = true;
+})
+    .AddAspNetIdentity<ApplicationUser>()
+    .AddConfigurationStore(options =>
+        options.ConfigureDbContext = b => b.UseSqlServer(connectionString,
+            sql => sql.MigrationsAssembly(migrationsAssembly)))
+    .AddOperationalStore(options =>
+    {
+        options.ConfigureDbContext = b => b.UseSqlServer(connectionString,
+            sql => sql.MigrationsAssembly(migrationsAssembly));
+        options.EnableTokenCleanup = true;                 
+        options.TokenCleanupInterval = 3600;               
+    });
+
+builder.Services.AddRazorPages();
 
 var app = builder.Build();
 
-await ApplyMigrationsAsync(app);
-await IdentitySeeder.SeedAsync(app.Services, app.Configuration);   
+await DatabaseInitializer.InitializeAsync(app.Services, app.Configuration, seedDevelopmentData: app.Environment.IsDevelopment());
 
-if (app.Environment.IsDevelopment())
-{
-    app.UseSwagger();
-    app.UseSwaggerUI();
-}
+app.UseStaticFiles();
+app.UseRouting();
+app.UseIdentityServer();         
+app.UseAuthorization();
 
-app.UseAuthentication();     
-app.UseAuthorization();      
-
-app.MapControllers();
+app.MapRazorPages();
 app.MapDefaultEndpoints();
 
 app.Run();
-
-static async Task ApplyMigrationsAsync(WebApplication app)
-{
-    await using var scope = app.Services.CreateAsyncScope();
-    var db = scope.ServiceProvider.GetRequiredService<ApplicationDbContext>();
-    var logger = scope.ServiceProvider.GetRequiredService<ILogger<Program>>();
-
-    for (var attempt = 1; ; attempt++)
-    {
-        try
-        {
-            await db.Database.MigrateAsync();
-            logger.LogInformation("IdentityDb migrations applied");
-            return;
-        }
-        catch (Exception ex) when (attempt < 5)
-        {
-            logger.LogWarning(ex, "IdentityDb is not ready (attempt {Attempt}/5), retrying", attempt);
-            await Task.Delay(TimeSpan.FromSeconds(3 * attempt));
-        }
-    }
-}

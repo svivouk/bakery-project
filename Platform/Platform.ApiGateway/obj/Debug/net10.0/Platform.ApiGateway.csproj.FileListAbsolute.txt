@@ -10,7 +10,9 @@ C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.ApiGateway\bin\Debug\net10.0\Platform.ApiGateway.pdb
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.ApiGateway\bin\Debug\net10.0\HealthChecks.Uris.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.ApiGateway\bin\Debug\net10.0\DnsClient.dll
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.ApiGateway\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.ApiGateway\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.ApiGateway\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.ApiGateway\bin\Debug\net10.0\Microsoft.Extensions.AmbientMetadata.Application.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.ApiGateway\bin\Debug\net10.0\Microsoft.Extensions.Compliance.Abstractions.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.ApiGateway\bin\Debug\net10.0\Microsoft.Extensions.Compliance.Redaction.dll
@@ -25,6 +27,12 @@ C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.ApiGateway\bin\Debug\net10.0\Microsoft.Extensions.ServiceDiscovery.Yarp.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.ApiGateway\bin\Debug\net10.0\Microsoft.Extensions.Telemetry.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.ApiGateway\bin\Debug\net10.0\Microsoft.Extensions.Telemetry.Abstractions.dll
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.ApiGateway\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.ApiGateway\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.ApiGateway\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.ApiGateway\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.ApiGateway\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.ApiGateway\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.ApiGateway\bin\Debug\net10.0\Microsoft.OpenApi.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.ApiGateway\bin\Debug\net10.0\MongoDB.Bson.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.ApiGateway\bin\Debug\net10.0\MongoDB.Driver.dll
@@ -55,6 +63,7 @@ C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.ApiGateway\bin\Debug\net10.0\SharpCompress.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.ApiGateway\bin\Debug\net10.0\Snappier.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.ApiGateway\bin\Debug\net10.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.ApiGateway\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.ApiGateway\bin\Debug\net10.0\System.IO.Hashing.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.ApiGateway\bin\Debug\net10.0\Yarp.ReverseProxy.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.ApiGateway\bin\Debug\net10.0\ZstdSharp.dll
@@ -95,4 +104,4 @@ C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.ApiGateway\obj\Debug\net10.0\Platform.ApiGateway.pdb
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.ApiGateway\obj\Debug\net10.0\Platform.ApiGateway.genruntimeconfig.cache
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.ApiGateway\obj\Debug\net10.0\ref\Platform.ApiGateway.dll
-C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.ApiGateway\obj\Debug\net10.0\compressed\m6x6kjxioh-{0}-7jq8xkeo5z-7jq8xkeo5z.gz
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.ApiGateway\obj\Debug\net10.0\compressed\m6x6kjxioh-{0}-femq7j2k4m-femq7j2k4m.gz

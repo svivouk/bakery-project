@@ -1,0 +1,12 @@
+@page "/"
+@model IdentityServer.Pages.IndexModel
+<div class="card">
+    <h1>IdentityServer працює</h1>
+    <p>Сервер авторизації OAuth 2.0 / OpenID Connect.</p>
+    <p><a href="~/.well-known/openid-configuration">Discovery document</a></p>
+    @if (User.Identity?.IsAuthenticated == true)
+    {
+        <p>Ви увійшли як <strong>@User.Identity.Name</strong>.</p>
+        <a class="btn" href="~/Account/Logout">Вийти</a>
+    }
+</div>
