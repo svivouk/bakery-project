@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catlog.API\\Catalog.API.csproj": {}
+    "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catlog.API\\Catalog.API.csproj": {}
   },
   "projects": {
-    "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.EventBus\\Platform.EventBus.csproj": {
+    "C:\\dev\\bakery-project\\Platform\\Platform.EventBus\\Platform.EventBus.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.EventBus\\Platform.EventBus.csproj",
+        "projectUniqueName": "C:\\dev\\bakery-project\\Platform\\Platform.EventBus\\Platform.EventBus.csproj",
         "projectName": "Platform.EventBus",
-        "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.EventBus\\Platform.EventBus.csproj",
+        "projectPath": "C:\\dev\\bakery-project\\Platform\\Platform.EventBus\\Platform.EventBus.csproj",
         "packagesPath": "C:\\Users\\krnkr\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.EventBus\\obj\\",
+        "outputPath": "C:\\dev\\bakery-project\\Platform\\Platform.EventBus\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -354,16 +354,21 @@
             "System.Xml.XPath.XDocument": "(,5.0.32767]"
           }
         }
+      },
+      "runtimes": {
+        "linux-x64": {
+          "#import": []
+        }
       }
     },
-    "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.ServiceDefaults\\Platform.ServiceDefaults.csproj": {
+    "C:\\dev\\bakery-project\\Platform\\Platform.ServiceDefaults\\Platform.ServiceDefaults.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.ServiceDefaults\\Platform.ServiceDefaults.csproj",
+        "projectUniqueName": "C:\\dev\\bakery-project\\Platform\\Platform.ServiceDefaults\\Platform.ServiceDefaults.csproj",
         "projectName": "Platform.ServiceDefaults",
-        "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.ServiceDefaults\\Platform.ServiceDefaults.csproj",
+        "projectPath": "C:\\dev\\bakery-project\\Platform\\Platform.ServiceDefaults\\Platform.ServiceDefaults.csproj",
         "packagesPath": "C:\\Users\\krnkr\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.ServiceDefaults\\obj\\",
+        "outputPath": "C:\\dev\\bakery-project\\Platform\\Platform.ServiceDefaults\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -901,16 +906,21 @@
             "System.Xml.XPath.XDocument": "(,5.0.32767]"
           }
         }
+      },
+      "runtimes": {
+        "linux-x64": {
+          "#import": []
+        }
       }
     },
-    "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catalog.Domain\\Catalog.Domain.csproj": {
+    "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catalog.Domain\\Catalog.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catalog.Domain\\Catalog.Domain.csproj",
+        "projectUniqueName": "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catalog.Domain\\Catalog.Domain.csproj",
         "projectName": "Catalog.Domain",
-        "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catalog.Domain\\Catalog.Domain.csproj",
+        "projectPath": "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catalog.Domain\\Catalog.Domain.csproj",
         "packagesPath": "C:\\Users\\krnkr\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catalog.Domain\\obj\\",
+        "outputPath": "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catalog.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -1249,16 +1259,21 @@
             "System.Xml.XPath.XDocument": "(,5.0.32767]"
           }
         }
+      },
+      "runtimes": {
+        "linux-x64": {
+          "#import": []
+        }
       }
     },
-    "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catlog.API\\Catalog.API.csproj": {
+    "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catlog.API\\Catalog.API.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catlog.API\\Catalog.API.csproj",
+        "projectUniqueName": "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catlog.API\\Catalog.API.csproj",
         "projectName": "Catalog.API",
-        "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catlog.API\\Catalog.API.csproj",
+        "projectPath": "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catlog.API\\Catalog.API.csproj",
         "packagesPath": "C:\\Users\\krnkr\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catlog.API\\obj\\",
+        "outputPath": "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catlog.API\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -1281,14 +1296,14 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.EventBus\\Platform.EventBus.csproj": {
-                "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.EventBus\\Platform.EventBus.csproj"
+              "C:\\dev\\bakery-project\\Platform\\Platform.EventBus\\Platform.EventBus.csproj": {
+                "projectPath": "C:\\dev\\bakery-project\\Platform\\Platform.EventBus\\Platform.EventBus.csproj"
               },
-              "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.ServiceDefaults\\Platform.ServiceDefaults.csproj": {
-                "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.ServiceDefaults\\Platform.ServiceDefaults.csproj"
+              "C:\\dev\\bakery-project\\Platform\\Platform.ServiceDefaults\\Platform.ServiceDefaults.csproj": {
+                "projectPath": "C:\\dev\\bakery-project\\Platform\\Platform.ServiceDefaults\\Platform.ServiceDefaults.csproj"
               },
-              "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catlog.BLL\\Catalog.BLL.csproj": {
-                "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catlog.BLL\\Catalog.BLL.csproj"
+              "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catlog.BLL\\Catalog.BLL.csproj": {
+                "projectPath": "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catlog.BLL\\Catalog.BLL.csproj"
               }
             }
           }
@@ -1362,6 +1377,12 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.NETCore.App.Host.linux-x64",
+              "version": "[10.0.15, 10.0.15]"
+            }
+          ],
           "frameworkReferences": {
             "Microsoft.AspNetCore.App": {
               "privateAssets": "none"
@@ -1786,16 +1807,21 @@
             "System.Xml.XPath.XDocument": "(,5.0.32767]"
           }
         }
+      },
+      "runtimes": {
+        "linux-x64": {
+          "#import": []
+        }
       }
     },
-    "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catlog.BLL\\Catalog.BLL.csproj": {
+    "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catlog.BLL\\Catalog.BLL.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catlog.BLL\\Catalog.BLL.csproj",
+        "projectUniqueName": "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catlog.BLL\\Catalog.BLL.csproj",
         "projectName": "Catalog.BLL",
-        "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catlog.BLL\\Catalog.BLL.csproj",
+        "projectPath": "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catlog.BLL\\Catalog.BLL.csproj",
         "packagesPath": "C:\\Users\\krnkr\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catlog.BLL\\obj\\",
+        "outputPath": "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catlog.BLL\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -1818,11 +1844,11 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.EventBus\\Platform.EventBus.csproj": {
-                "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.EventBus\\Platform.EventBus.csproj"
+              "C:\\dev\\bakery-project\\Platform\\Platform.EventBus\\Platform.EventBus.csproj": {
+                "projectPath": "C:\\dev\\bakery-project\\Platform\\Platform.EventBus\\Platform.EventBus.csproj"
               },
-              "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catlog.DAL\\Catalog.DAL.csproj": {
-                "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catlog.DAL\\Catalog.DAL.csproj"
+              "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catlog.DAL\\Catalog.DAL.csproj": {
+                "projectPath": "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catlog.DAL\\Catalog.DAL.csproj"
               }
             }
           }
@@ -2157,16 +2183,21 @@
             "System.Xml.XPath.XDocument": "(,5.0.32767]"
           }
         }
+      },
+      "runtimes": {
+        "linux-x64": {
+          "#import": []
+        }
       }
     },
-    "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catlog.DAL\\Catalog.DAL.csproj": {
+    "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catlog.DAL\\Catalog.DAL.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catlog.DAL\\Catalog.DAL.csproj",
+        "projectUniqueName": "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catlog.DAL\\Catalog.DAL.csproj",
         "projectName": "Catalog.DAL",
-        "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catlog.DAL\\Catalog.DAL.csproj",
+        "projectPath": "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catlog.DAL\\Catalog.DAL.csproj",
         "packagesPath": "C:\\Users\\krnkr\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catlog.DAL\\obj\\",
+        "outputPath": "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catlog.DAL\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -2189,8 +2220,8 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catalog.Domain\\Catalog.Domain.csproj": {
-                "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catalog.Domain\\Catalog.Domain.csproj"
+              "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catalog.Domain\\Catalog.Domain.csproj": {
+                "projectPath": "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catalog.Domain\\Catalog.Domain.csproj"
               }
             }
           }
@@ -2516,6 +2547,11 @@
             "System.Xml.XPath": "(,4.3.32767]",
             "System.Xml.XPath.XDocument": "(,5.0.32767]"
           }
+        }
+      },
+      "runtimes": {
+        "linux-x64": {
+          "#import": []
         }
       }
     }

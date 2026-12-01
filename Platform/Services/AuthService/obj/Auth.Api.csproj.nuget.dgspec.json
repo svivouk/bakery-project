@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\AuthService\\Auth.Api.csproj": {}
+    "C:\\dev\\bakery-project\\Platform\\Services\\AuthService\\Auth.Api.csproj": {}
   },
   "projects": {
-    "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.ServiceDefaults\\Platform.ServiceDefaults.csproj": {
+    "C:\\dev\\bakery-project\\Platform\\Platform.ServiceDefaults\\Platform.ServiceDefaults.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.ServiceDefaults\\Platform.ServiceDefaults.csproj",
+        "projectUniqueName": "C:\\dev\\bakery-project\\Platform\\Platform.ServiceDefaults\\Platform.ServiceDefaults.csproj",
         "projectName": "Platform.ServiceDefaults",
-        "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.ServiceDefaults\\Platform.ServiceDefaults.csproj",
+        "projectPath": "C:\\dev\\bakery-project\\Platform\\Platform.ServiceDefaults\\Platform.ServiceDefaults.csproj",
         "packagesPath": "C:\\Users\\krnkr\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.ServiceDefaults\\obj\\",
+        "outputPath": "C:\\dev\\bakery-project\\Platform\\Platform.ServiceDefaults\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -549,16 +549,21 @@
             "System.Xml.XPath.XDocument": "(,5.0.32767]"
           }
         }
+      },
+      "runtimes": {
+        "linux-x64": {
+          "#import": []
+        }
       }
     },
-    "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\AuthService\\Auth.Api.csproj": {
+    "C:\\dev\\bakery-project\\Platform\\Services\\AuthService\\Auth.Api.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\AuthService\\Auth.Api.csproj",
+        "projectUniqueName": "C:\\dev\\bakery-project\\Platform\\Services\\AuthService\\Auth.Api.csproj",
         "projectName": "Auth.Api",
-        "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\AuthService\\Auth.Api.csproj",
+        "projectPath": "C:\\dev\\bakery-project\\Platform\\Services\\AuthService\\Auth.Api.csproj",
         "packagesPath": "C:\\Users\\krnkr\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\AuthService\\obj\\",
+        "outputPath": "C:\\dev\\bakery-project\\Platform\\Services\\AuthService\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -581,8 +586,8 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.ServiceDefaults\\Platform.ServiceDefaults.csproj": {
-                "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.ServiceDefaults\\Platform.ServiceDefaults.csproj"
+              "C:\\dev\\bakery-project\\Platform\\Platform.ServiceDefaults\\Platform.ServiceDefaults.csproj": {
+                "projectPath": "C:\\dev\\bakery-project\\Platform\\Platform.ServiceDefaults\\Platform.ServiceDefaults.csproj"
               }
             }
           }
@@ -646,6 +651,12 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.NETCore.App.Host.linux-x64",
+              "version": "[10.0.15, 10.0.15]"
+            }
+          ],
           "frameworkReferences": {
             "Microsoft.AspNetCore.App": {
               "privateAssets": "none"
@@ -1069,6 +1080,11 @@
             "System.Xml.XPath": "(,4.3.32767]",
             "System.Xml.XPath.XDocument": "(,5.0.32767]"
           }
+        }
+      },
+      "runtimes": {
+        "linux-x64": {
+          "#import": []
         }
       }
     }

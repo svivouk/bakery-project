@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Payments.Api\\Payments.Api.csproj": {}
+    "C:\\dev\\bakery-project\\Platform\\Payments.Api\\Payments.Api.csproj": {}
   },
   "projects": {
-    "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Payments.Api\\Payments.Api.csproj": {
+    "C:\\dev\\bakery-project\\Platform\\Payments.Api\\Payments.Api.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Payments.Api\\Payments.Api.csproj",
+        "projectUniqueName": "C:\\dev\\bakery-project\\Platform\\Payments.Api\\Payments.Api.csproj",
         "projectName": "Payments.Api",
-        "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Payments.Api\\Payments.Api.csproj",
+        "projectPath": "C:\\dev\\bakery-project\\Platform\\Payments.Api\\Payments.Api.csproj",
         "packagesPath": "C:\\Users\\krnkr\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Payments.Api\\obj\\",
+        "outputPath": "C:\\dev\\bakery-project\\Platform\\Payments.Api\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -34,8 +34,8 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.ServiceDefaults\\Platform.ServiceDefaults.csproj": {
-                "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.ServiceDefaults\\Platform.ServiceDefaults.csproj"
+              "C:\\dev\\bakery-project\\Platform\\Platform.ServiceDefaults\\Platform.ServiceDefaults.csproj": {
+                "projectPath": "C:\\dev\\bakery-project\\Platform\\Platform.ServiceDefaults\\Platform.ServiceDefaults.csproj"
               }
             }
           }
@@ -499,14 +499,14 @@
         }
       }
     },
-    "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.ServiceDefaults\\Platform.ServiceDefaults.csproj": {
+    "C:\\dev\\bakery-project\\Platform\\Platform.ServiceDefaults\\Platform.ServiceDefaults.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.ServiceDefaults\\Platform.ServiceDefaults.csproj",
+        "projectUniqueName": "C:\\dev\\bakery-project\\Platform\\Platform.ServiceDefaults\\Platform.ServiceDefaults.csproj",
         "projectName": "Platform.ServiceDefaults",
-        "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.ServiceDefaults\\Platform.ServiceDefaults.csproj",
+        "projectPath": "C:\\dev\\bakery-project\\Platform\\Platform.ServiceDefaults\\Platform.ServiceDefaults.csproj",
         "packagesPath": "C:\\Users\\krnkr\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.ServiceDefaults\\obj\\",
+        "outputPath": "C:\\dev\\bakery-project\\Platform\\Platform.ServiceDefaults\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

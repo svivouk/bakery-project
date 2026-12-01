@@ -15,7 +15,7 @@ public class Reviews_WebApi : global::Aspire.Hosting.IProjectMetadata
     /// <summary>
     /// The path to the Reviews_WebApi project.
     /// </summary>
-    public string ProjectPath => """C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Reviews\Reviews.WebApi\Reviews.WebApi.csproj""";
+    public string ProjectPath => """C:\dev\bakery-project\Platform\Services\Reviews\Reviews.WebApi\Reviews.WebApi.csproj""";
 
     /// <summary>
     /// Gets a value indicating whether building the project before running it should be suppressed.

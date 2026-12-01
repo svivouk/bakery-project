@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "GjG7yDisB0c=",
+  "dgSpecHash": "g0W12d7fT3Y=",
   "success": true,
-  "projectFilePath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Orders\\Orders.Domain\\Orders.Domain.csproj",
+  "projectFilePath": "C:\\dev\\bakery-project\\Platform\\Services\\Orders\\Orders.Domain\\Orders.Domain.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\krnkr\\.nuget\\packages\\fluentvalidation\\12.2.0\\fluentvalidation.12.2.0.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\microsoft.bcl.cryptography\\9.0.21\\microsoft.bcl.cryptography.9.0.21.nupkg.sha512",

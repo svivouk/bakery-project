@@ -15,6 +15,21 @@
           }
         }
       }
+    },
+    "net10.0/linux-x64": {
+      "Dapper/2.1.89": {
+        "type": "package",
+        "compile": {
+          "lib/net10.0/Dapper.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/Dapper.dll": {
+            "related": ".xml"
+          }
+        }
+      }
     }
   },
   "libraries": {
@@ -52,11 +67,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catalog.Domain\\Catalog.Domain.csproj",
+      "projectUniqueName": "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catalog.Domain\\Catalog.Domain.csproj",
       "projectName": "Catalog.Domain",
-      "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catalog.Domain\\Catalog.Domain.csproj",
+      "projectPath": "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catalog.Domain\\Catalog.Domain.csproj",
       "packagesPath": "C:\\Users\\krnkr\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catalog.Domain\\obj\\",
+      "outputPath": "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catalog.Domain\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -394,6 +409,11 @@
           "System.Xml.XPath": "(,4.3.32767]",
           "System.Xml.XPath.XDocument": "(,5.0.32767]"
         }
+      }
+    },
+    "runtimes": {
+      "linux-x64": {
+        "#import": []
       }
     }
   }

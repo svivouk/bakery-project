@@ -1,0 +1,14 @@
+C:\dev\bakery-project\Platform\Services\Catalog\Catalog.Domain\bin\Release\net10.0\Catalog.Domain.deps.json
+C:\dev\bakery-project\Platform\Services\Catalog\Catalog.Domain\bin\Release\net10.0\Catalog.Domain.dll
+C:\dev\bakery-project\Platform\Services\Catalog\Catalog.Domain\bin\Release\net10.0\Catalog.Domain.pdb
+C:\dev\bakery-project\Platform\Services\Catalog\Catalog.Domain\obj\Release\net10.0\Catalog.Domain.csproj.AssemblyReference.cache
+C:\dev\bakery-project\Platform\Services\Catalog\Catalog.Domain\obj\Release\net10.0\Catalog.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\dev\bakery-project\Platform\Services\Catalog\Catalog.Domain\obj\Release\net10.0\Catalog.Domain.AssemblyInfoInputs.cache
+C:\dev\bakery-project\Platform\Services\Catalog\Catalog.Domain\obj\Release\net10.0\Catalog.Domain.AssemblyInfo.cs
+C:\dev\bakery-project\Platform\Services\Catalog\Catalog.Domain\obj\Release\net10.0\Catalog.Domain.csproj.CoreCompileInputs.cache
+C:\dev\bakery-project\Platform\Services\Catalog\Catalog.Domain\obj\Release\net10.0\Catalog.Domain.sourcelink.json
+C:\dev\bakery-project\Platform\Services\Catalog\Catalog.Domain\obj\Release\net10.0\Catalog.Domain.dll
+C:\dev\bakery-project\Platform\Services\Catalog\Catalog.Domain\obj\Release\net10.0\refint\Catalog.Domain.dll
+C:\dev\bakery-project\Platform\Services\Catalog\Catalog.Domain\obj\Release\net10.0\Catalog.Domain.pdb
+C:\dev\bakery-project\Platform\Services\Catalog\Catalog.Domain\obj\Release\net10.0\ref\Catalog.Domain.dll
+C:\dev\bakery-project\Platform\Services\Catalog\Catalog.Domain\obj\Release\net10.0\Catalog..A0AFAC00.Up2Date

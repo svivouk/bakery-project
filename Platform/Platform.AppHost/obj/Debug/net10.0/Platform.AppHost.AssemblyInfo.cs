@@ -12,14 +12,13 @@ using System;
 using System.Reflection;
 
 [assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("87031c82-a757-42ac-99c0-e848bd6171d3")]
-[assembly: System.Reflection.AssemblyMetadata("apphostprojectpath", "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.AppHost")]
+[assembly: System.Reflection.AssemblyMetadata("apphostprojectpath", "C:\\dev\\bakery-project\\Platform\\Platform.AppHost")]
 [assembly: System.Reflection.AssemblyMetadata("apphostprojectname", "Platform.AppHost.csproj")]
-[assembly: System.Reflection.AssemblyMetadataAttribute("apphostprojectbaseintermediateoutputpath", "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.AppHost\\obj" +
-    "\\")]
+[assembly: System.Reflection.AssemblyMetadataAttribute("apphostprojectbaseintermediateoutputpath", "C:\\dev\\bakery-project\\Platform\\Platform.AppHost\\obj\\")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("Platform.AppHost")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+17b25cc72cc6b297efc6bf1720922e464df231c3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+709d9de1a239b049e7512c625c736f1eff5b7042")]
 [assembly: System.Reflection.AssemblyProductAttribute("Platform.AppHost")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Platform.AppHost")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "HRXzuOqW6+g=",
+  "dgSpecHash": "adX9Fw03t8E=",
   "success": true,
-  "projectFilePath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catlog.API\\Catalog.API.csproj",
+  "projectFilePath": "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catlog.API\\Catalog.API.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\krnkr\\.nuget\\packages\\aspire.keycloak.authentication\\17.0.0-preview.1.26567.5\\aspire.keycloak.authentication.17.0.0-preview.1.26567.5.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\aspire.rabbitmq.client\\13.6.5\\aspire.rabbitmq.client.13.6.5.nupkg.sha512",
@@ -97,16 +97,17 @@
     "C:\\Users\\krnkr\\.nuget\\packages\\system.io.hashing\\10.0.12\\system.io.hashing.10.0.12.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\system.security.cryptography.pkcs\\10.0.13\\system.security.cryptography.pkcs.10.0.13.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\system.security.cryptography.protecteddata\\9.0.18\\system.security.cryptography.protecteddata.9.0.18.nupkg.sha512",
-    "C:\\Users\\krnkr\\.nuget\\packages\\zstdsharp.port\\0.7.3\\zstdsharp.port.0.7.3.nupkg.sha512"
+    "C:\\Users\\krnkr\\.nuget\\packages\\zstdsharp.port\\0.7.3\\zstdsharp.port.0.7.3.nupkg.sha512",
+    "C:\\Users\\krnkr\\.nuget\\packages\\microsoft.netcore.app.host.linux-x64\\10.0.15\\microsoft.netcore.app.host.linux-x64.10.0.15.nupkg.sha512"
   ],
   "logs": [
     {
       "code": "NU1510",
       "level": "Warning",
       "message": "PackageReference Microsoft.Extensions.Caching.Memory will not be pruned. This package is automatically available and does not need to be referenced explicitly. Remove the PackageReference item.",
-      "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catlog.API\\Catalog.API.csproj",
+      "projectPath": "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catlog.API\\Catalog.API.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catlog.API\\Catalog.API.csproj",
+      "filePath": "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catlog.API\\Catalog.API.csproj",
       "libraryId": "Microsoft.Extensions.Caching.Memory",
       "targetGraphs": [
         "net10.0"
@@ -116,48 +117,52 @@
       "code": "NU1903",
       "level": "Warning",
       "message": "Package 'AutoMapper' 16.2.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-6vhm-j9h7-f9gh",
-      "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catlog.API\\Catalog.API.csproj",
+      "projectPath": "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catlog.API\\Catalog.API.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catlog.API\\Catalog.API.csproj",
+      "filePath": "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catlog.API\\Catalog.API.csproj",
       "libraryId": "AutoMapper",
       "targetGraphs": [
-        "net10.0"
+        "net10.0",
+        "net10.0/linux-x64"
       ]
     },
     {
       "code": "NU1903",
       "level": "Warning",
       "message": "Package 'AutoMapper' 16.2.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-gpwp-5797-mjff",
-      "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catlog.API\\Catalog.API.csproj",
+      "projectPath": "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catlog.API\\Catalog.API.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catlog.API\\Catalog.API.csproj",
+      "filePath": "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catlog.API\\Catalog.API.csproj",
       "libraryId": "AutoMapper",
       "targetGraphs": [
-        "net10.0"
+        "net10.0",
+        "net10.0/linux-x64"
       ]
     },
     {
       "code": "NU1902",
       "level": "Warning",
       "message": "Package 'SharpCompress' 0.30.1 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-6c8g-7p36-r338",
-      "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catlog.API\\Catalog.API.csproj",
+      "projectPath": "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catlog.API\\Catalog.API.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catlog.API\\Catalog.API.csproj",
+      "filePath": "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catlog.API\\Catalog.API.csproj",
       "libraryId": "SharpCompress",
       "targetGraphs": [
-        "net10.0"
+        "net10.0",
+        "net10.0/linux-x64"
       ]
     },
     {
       "code": "NU1903",
       "level": "Warning",
       "message": "Package 'Snappier' 1.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-pggp-6c3x-2xmx",
-      "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catlog.API\\Catalog.API.csproj",
+      "projectPath": "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catlog.API\\Catalog.API.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catlog.API\\Catalog.API.csproj",
+      "filePath": "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catlog.API\\Catalog.API.csproj",
       "libraryId": "Snappier",
       "targetGraphs": [
-        "net10.0"
+        "net10.0",
+        "net10.0/linux-x64"
       ]
     }
   ]

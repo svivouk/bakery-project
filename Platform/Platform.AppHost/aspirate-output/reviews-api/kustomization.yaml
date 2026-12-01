@@ -1,0 +1,39 @@
+resources:
+- deployment.yaml
+- service.yaml
+
+generatorOptions:
+  disableNameSuffixHash: true
+
+configMapGenerator:
+- name: reviews-api-env
+  literals:
+    - OTEL_DOTNET_EXPERIMENTAL_OTLP_RETRY=in_memory
+    - ASPNETCORE_FORWARDEDHEADERS_ENABLED=true
+    - HTTP_PORTS=8080
+    - REVIEWSDB_HOST=mongo
+    - REVIEWSDB_PORT=27017
+    - REVIEWSDB_USERNAME=admin
+    - REVIEWSDB_PASSWORD=dUxcu1OQut7Smd9eeweEYw
+    - REVIEWSDB_AUTHENTICATIONDATABASE=admin
+    - REVIEWSDB_AUTHENTICATIONMECHANISM=SCRAM-SHA-256
+    - REVIEWSDB_URI=mongodb://admin:{mongo-password-uri-encoded.value}@mongo:27017/ReviewsDb?authSource=admin&amp;authMechanism=SCRAM-SHA-256
+    - REVIEWSDB_DATABASENAME=ReviewsDb
+    - REDIS_HOST=redis
+    - REDIS_PORT=6379
+    - REDIS_PASSWORD=S0sm3irtbxgabtaeFNUbvE
+    - REDIS_URI=http://:{redis-password-uri-encoded.value}@redis:6379
+    - KEYCLOAK_HTTP=http://keycloak:8080
+    - services__keycloak__http__0=http://keycloak:8080
+    - Keycloak__Authority=https://localhost:8080/realms/DevRealmDrivers
+    - MESSAGING_HOST=messaging
+    - MESSAGING_PORT=5672
+    - MESSAGING_USERNAME=guest
+    - MESSAGING_PASSWORD=RvXJvrs4V8!LVjstFdtrH9
+    - MESSAGING_URI=amqp://guest:{messaging-password-uri-encoded.value}@messaging:5672
+    - ASPNETCORE_URLS=http://+:8080;
+
+secretGenerator:
+- name: reviews-api-secrets
+  envs:
+  - .reviews-api.secrets

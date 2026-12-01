@@ -1,0 +1,16 @@
+C:\dev\bakery-project\Platform\Services\Catalog\Catlog.DAL\bin\Release\net10.0\Catalog.DAL.deps.json
+C:\dev\bakery-project\Platform\Services\Catalog\Catlog.DAL\bin\Release\net10.0\Catalog.DAL.dll
+C:\dev\bakery-project\Platform\Services\Catalog\Catlog.DAL\bin\Release\net10.0\Catalog.DAL.pdb
+C:\dev\bakery-project\Platform\Services\Catalog\Catlog.DAL\bin\Release\net10.0\Catalog.Domain.dll
+C:\dev\bakery-project\Platform\Services\Catalog\Catlog.DAL\bin\Release\net10.0\Catalog.Domain.pdb
+C:\dev\bakery-project\Platform\Services\Catalog\Catlog.DAL\obj\Release\net10.0\Catalog.DAL.csproj.AssemblyReference.cache
+C:\dev\bakery-project\Platform\Services\Catalog\Catlog.DAL\obj\Release\net10.0\Catalog.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\dev\bakery-project\Platform\Services\Catalog\Catlog.DAL\obj\Release\net10.0\Catalog.DAL.AssemblyInfoInputs.cache
+C:\dev\bakery-project\Platform\Services\Catalog\Catlog.DAL\obj\Release\net10.0\Catalog.DAL.AssemblyInfo.cs
+C:\dev\bakery-project\Platform\Services\Catalog\Catlog.DAL\obj\Release\net10.0\Catalog.DAL.csproj.CoreCompileInputs.cache
+C:\dev\bakery-project\Platform\Services\Catalog\Catlog.DAL\obj\Release\net10.0\Catalog.DAL.sourcelink.json
+C:\dev\bakery-project\Platform\Services\Catalog\Catlog.DAL\obj\Release\net10.0\Catalog..8175EA0A.Up2Date
+C:\dev\bakery-project\Platform\Services\Catalog\Catlog.DAL\obj\Release\net10.0\Catalog.DAL.dll
+C:\dev\bakery-project\Platform\Services\Catalog\Catlog.DAL\obj\Release\net10.0\refint\Catalog.DAL.dll
+C:\dev\bakery-project\Platform\Services\Catalog\Catlog.DAL\obj\Release\net10.0\Catalog.DAL.pdb
+C:\dev\bakery-project\Platform\Services\Catalog\Catlog.DAL\obj\Release\net10.0\ref\Catalog.DAL.dll

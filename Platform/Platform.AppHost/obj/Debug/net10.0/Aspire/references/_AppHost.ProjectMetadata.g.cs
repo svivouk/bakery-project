@@ -17,5 +17,5 @@ public class Platform_AppHost
     /// <summary>
     /// The path to the Aspire Host project.
     /// </summary>
-    public static string ProjectPath => """C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.AppHost""";
+    public static string ProjectPath => """C:\dev\bakery-project\Platform\Platform.AppHost""";
 }

@@ -1,0 +1,86 @@
+{
+  "projectPath": ".",
+  "inputPath": "./aspirate-output",
+  "outputPath": "aspirate-output",
+  "namespace": "bakery",
+  "containerImageTags": [
+    "latest"
+  ],
+  "containerBuilder": "docker",
+  "kubeContext": "docker-desktop",
+  "outputFormat": "kustomize",
+  "skipFinalKustomizeGeneration": false,
+  "privateRegistryEmail": "aspir8@aka.ms",
+  "useCustomNamespace": true,
+  "secrets": {
+    "salt": "yVKvKYvGVioQjRJ7",
+    "hash": "GuL4t\u002BzU2uO8K9xshr\u002B4pQx/0Ex7j9/t9pSiyMK/124=",
+    "secrets": {
+      "redis-password": {
+        "value": "yVKvKYvGVioQjRJ77Ida6SyZgSWkgkiINlsAXA9uY910r/soLSh1QwzB\u002BznsATONiD4="
+      },
+      "mongo-password": {
+        "value": "yVKvKYvGVioQjRJ7nivQe/A/OfL0in759q6\u002BwjgLaNMy98YNOiQlcQPRoznPOAOqpww="
+      },
+      "messaging-password": {
+        "value": "yVKvKYvGVioQjRJ7EDyHCUj4TTHRGfgjujFuDQ4oSPoxtPpoGWgzbjjf6SjsKxKdtkI="
+      },
+      "jwt-secret": {
+        "value": "yVKvKYvGVioQjRJ7uHyxs0EK8bj1CiTL2/Y\u002BIw1sSvUUrOEVGjtxET/Z6mzLGwHerUknFvHlgWXT21TKjbOTgnkJdCdXitUkVs5wwEM3AfUpT4htDCbMA4dk3Rv4Vl9k1yuH89RCTuz5UmMQJIzNLHYPQXbLRkbP/X/B23k0NSFaIvmZvKhdcY2vlbvY8V/GA/JgQO1iHqYdAR\u002BnESPwz1vHf3FmgIrl5lcbJXTTPliDWNoC2bkPgwZBlnzzRYGojgPA\u002BDxdBNZBpsz6oWmWfRM28a2rcjeqgoZcApSwxDUryG3yoEil04KMJz9/tYussxvXe3QlYo\u002BWLmzjF6WTlTUoJJxjuuq4W9fBMYvQ0RZnEt14WC6DXDMjmYaxezn2xIkpgGtC\u002BjjLaR6h0cSgJXC1LtK7K9pSVR6stSxB4VKlgvwAVcdC8svwKCk8rmK7AC/kYHt8Cyj8s1fUML051nlU29Fmg66u9OCOC3cJBxJ8Tjp1Ffd3unwjh9Q="
+      },
+      "keycloak-admin": {
+        "value": "yVKvKYvGVioQjRJ7SLmeIhDHlR06d\u002BCnJRoQvj06fdkp"
+      },
+      "keycloak-admin-password": {
+        "value": "yVKvKYvGVioQjRJ7SLmeIhDHlR06d\u002BCnJRoQvj06fdkp"
+      },
+      "sql-password": {
+        "value": "yVKvKYvGVioQjRJ70I7kGnGLMCB2dugYqYdv5B8MLuR1\u002BcIRdmIq"
+      },
+      "keycloak": {},
+      "sql": {
+        "MSSQL_SA_PASSWORD": "yVKvKYvGVioQjRJ70I7kGnGLMCB2dugYqYdv5B8MLuR1\u002BcIRdmIq"
+      },
+      "OrdersDb": {},
+      "CatalogDb": {},
+      "IdentityDb": {},
+      "redis": {},
+      "mongo": {},
+      "ReviewsDb": {},
+      "messaging": {},
+      "payments-api": {},
+      "orders-api": {
+        "ConnectionStrings__OrdersDb": "yVKvKYvGVioQjRJ7SC54r6teZ2vJVFSa2BTDAw87YsYitLQvPjw\u002BE1qGqWf/PAOd3jJSc9i06FTh8Gn4t5SD8VgdOjwE3sw8O80GvEI/IskSSbtsIynrN7QkmEbIZ3ZuxxjS3cUHcZLnUnowLIfjQmwCWmXpYUrH/EX/5F4PJxQ=",
+        "ConnectionStrings__redis": "yVKvKYvGVioQjRJ7kvzxydHUIxLTQ3Y8X23lsi47dNk0/L9veGk\u002BUg/G6SvFPQLSrUtlI5i8oXDi\u002B33uupKGqV0BUQpApA==",
+        "ConnectionStrings__messaging": "yVKvKYvGVioQjRJ7zFNd5VrGTEzbcYIaiVwtnT0zYcB96aY7OjVhVlTO9znZPAeIlxVxY9u0oHf37Gjr9ZOVpTYqagtZheIVLIlf62MoKvoLf61tNCvwGrZs2RmZPA=="
+      },
+      "catalog-api": {
+        "ConnectionStrings__CatalogDb": "yVKvKYvGVioQjRJ7mAbBO/GB/K9R7jgwIoJuWg87YsYitLQvPjw\u002BE1qGqWf/PAOd3jJSc9i06FTh8Gn4t5SD8VgdOjwE3sw8O80GvEI/IskSSbtsIynrN7QkmEbIZ3ZuxxjS3cUHcZLnUnowLIfjQmwCWmXpYUrH8Fbv4EATBDJ2",
+        "ConnectionStrings__redis": "yVKvKYvGVioQjRJ7kvzxydHUIxLTQ3Y8X23lsi47dNk0/L9veGk\u002BUg/G6SvFPQLSrUtlI5i8oXDi\u002B33uupKGqV0BUQpApA==",
+        "ConnectionStrings__messaging": "yVKvKYvGVioQjRJ7zFNd5VrGTEzbcYIaiVwtnT0zYcB96aY7OjVhVlTO9znZPAeIlxVxY9u0oHf37Gjr9ZOVpTYqagtZheIVLIlf62MoKvoLf61tNCvwGrZs2RmZPA=="
+      },
+      "reviews-api": {
+        "ConnectionStrings__ReviewsDb": "yVKvKYvGVioQjRJ794vpcfw1se8jnWk73h9vUjExftcooutmYH9zRgPc9GbRIgmBmRQ7PsqmoHPv8X6irZSO4X4hZwdShONfdJ5S8nMwF9cJdLlxb36uROBhw33LeHxqxA6ry4gTYd3Gb3wxN4XqX04HQ23rKEyPx1/W5E8UAhh9PM7Tjb9aA5XHtYX9lAmdVA==",
+        "ConnectionStrings__redis": "yVKvKYvGVioQjRJ7kvzxydHUIxLTQ3Y8X23lsi47dNk0/L9veGk\u002BUg/G6SvFPQLSrUtlI5i8oXDi\u002B33uupKGqV0BUQpApA==",
+        "ConnectionStrings__messaging": "yVKvKYvGVioQjRJ7zFNd5VrGTEzbcYIaiVwtnT0zYcB96aY7OjVhVlTO9znZPAeIlxVxY9u0oHf37Gjr9ZOVpTYqagtZheIVLIlf62MoKvoLf61tNCvwGrZs2RmZPA=="
+      },
+      "authentication-api": {
+        "ConnectionStrings__IdentityDb": "yVKvKYvGVioQjRJ7lVV6h8PoNH8prv63mYvQqg87YsYitLQvPjw\u002BE1qGqWf/PAOd3jJSc9i06FTh8Gn4t5SD8VgdOjwE3sw8O80GvEI/IskSSbtsIynrN7QkmEbIZ3ZuxxjS3cUHcZLnUnowLIfjQmwCWmXpYUrH\u002BlP\u002B71gVFw9QLQ=="
+      },
+      "aggregator": {
+        "ConnectionStrings__redis": "yVKvKYvGVioQjRJ7kvzxydHUIxLTQ3Y8X23lsi47dNk0/L9veGk\u002BUg/G6SvFPQLSrUtlI5i8oXDi\u002B33uupKGqV0BUQpApA=="
+      },
+      "api-gateway": {},
+      "identityserver-sql": {
+        "MSSQL_SA_PASSWORD": "yVKvKYvGVioQjRJ70I7kGnGLMCB2dugYqYdv5B8MLuR1\u002BcIRdmIq"
+      },
+      "IdentityServerDb": {},
+      "identityserver": {
+        "ConnectionStrings__IdentityServerDb": "yVKvKYvGVioQjRJ7Urg5C\u002BWuff/lAyQwsiMvwA87YsYitLQ1KzV8VgfB4y/PPRCKjFZlP8f54jCzsCHaq4OV7FILORtX2tcQcYxJ6GQpavk0JIosagfUTeNu13vce2Z74Bid39IAV8zcSHoiLIXuFkpeWnbwaxaz3V7v6E0QQzV1O8KCsZs1C7yPiLnVzUL7B/p\u002BRPtiJQ=="
+      },
+      "cond-redis-bindings-tcp-tlsenabled-d148d83a": {},
+      "cond-mongo-bindings-tcp-tlsenabled-6a254ce1": {}
+    }
+  },
+  "processAllComponents": true
+}

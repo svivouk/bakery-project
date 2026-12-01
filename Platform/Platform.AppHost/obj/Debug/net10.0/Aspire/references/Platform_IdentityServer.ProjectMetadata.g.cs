@@ -15,7 +15,7 @@ public class Platform_IdentityServer : global::Aspire.Hosting.IProjectMetadata
     /// <summary>
     /// The path to the Platform_IdentityServer project.
     /// </summary>
-    public string ProjectPath => """C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.IdentityServer\Platform.IdentityServer.csproj""";
+    public string ProjectPath => """C:\dev\bakery-project\Platform\Platform.IdentityServer\Platform.IdentityServer.csproj""";
 
     /// <summary>
     /// Gets a value indicating whether building the project before running it should be suppressed.

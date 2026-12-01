@@ -15,7 +15,7 @@ public class Platform_Aggregator : global::Aspire.Hosting.IProjectMetadata
     /// <summary>
     /// The path to the Platform_Aggregator project.
     /// </summary>
-    public string ProjectPath => """C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\Platform.Aggregator.csproj""";
+    public string ProjectPath => """C:\dev\bakery-project\Platform\Platform.Aggregator\Platform.Aggregator.csproj""";
 
     /// <summary>
     /// Gets a value indicating whether building the project before running it should be suppressed.

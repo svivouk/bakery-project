@@ -15,7 +15,7 @@ public class Auth_Api : global::Aspire.Hosting.IProjectMetadata
     /// <summary>
     /// The path to the Auth_Api project.
     /// </summary>
-    public string ProjectPath => """C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\AuthService\Auth.Api.csproj""";
+    public string ProjectPath => """C:\dev\bakery-project\Platform\Services\AuthService\Auth.Api.csproj""";
 
     /// <summary>
     /// Gets a value indicating whether building the project before running it should be suppressed.

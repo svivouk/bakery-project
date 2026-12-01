@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Orders\\Orders.Bll\\Orders.Bll.csproj": {}
+    "C:\\dev\\bakery-project\\Platform\\Services\\Orders\\Orders.Bll\\Orders.Bll.csproj": {}
   },
   "projects": {
-    "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.EventBus\\Platform.EventBus.csproj": {
+    "C:\\dev\\bakery-project\\Platform\\Platform.EventBus\\Platform.EventBus.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.EventBus\\Platform.EventBus.csproj",
+        "projectUniqueName": "C:\\dev\\bakery-project\\Platform\\Platform.EventBus\\Platform.EventBus.csproj",
         "projectName": "Platform.EventBus",
-        "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.EventBus\\Platform.EventBus.csproj",
+        "projectPath": "C:\\dev\\bakery-project\\Platform\\Platform.EventBus\\Platform.EventBus.csproj",
         "packagesPath": "C:\\Users\\krnkr\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.EventBus\\obj\\",
+        "outputPath": "C:\\dev\\bakery-project\\Platform\\Platform.EventBus\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -354,16 +354,21 @@
             "System.Xml.XPath.XDocument": "(,5.0.32767]"
           }
         }
+      },
+      "runtimes": {
+        "linux-x64": {
+          "#import": []
+        }
       }
     },
-    "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Orders\\Orders.Bll\\Orders.Bll.csproj": {
+    "C:\\dev\\bakery-project\\Platform\\Services\\Orders\\Orders.Bll\\Orders.Bll.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Orders\\Orders.Bll\\Orders.Bll.csproj",
+        "projectUniqueName": "C:\\dev\\bakery-project\\Platform\\Services\\Orders\\Orders.Bll\\Orders.Bll.csproj",
         "projectName": "Orders.Bll",
-        "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Orders\\Orders.Bll\\Orders.Bll.csproj",
+        "projectPath": "C:\\dev\\bakery-project\\Platform\\Services\\Orders\\Orders.Bll\\Orders.Bll.csproj",
         "packagesPath": "C:\\Users\\krnkr\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Orders\\Orders.Bll\\obj\\",
+        "outputPath": "C:\\dev\\bakery-project\\Platform\\Services\\Orders\\Orders.Bll\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -386,11 +391,11 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.EventBus\\Platform.EventBus.csproj": {
-                "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.EventBus\\Platform.EventBus.csproj"
+              "C:\\dev\\bakery-project\\Platform\\Platform.EventBus\\Platform.EventBus.csproj": {
+                "projectPath": "C:\\dev\\bakery-project\\Platform\\Platform.EventBus\\Platform.EventBus.csproj"
               },
-              "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Orders\\Orders.Dal\\Orders.Dal.csproj": {
-                "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Orders\\Orders.Dal\\Orders.Dal.csproj"
+              "C:\\dev\\bakery-project\\Platform\\Services\\Orders\\Orders.Dal\\Orders.Dal.csproj": {
+                "projectPath": "C:\\dev\\bakery-project\\Platform\\Services\\Orders\\Orders.Dal\\Orders.Dal.csproj"
               }
             }
           }
@@ -729,16 +734,21 @@
             "System.Xml.XPath.XDocument": "(,5.0.32767]"
           }
         }
+      },
+      "runtimes": {
+        "linux-x64": {
+          "#import": []
+        }
       }
     },
-    "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Orders\\Orders.Dal\\Orders.Dal.csproj": {
+    "C:\\dev\\bakery-project\\Platform\\Services\\Orders\\Orders.Dal\\Orders.Dal.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Orders\\Orders.Dal\\Orders.Dal.csproj",
+        "projectUniqueName": "C:\\dev\\bakery-project\\Platform\\Services\\Orders\\Orders.Dal\\Orders.Dal.csproj",
         "projectName": "Orders.Dal",
-        "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Orders\\Orders.Dal\\Orders.Dal.csproj",
+        "projectPath": "C:\\dev\\bakery-project\\Platform\\Services\\Orders\\Orders.Dal\\Orders.Dal.csproj",
         "packagesPath": "C:\\Users\\krnkr\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Orders\\Orders.Dal\\obj\\",
+        "outputPath": "C:\\dev\\bakery-project\\Platform\\Services\\Orders\\Orders.Dal\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -761,8 +771,8 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Orders\\Orders.Domain\\Orders.Domain.csproj": {
-                "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Orders\\Orders.Domain\\Orders.Domain.csproj"
+              "C:\\dev\\bakery-project\\Platform\\Services\\Orders\\Orders.Domain\\Orders.Domain.csproj": {
+                "projectPath": "C:\\dev\\bakery-project\\Platform\\Services\\Orders\\Orders.Domain\\Orders.Domain.csproj"
               }
             }
           }
@@ -1097,16 +1107,21 @@
             "System.Xml.XPath.XDocument": "(,5.0.32767]"
           }
         }
+      },
+      "runtimes": {
+        "linux-x64": {
+          "#import": []
+        }
       }
     },
-    "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Orders\\Orders.Domain\\Orders.Domain.csproj": {
+    "C:\\dev\\bakery-project\\Platform\\Services\\Orders\\Orders.Domain\\Orders.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Orders\\Orders.Domain\\Orders.Domain.csproj",
+        "projectUniqueName": "C:\\dev\\bakery-project\\Platform\\Services\\Orders\\Orders.Domain\\Orders.Domain.csproj",
         "projectName": "Orders.Domain",
-        "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Orders\\Orders.Domain\\Orders.Domain.csproj",
+        "projectPath": "C:\\dev\\bakery-project\\Platform\\Services\\Orders\\Orders.Domain\\Orders.Domain.csproj",
         "packagesPath": "C:\\Users\\krnkr\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Orders\\Orders.Domain\\obj\\",
+        "outputPath": "C:\\dev\\bakery-project\\Platform\\Services\\Orders\\Orders.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -1452,6 +1467,11 @@
             "System.Xml.XPath": "(,4.3.32767]",
             "System.Xml.XPath.XDocument": "(,5.0.32767]"
           }
+        }
+      },
+      "runtimes": {
+        "linux-x64": {
+          "#import": []
         }
       }
     }

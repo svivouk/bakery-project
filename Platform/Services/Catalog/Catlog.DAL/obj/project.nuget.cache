@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "Rc8TGqg9kNg=",
+  "dgSpecHash": "AKSIa0AKpYY=",
   "success": true,
-  "projectFilePath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catlog.DAL\\Catalog.DAL.csproj",
+  "projectFilePath": "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catlog.DAL\\Catalog.DAL.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\krnkr\\.nuget\\packages\\dapper\\2.1.89\\dapper.2.1.89.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\microsoft.bcl.cryptography\\9.0.18\\microsoft.bcl.cryptography.9.0.18.nupkg.sha512",

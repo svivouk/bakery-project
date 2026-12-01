@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "xJ0F1LxYg3c=",
+  "dgSpecHash": "536ruQdEa2g=",
   "success": true,
-  "projectFilePath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Reviews\\Reviews.WebApi\\Reviews.WebApi.csproj",
+  "projectFilePath": "C:\\dev\\bakery-project\\Platform\\Services\\Reviews\\Reviews.WebApi\\Reviews.WebApi.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\krnkr\\.nuget\\packages\\aspire.keycloak.authentication\\17.0.0-preview.1.26567.5\\aspire.keycloak.authentication.17.0.0-preview.1.26567.5.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\aspire.rabbitmq.client\\13.6.5\\aspire.rabbitmq.client.13.6.5.nupkg.sha512",
@@ -124,16 +124,17 @@
     "C:\\Users\\krnkr\\.nuget\\packages\\system.io.pipelines\\11.0.0\\system.io.pipelines.11.0.0.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\system.text.encodings.web\\11.0.0\\system.text.encodings.web.11.0.0.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\system.text.json\\11.0.0\\system.text.json.11.0.0.nupkg.sha512",
-    "C:\\Users\\krnkr\\.nuget\\packages\\zstdsharp.port\\0.7.3\\zstdsharp.port.0.7.3.nupkg.sha512"
+    "C:\\Users\\krnkr\\.nuget\\packages\\zstdsharp.port\\0.7.3\\zstdsharp.port.0.7.3.nupkg.sha512",
+    "C:\\Users\\krnkr\\.nuget\\packages\\microsoft.netcore.app.host.linux-x64\\10.0.15\\microsoft.netcore.app.host.linux-x64.10.0.15.nupkg.sha512"
   ],
   "logs": [
     {
       "code": "NU1510",
       "level": "Warning",
       "message": "PackageReference Microsoft.Extensions.Caching.Memory will not be pruned. This package is automatically available and does not need to be referenced explicitly. Remove the PackageReference item.",
-      "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Reviews\\Reviews.WebApi\\Reviews.WebApi.csproj",
+      "projectPath": "C:\\dev\\bakery-project\\Platform\\Services\\Reviews\\Reviews.WebApi\\Reviews.WebApi.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Reviews\\Reviews.WebApi\\Reviews.WebApi.csproj",
+      "filePath": "C:\\dev\\bakery-project\\Platform\\Services\\Reviews\\Reviews.WebApi\\Reviews.WebApi.csproj",
       "libraryId": "Microsoft.Extensions.Caching.Memory",
       "targetGraphs": [
         "net10.0"

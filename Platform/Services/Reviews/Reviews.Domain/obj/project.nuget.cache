@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "Vszg+4cs9bI=",
+  "dgSpecHash": "055+IKHqhas=",
   "success": true,
-  "projectFilePath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Domain\\Reviews.Domain.csproj",
+  "projectFilePath": "C:\\dev\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Domain\\Reviews.Domain.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\krnkr\\.nuget\\packages\\mongodb.bson\\3.14.1\\mongodb.bson.3.14.1.nupkg.sha512"
   ],

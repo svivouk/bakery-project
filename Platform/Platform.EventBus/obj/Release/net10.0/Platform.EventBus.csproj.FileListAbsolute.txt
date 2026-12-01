@@ -1,0 +1,14 @@
+C:\dev\bakery-project\Platform\Platform.EventBus\bin\Release\net10.0\Platform.EventBus.deps.json
+C:\dev\bakery-project\Platform\Platform.EventBus\bin\Release\net10.0\Platform.EventBus.dll
+C:\dev\bakery-project\Platform\Platform.EventBus\bin\Release\net10.0\Platform.EventBus.pdb
+C:\dev\bakery-project\Platform\Platform.EventBus\obj\Release\net10.0\Platform.EventBus.csproj.AssemblyReference.cache
+C:\dev\bakery-project\Platform\Platform.EventBus\obj\Release\net10.0\Platform.EventBus.GeneratedMSBuildEditorConfig.editorconfig
+C:\dev\bakery-project\Platform\Platform.EventBus\obj\Release\net10.0\Platform.EventBus.AssemblyInfoInputs.cache
+C:\dev\bakery-project\Platform\Platform.EventBus\obj\Release\net10.0\Platform.EventBus.AssemblyInfo.cs
+C:\dev\bakery-project\Platform\Platform.EventBus\obj\Release\net10.0\Platform.EventBus.csproj.CoreCompileInputs.cache
+C:\dev\bakery-project\Platform\Platform.EventBus\obj\Release\net10.0\Platform.EventBus.sourcelink.json
+C:\dev\bakery-project\Platform\Platform.EventBus\obj\Release\net10.0\Platform.EventBus.dll
+C:\dev\bakery-project\Platform\Platform.EventBus\obj\Release\net10.0\refint\Platform.EventBus.dll
+C:\dev\bakery-project\Platform\Platform.EventBus\obj\Release\net10.0\Platform.EventBus.pdb
+C:\dev\bakery-project\Platform\Platform.EventBus\obj\Release\net10.0\ref\Platform.EventBus.dll
+C:\dev\bakery-project\Platform\Platform.EventBus\obj\Release\net10.0\Platform.947DE50F.Up2Date

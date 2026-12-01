@@ -1,0 +1,14 @@
+C:\dev\bakery-project\Platform\Platform.ServiceDefaults\bin\Release\net10.0\Platform.ServiceDefaults.deps.json
+C:\dev\bakery-project\Platform\Platform.ServiceDefaults\bin\Release\net10.0\Platform.ServiceDefaults.dll
+C:\dev\bakery-project\Platform\Platform.ServiceDefaults\bin\Release\net10.0\Platform.ServiceDefaults.pdb
+C:\dev\bakery-project\Platform\Platform.ServiceDefaults\obj\Release\net10.0\Platform.ServiceDefaults.csproj.AssemblyReference.cache
+C:\dev\bakery-project\Platform\Platform.ServiceDefaults\obj\Release\net10.0\Platform.ServiceDefaults.GeneratedMSBuildEditorConfig.editorconfig
+C:\dev\bakery-project\Platform\Platform.ServiceDefaults\obj\Release\net10.0\Platform.ServiceDefaults.AssemblyInfoInputs.cache
+C:\dev\bakery-project\Platform\Platform.ServiceDefaults\obj\Release\net10.0\Platform.ServiceDefaults.AssemblyInfo.cs
+C:\dev\bakery-project\Platform\Platform.ServiceDefaults\obj\Release\net10.0\Platform.ServiceDefaults.csproj.CoreCompileInputs.cache
+C:\dev\bakery-project\Platform\Platform.ServiceDefaults\obj\Release\net10.0\Platform.ServiceDefaults.sourcelink.json
+C:\dev\bakery-project\Platform\Platform.ServiceDefaults\obj\Release\net10.0\Platform.ServiceDefaults.dll
+C:\dev\bakery-project\Platform\Platform.ServiceDefaults\obj\Release\net10.0\refint\Platform.ServiceDefaults.dll
+C:\dev\bakery-project\Platform\Platform.ServiceDefaults\obj\Release\net10.0\Platform.ServiceDefaults.pdb
+C:\dev\bakery-project\Platform\Platform.ServiceDefaults\obj\Release\net10.0\ref\Platform.ServiceDefaults.dll
+C:\dev\bakery-project\Platform\Platform.ServiceDefaults\obj\Release\net10.0\Platform.9D369BB0.Up2Date

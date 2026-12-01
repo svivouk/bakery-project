@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "Y7lbZQJk868=",
+  "dgSpecHash": "Q6lrM8AAbx0=",
   "success": true,
-  "projectFilePath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.IdentityServer\\Platform.IdentityServer.csproj",
+  "projectFilePath": "C:\\dev\\bakery-project\\Platform\\Platform.IdentityServer\\Platform.IdentityServer.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\krnkr\\.nuget\\packages\\azure.core\\1.50.0\\azure.core.1.50.0.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\azure.identity\\1.17.1\\azure.identity.1.17.1.nupkg.sha512",
@@ -107,31 +107,34 @@
     "C:\\Users\\krnkr\\.nuget\\packages\\system.memory.data\\8.0.1\\system.memory.data.8.0.1.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\system.security.cryptography.pkcs\\10.0.13\\system.security.cryptography.pkcs.10.0.13.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\system.security.cryptography.protecteddata\\9.0.11\\system.security.cryptography.protecteddata.9.0.11.nupkg.sha512",
-    "C:\\Users\\krnkr\\.nuget\\packages\\zstdsharp.port\\0.7.3\\zstdsharp.port.0.7.3.nupkg.sha512"
+    "C:\\Users\\krnkr\\.nuget\\packages\\zstdsharp.port\\0.7.3\\zstdsharp.port.0.7.3.nupkg.sha512",
+    "C:\\Users\\krnkr\\.nuget\\packages\\microsoft.netcore.app.host.linux-x64\\10.0.15\\microsoft.netcore.app.host.linux-x64.10.0.15.nupkg.sha512"
   ],
   "logs": [
     {
       "code": "NU1902",
       "level": "Warning",
       "message": "Package 'SharpCompress' 0.30.1 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-6c8g-7p36-r338",
-      "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.IdentityServer\\Platform.IdentityServer.csproj",
+      "projectPath": "C:\\dev\\bakery-project\\Platform\\Platform.IdentityServer\\Platform.IdentityServer.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.IdentityServer\\Platform.IdentityServer.csproj",
+      "filePath": "C:\\dev\\bakery-project\\Platform\\Platform.IdentityServer\\Platform.IdentityServer.csproj",
       "libraryId": "SharpCompress",
       "targetGraphs": [
-        "net10.0"
+        "net10.0",
+        "net10.0/linux-x64"
       ]
     },
     {
       "code": "NU1903",
       "level": "Warning",
       "message": "Package 'Snappier' 1.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-pggp-6c3x-2xmx",
-      "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.IdentityServer\\Platform.IdentityServer.csproj",
+      "projectPath": "C:\\dev\\bakery-project\\Platform\\Platform.IdentityServer\\Platform.IdentityServer.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.IdentityServer\\Platform.IdentityServer.csproj",
+      "filePath": "C:\\dev\\bakery-project\\Platform\\Platform.IdentityServer\\Platform.IdentityServer.csproj",
       "libraryId": "Snappier",
       "targetGraphs": [
-        "net10.0"
+        "net10.0",
+        "net10.0/linux-x64"
       ]
     }
   ]

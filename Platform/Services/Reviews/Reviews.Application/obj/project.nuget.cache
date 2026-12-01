@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "LuPlUNplxrg=",
+  "dgSpecHash": "V012fbvXVbQ=",
   "success": true,
-  "projectFilePath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Application\\Reviews.Application.csproj",
+  "projectFilePath": "C:\\dev\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Application\\Reviews.Application.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\krnkr\\.nuget\\packages\\automapper\\17.0.0\\automapper.17.0.0.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\fluentvalidation\\12.2.0\\fluentvalidation.12.2.0.nupkg.sha512",

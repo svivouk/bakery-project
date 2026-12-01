@@ -1,2 +1,2 @@
-C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.IdentityServer\wwwroot\css\site.css
+C:\dev\bakery-project\Platform\Platform.IdentityServer\wwwroot\css\site.css
 wwwroot\css\site.css

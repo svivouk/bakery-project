@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "6X2/wdd4yw4=",
+  "dgSpecHash": "TLsO7YA32aU=",
   "success": true,
-  "projectFilePath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catlog.BLL\\Catalog.BLL.csproj",
+  "projectFilePath": "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catlog.BLL\\Catalog.BLL.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\krnkr\\.nuget\\packages\\aspire.rabbitmq.client\\13.6.5\\aspire.rabbitmq.client.13.6.5.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\aspnetcore.healthchecks.rabbitmq\\9.0.0\\aspnetcore.healthchecks.rabbitmq.9.0.0.nupkg.sha512",
@@ -58,24 +58,26 @@
       "code": "NU1903",
       "level": "Warning",
       "message": "Package 'AutoMapper' 16.2.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-6vhm-j9h7-f9gh",
-      "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catlog.BLL\\Catalog.BLL.csproj",
+      "projectPath": "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catlog.BLL\\Catalog.BLL.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catlog.BLL\\Catalog.BLL.csproj",
+      "filePath": "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catlog.BLL\\Catalog.BLL.csproj",
       "libraryId": "AutoMapper",
       "targetGraphs": [
-        "net10.0"
+        "net10.0",
+        "net10.0/linux-x64"
       ]
     },
     {
       "code": "NU1903",
       "level": "Warning",
       "message": "Package 'AutoMapper' 16.2.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-gpwp-5797-mjff",
-      "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catlog.BLL\\Catalog.BLL.csproj",
+      "projectPath": "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catlog.BLL\\Catalog.BLL.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Catalog\\Catlog.BLL\\Catalog.BLL.csproj",
+      "filePath": "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catlog.BLL\\Catalog.BLL.csproj",
       "libraryId": "AutoMapper",
       "targetGraphs": [
-        "net10.0"
+        "net10.0",
+        "net10.0/linux-x64"
       ]
     }
   ]

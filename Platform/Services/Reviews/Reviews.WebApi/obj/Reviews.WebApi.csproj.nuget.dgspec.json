@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Reviews\\Reviews.WebApi\\Reviews.WebApi.csproj": {}
+    "C:\\dev\\bakery-project\\Platform\\Services\\Reviews\\Reviews.WebApi\\Reviews.WebApi.csproj": {}
   },
   "projects": {
-    "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.EventBus\\Platform.EventBus.csproj": {
+    "C:\\dev\\bakery-project\\Platform\\Platform.EventBus\\Platform.EventBus.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.EventBus\\Platform.EventBus.csproj",
+        "projectUniqueName": "C:\\dev\\bakery-project\\Platform\\Platform.EventBus\\Platform.EventBus.csproj",
         "projectName": "Platform.EventBus",
-        "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.EventBus\\Platform.EventBus.csproj",
+        "projectPath": "C:\\dev\\bakery-project\\Platform\\Platform.EventBus\\Platform.EventBus.csproj",
         "packagesPath": "C:\\Users\\krnkr\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.EventBus\\obj\\",
+        "outputPath": "C:\\dev\\bakery-project\\Platform\\Platform.EventBus\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -354,16 +354,21 @@
             "System.Xml.XPath.XDocument": "(,5.0.32767]"
           }
         }
+      },
+      "runtimes": {
+        "linux-x64": {
+          "#import": []
+        }
       }
     },
-    "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.ServiceDefaults\\Platform.ServiceDefaults.csproj": {
+    "C:\\dev\\bakery-project\\Platform\\Platform.ServiceDefaults\\Platform.ServiceDefaults.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.ServiceDefaults\\Platform.ServiceDefaults.csproj",
+        "projectUniqueName": "C:\\dev\\bakery-project\\Platform\\Platform.ServiceDefaults\\Platform.ServiceDefaults.csproj",
         "projectName": "Platform.ServiceDefaults",
-        "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.ServiceDefaults\\Platform.ServiceDefaults.csproj",
+        "projectPath": "C:\\dev\\bakery-project\\Platform\\Platform.ServiceDefaults\\Platform.ServiceDefaults.csproj",
         "packagesPath": "C:\\Users\\krnkr\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.ServiceDefaults\\obj\\",
+        "outputPath": "C:\\dev\\bakery-project\\Platform\\Platform.ServiceDefaults\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -901,16 +906,21 @@
             "System.Xml.XPath.XDocument": "(,5.0.32767]"
           }
         }
+      },
+      "runtimes": {
+        "linux-x64": {
+          "#import": []
+        }
       }
     },
-    "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Application\\Reviews.Application.csproj": {
+    "C:\\dev\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Application\\Reviews.Application.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Application\\Reviews.Application.csproj",
+        "projectUniqueName": "C:\\dev\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Application\\Reviews.Application.csproj",
         "projectName": "Reviews.Application",
-        "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Application\\Reviews.Application.csproj",
+        "projectPath": "C:\\dev\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Application\\Reviews.Application.csproj",
         "packagesPath": "C:\\Users\\krnkr\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Application\\obj\\",
+        "outputPath": "C:\\dev\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Application\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -933,8 +943,8 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Domain\\Reviews.Domain.csproj": {
-                "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Domain\\Reviews.Domain.csproj"
+              "C:\\dev\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Domain\\Reviews.Domain.csproj": {
+                "projectPath": "C:\\dev\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Domain\\Reviews.Domain.csproj"
               }
             }
           }
@@ -1277,16 +1287,21 @@
             "System.Xml.XPath.XDocument": "(,5.0.32767]"
           }
         }
+      },
+      "runtimes": {
+        "linux-x64": {
+          "#import": []
+        }
       }
     },
-    "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Domain\\Reviews.Domain.csproj": {
+    "C:\\dev\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Domain\\Reviews.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Domain\\Reviews.Domain.csproj",
+        "projectUniqueName": "C:\\dev\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Domain\\Reviews.Domain.csproj",
         "projectName": "Reviews.Domain",
-        "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Domain\\Reviews.Domain.csproj",
+        "projectPath": "C:\\dev\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Domain\\Reviews.Domain.csproj",
         "packagesPath": "C:\\Users\\krnkr\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Domain\\obj\\",
+        "outputPath": "C:\\dev\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -1625,16 +1640,21 @@
             "System.Xml.XPath.XDocument": "(,5.0.32767]"
           }
         }
+      },
+      "runtimes": {
+        "linux-x64": {
+          "#import": []
+        }
       }
     },
-    "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Infrastructure\\Reviews.Infrastructure.csproj": {
+    "C:\\dev\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Infrastructure\\Reviews.Infrastructure.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Infrastructure\\Reviews.Infrastructure.csproj",
+        "projectUniqueName": "C:\\dev\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Infrastructure\\Reviews.Infrastructure.csproj",
         "projectName": "Reviews.Infrastructure",
-        "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Infrastructure\\Reviews.Infrastructure.csproj",
+        "projectPath": "C:\\dev\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Infrastructure\\Reviews.Infrastructure.csproj",
         "packagesPath": "C:\\Users\\krnkr\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Infrastructure\\obj\\",
+        "outputPath": "C:\\dev\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Infrastructure\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -1657,11 +1677,11 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Application\\Reviews.Application.csproj": {
-                "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Application\\Reviews.Application.csproj"
+              "C:\\dev\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Application\\Reviews.Application.csproj": {
+                "projectPath": "C:\\dev\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Application\\Reviews.Application.csproj"
               },
-              "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Domain\\Reviews.Domain.csproj": {
-                "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Domain\\Reviews.Domain.csproj"
+              "C:\\dev\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Domain\\Reviews.Domain.csproj": {
+                "projectPath": "C:\\dev\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Domain\\Reviews.Domain.csproj"
               }
             }
           }
@@ -2000,16 +2020,21 @@
             "System.Xml.XPath.XDocument": "(,5.0.32767]"
           }
         }
+      },
+      "runtimes": {
+        "linux-x64": {
+          "#import": []
+        }
       }
     },
-    "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Reviews\\Reviews.WebApi\\Reviews.WebApi.csproj": {
+    "C:\\dev\\bakery-project\\Platform\\Services\\Reviews\\Reviews.WebApi\\Reviews.WebApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Reviews\\Reviews.WebApi\\Reviews.WebApi.csproj",
+        "projectUniqueName": "C:\\dev\\bakery-project\\Platform\\Services\\Reviews\\Reviews.WebApi\\Reviews.WebApi.csproj",
         "projectName": "Reviews.WebApi",
-        "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Reviews\\Reviews.WebApi\\Reviews.WebApi.csproj",
+        "projectPath": "C:\\dev\\bakery-project\\Platform\\Services\\Reviews\\Reviews.WebApi\\Reviews.WebApi.csproj",
         "packagesPath": "C:\\Users\\krnkr\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Reviews\\Reviews.WebApi\\obj\\",
+        "outputPath": "C:\\dev\\bakery-project\\Platform\\Services\\Reviews\\Reviews.WebApi\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -2032,17 +2057,17 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.EventBus\\Platform.EventBus.csproj": {
-                "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.EventBus\\Platform.EventBus.csproj"
+              "C:\\dev\\bakery-project\\Platform\\Platform.EventBus\\Platform.EventBus.csproj": {
+                "projectPath": "C:\\dev\\bakery-project\\Platform\\Platform.EventBus\\Platform.EventBus.csproj"
               },
-              "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.ServiceDefaults\\Platform.ServiceDefaults.csproj": {
-                "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.ServiceDefaults\\Platform.ServiceDefaults.csproj"
+              "C:\\dev\\bakery-project\\Platform\\Platform.ServiceDefaults\\Platform.ServiceDefaults.csproj": {
+                "projectPath": "C:\\dev\\bakery-project\\Platform\\Platform.ServiceDefaults\\Platform.ServiceDefaults.csproj"
               },
-              "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Application\\Reviews.Application.csproj": {
-                "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Application\\Reviews.Application.csproj"
+              "C:\\dev\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Application\\Reviews.Application.csproj": {
+                "projectPath": "C:\\dev\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Application\\Reviews.Application.csproj"
               },
-              "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Infrastructure\\Reviews.Infrastructure.csproj": {
-                "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Infrastructure\\Reviews.Infrastructure.csproj"
+              "C:\\dev\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Infrastructure\\Reviews.Infrastructure.csproj": {
+                "projectPath": "C:\\dev\\bakery-project\\Platform\\Services\\Reviews\\Reviews.Infrastructure\\Reviews.Infrastructure.csproj"
               }
             }
           }
@@ -2112,6 +2137,12 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.NETCore.App.Host.linux-x64",
+              "version": "[10.0.15, 10.0.15]"
+            }
+          ],
           "frameworkReferences": {
             "Microsoft.AspNetCore.App": {
               "privateAssets": "none"
@@ -2535,6 +2566,11 @@
             "System.Xml.XPath": "(,4.3.32767]",
             "System.Xml.XPath.XDocument": "(,5.0.32767]"
           }
+        }
+      },
+      "runtimes": {
+        "linux-x64": {
+          "#import": []
         }
       }
     }

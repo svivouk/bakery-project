@@ -1,0 +1,24 @@
+namespace: bakery
+
+resources:
+- keycloak
+- sql
+- redis
+- mongo
+- messaging
+- payments-api
+- orders-api
+- catalog-api
+- reviews-api
+- authentication-api
+- aggregator
+- api-gateway
+- identityserver-sql
+- identityserver
+- namespace.yaml
+- dashboard.yaml
+
+generatorOptions:
+  disableNameSuffixHash: true
+
+

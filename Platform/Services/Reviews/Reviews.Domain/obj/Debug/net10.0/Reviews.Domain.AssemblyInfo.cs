@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Reviews.Domain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3fe95abf4440674cd7ebffaef84ec8871301b95f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+709d9de1a239b049e7512c625c736f1eff5b7042")]
 [assembly: System.Reflection.AssemblyProductAttribute("Reviews.Domain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Reviews.Domain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
