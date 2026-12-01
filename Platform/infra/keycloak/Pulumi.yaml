@@ -4,7 +4,7 @@ runtime: dotnet
 config:
   keycloakUrl:
     type: string
-    default: http://localhost:8080
+    default: https://localhost:8080
   adminUser:
     type: string
     default: admin

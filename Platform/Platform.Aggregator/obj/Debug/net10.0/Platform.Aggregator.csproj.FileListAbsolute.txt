@@ -14,6 +14,8 @@ C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\bin\Debug\net10.0\HealthChecks.Uris.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\bin\Debug\net10.0\DnsClient.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\bin\Debug\net10.0\Google.Protobuf.dll
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\bin\Debug\net10.0\Grpc.AspNetCore.HealthChecks.dll
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\bin\Debug\net10.0\Grpc.AspNetCore.Server.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\bin\Debug\net10.0\Grpc.Core.Api.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\bin\Debug\net10.0\Grpc.HealthCheck.dll
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\bin\Debug\net10.0\Grpc.Net.Client.dll
@@ -114,4 +116,4 @@ C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\obj\Debug\net10.0\Platform.Aggregator.pdb
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\obj\Debug\net10.0\Platform.Aggregator.genruntimeconfig.cache
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\obj\Debug\net10.0\ref\Platform.Aggregator.dll
-C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\obj\Debug\net10.0\compressed\inh50xmsun-{0}-k9eshj8z0n-k9eshj8z0n.gz
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.Aggregator\obj\Debug\net10.0\compressed\inh50xmsun-{0}-hwt9azoz0z-hwt9azoz0z.gz

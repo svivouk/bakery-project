@@ -73,6 +73,10 @@
               "target": "Package",
               "version": "[3.36.2, )"
             },
+            "Grpc.AspNetCore.HealthChecks": {
+              "target": "Package",
+              "version": "[2.85.0, )"
+            },
             "Grpc.HealthCheck": {
               "target": "Package",
               "version": "[2.85.0, )"

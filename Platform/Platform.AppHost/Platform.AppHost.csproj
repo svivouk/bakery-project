@@ -9,7 +9,8 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\ApiGateway\Platform.ApiGateway.csproj" />
+    <ProjectReference Include="..\Platform.ApiGateway\Platform.ApiGateway.csproj" />
+    <ProjectReference Include="..\Payments.Api\Payments.Api.csproj" />
     <ProjectReference Include="..\Platform.IdentityServer\Platform.IdentityServer.csproj" />
     <ProjectReference Include="..\Services\AuthService\Auth.Api.csproj" />
     <ProjectReference Include="..\Services\Orders\Orders.Api\Orders.Api.csproj" />

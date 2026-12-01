@@ -32,6 +32,19 @@ public static class BearerTokenForwardingExtensions
         builder.Services.AddSingleton<ServiceTokenProvider>();
         builder.Services.AddTransient<BearerTokenForwardingHandler>();
         builder.Services.ConfigureHttpClientDefaults(http => http.AddHttpMessageHandler<BearerTokenForwardingHandler>());
+        builder.Services.AddHostedService<TokenWarmup>();
         return builder;
+    }
+}
+
+internal sealed class TokenWarmup(ServiceTokenProvider tokens) : BackgroundService
+{
+    protected override async Task ExecuteAsync(CancellationToken ct)
+    {
+        for (var i = 0; i < 5 && !ct.IsCancellationRequested; i++)
+        {
+            if (await tokens.GetTokenAsync(ct) is not null) return;
+            await Task.Delay(TimeSpan.FromSeconds(12), ct); 
+        }
     }
 }

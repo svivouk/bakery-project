@@ -291,4 +291,4 @@ C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Reviews\Reviews.WebApi\obj\Debug\net10.0\Reviews.WebApi.pdb
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Reviews\Reviews.WebApi\obj\Debug\net10.0\Reviews.WebApi.genruntimeconfig.cache
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Reviews\Reviews.WebApi\obj\Debug\net10.0\ref\Reviews.WebApi.dll
-C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Reviews\Reviews.WebApi\obj\Debug\net10.0\compressed\p4cisvrwgo-{0}-pwb6qr7rbd-pwb6qr7rbd.gz
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Reviews\Reviews.WebApi\obj\Debug\net10.0\compressed\p4cisvrwgo-{0}-9xocgawoqm-9xocgawoqm.gz

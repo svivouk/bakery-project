@@ -11,7 +11,7 @@ return await Deployment.RunAsync(() =>
     var url = config.Get("keycloakUrl") ?? "http://localhost:8080";
     var adminUser = config.Get("adminUser") ?? "admin";
     var adminPassword = config.RequireSecret("adminPassword");
-    var realmName = config.Get("realmName") ?? "DevRealmDriverss";
+    var realmName = config.Get("realmName") ?? "DevRealmDrivers";
     var postmanSecret = config.Get("postmanSecret") ?? "postman_secret";
     var aggregatorSecret = config.Get("aggregatorSecret") ?? "aggregator_secret";
     var swaggerRedirects = config.GetObject<string[]>("swaggerRedirectUris")
@@ -69,7 +69,7 @@ return await Deployment.RunAsync(() =>
             }),
         new ServerDef("payments-api", "payments",
             ["read", "process", "refund"],
-            new Dictionary<string, string[]>())      // лише admin
+            new Dictionary<string, string[]>())      
     };
 
     var matrix = servers.ToDictionary(
@@ -120,11 +120,10 @@ return await Deployment.RunAsync(() =>
                 ResourceServerId = client.ResourceServerId,
                 Name = server.ClientId,
                 DisplayName = server.ClientId,
-                Type = $"urn:DevRealmDriverss:resources:{server.Resource}",
+                Type = $"urn:DevRealmDrivers:resources:{server.Resource}",
                 Scopes = server.Actions.Select(action => scopes[action].Name).ToArray()
             }, options);
 
-        // Client-ролі = permissions у токені (orders:read, ...). Realm-ролі стають composite над ними.
         foreach (var action in server.Actions)
         {
             permissionRoles[$"{server.Resource}:{action}"] = new Keycloak.Role($"{server.ClientId}-role-{action}", new Keycloak.RoleArgs
@@ -167,7 +166,6 @@ return await Deployment.RunAsync(() =>
                 .ToArray()
         }, options));
 
-    // ======================================================================== Role Policies і Scope Permissions (Authorization Services)
     foreach (var server in servers)
     {
         foreach (var (roleName, actions) in matrix[server.ClientId])

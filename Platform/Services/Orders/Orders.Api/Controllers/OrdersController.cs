@@ -4,6 +4,7 @@ using Microsoft.Extensions.Hosting;
 using Orders.Api.Security;
 using Orders.Bll.Dtos;
 using Orders.Bll.Services;
+using Orders.Domain.Orders;
 
 namespace Orders.Api.Controllers
 {
@@ -14,7 +15,7 @@ namespace Orders.Api.Controllers
     public sealed class OrdersController(IOrderService service, ICurrentCustomer currentCustomer) : ControllerBase
     {
         [HttpPost]
-        [Authorize(Policy = PlatformScopes.OrdersWrite)]
+        [RequirePermission(PlatformPermissions.Orders.Create)]
         [ProducesResponseType(typeof(OrderDto), StatusCodes.Status201Created)]
         [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status400BadRequest)]
         [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status403Forbidden)]
@@ -22,7 +23,7 @@ namespace Orders.Api.Controllers
         [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status409Conflict)]
         public async Task<ActionResult<OrderDto>> Place(PlaceOrderRequest request, CancellationToken cancellationToken)
         {
-            if (!HasFullAccess)
+            if (!User.IsStaff())
             {
                 var customerId = await currentCustomer.GetIdAsync(User, cancellationToken);
                 if (customerId is null) return NoCustomerProfile();
@@ -36,24 +37,24 @@ namespace Orders.Api.Controllers
         }
 
         [HttpGet]
-        [Authorize(Policy = PlatformScopes.OrdersRead)]
+        [RequirePermission(PlatformPermissions.Orders.Read)]
         [ProducesResponseType(typeof(PagedResult<OrderSummaryDto>), StatusCodes.Status200OK)]
         [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status403Forbidden)]
         public async Task<ActionResult<PagedResult<OrderSummaryDto>>> List(
             [FromQuery] OrderListQuery query, CancellationToken cancellationToken)
         {
-            if (!HasFullAccess)
+            if (!User.IsStaff())
             {
                 var customerId = await currentCustomer.GetIdAsync(User, cancellationToken);
                 if (customerId is null) return NoCustomerProfile();
-                query.CustomerId = customerId;         
+                query.CustomerId = customerId;
             }
 
             return Ok(await service.ListAsync(query, cancellationToken));
         }
 
         [HttpGet("{id:guid}")]
-        [Authorize(Policy = PlatformScopes.OrdersRead)]
+        [RequirePermission(PlatformPermissions.Orders.Read)]
         [ProducesResponseType(typeof(OrderDto), StatusCodes.Status200OK)]
         [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status403Forbidden)]
         [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status404NotFound)]
@@ -61,15 +62,14 @@ namespace Orders.Api.Controllers
         {
             var order = await service.GetAsync(id, cancellationToken);
 
-            if (!HasFullAccess && await currentCustomer.GetIdAsync(User, cancellationToken) != order.CustomerId)
+            if (!User.IsStaff() && await currentCustomer.GetIdAsync(User, cancellationToken) != order.CustomerId)
                 return Problem(statusCode: 403, title: "Доступ заборонено", detail: "Це замовлення належить іншому користувачу.");
 
             return Ok(order);
         }
 
         [HttpPut("{id:guid}/status")]
-        [Authorize(Policy = PlatformScopes.OrdersWrite)]
-        [Authorize(Roles = PlatformRoles.Admin)]     
+        [RequirePermission(PlatformPermissions.Orders.Update)]
         [ProducesResponseType(StatusCodes.Status204NoContent)]
         [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status400BadRequest)]
         [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status403Forbidden)]
@@ -77,11 +77,37 @@ namespace Orders.Api.Controllers
         [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status409Conflict)]
         public async Task<IActionResult> ChangeStatus(Guid id, ChangeOrderStatusRequest request, CancellationToken cancellationToken)
         {
+            if (request.Status is OrderStatus.Confirmed or OrderStatus.Cancelled)
+                return Problem(statusCode: 400, title: "Неприпустимий статус",
+                    detail: "Підтвердження виконується через POST /orders/{id}/approve, скасування через DELETE /orders/{id}.");
+
             await service.ChangeStatusAsync(id, request, cancellationToken);
             return NoContent();
         }
 
-        private bool HasFullAccess => User.IsAdmin() || User.IsMachine();
+        [HttpPost("{id:guid}/approve")]
+        [RequirePermission(PlatformPermissions.Orders.Approve)]
+        [ProducesResponseType(StatusCodes.Status204NoContent)]
+        [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status403Forbidden)]
+        [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status404NotFound)]
+        [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status409Conflict)]
+        public async Task<IActionResult> Approve(Guid id, CancellationToken cancellationToken)
+        {
+            await service.ChangeStatusAsync(id, new ChangeOrderStatusRequest { Status = OrderStatus.Confirmed }, cancellationToken);
+            return NoContent();
+        }
+
+        [HttpDelete("{id:guid}")]
+        [RequirePermission(PlatformPermissions.Orders.Delete)]
+        [ProducesResponseType(StatusCodes.Status204NoContent)]
+        [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status403Forbidden)]
+        [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status404NotFound)]
+        [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status409Conflict)]
+        public async Task<IActionResult> Delete(Guid id, CancellationToken cancellationToken)
+        {
+            await service.ChangeStatusAsync(id, new ChangeOrderStatusRequest { Status = OrderStatus.Cancelled }, cancellationToken);
+            return NoContent();
+        }
 
         private ObjectResult NoCustomerProfile() => Problem(statusCode: 403, title: "Немає профілю клієнта",
             detail: "Для email вашого облікового запису немає клієнта в системі замовлень.");

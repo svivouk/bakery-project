@@ -47,10 +47,23 @@
           "Microsoft.AspNetCore.App"
         ]
       },
-      "Microsoft.AspNetCore.OpenApi/10.0.12": {
+      "Microsoft.AspNetCore.Authorization/10.0.15": {
+        "type": "package",
+        "compile": {
+          "lib/net10.0/_._": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/_._": {
+            "related": ".xml"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.OpenApi/10.0.15": {
         "type": "package",
         "dependencies": {
-          "Microsoft.OpenApi": "[2.12.0, 3.0.0)"
+          "Microsoft.OpenApi": "[2.13.0, 3.0.0)"
         },
         "compile": {
           "lib/net10.0/Microsoft.AspNetCore.OpenApi.dll": {
@@ -254,24 +267,6 @@
           }
         }
       },
-      "Microsoft.Extensions.ServiceDiscovery.Yarp/10.11.0": {
-        "type": "package",
-        "dependencies": {
-          "Microsoft.Extensions.ServiceDiscovery": "10.11.0",
-          "Microsoft.Extensions.ServiceDiscovery.Abstractions": "10.11.0",
-          "Yarp.ReverseProxy": "2.3.0"
-        },
-        "compile": {
-          "lib/net10.0/Microsoft.Extensions.ServiceDiscovery.Yarp.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net10.0/Microsoft.Extensions.ServiceDiscovery.Yarp.dll": {
-            "related": ".xml"
-          }
-        }
-      },
       "Microsoft.Extensions.Telemetry/11.0.1": {
         "type": "package",
         "dependencies": {
@@ -405,7 +400,7 @@
           }
         }
       },
-      "Microsoft.OpenApi/2.12.0": {
+      "Microsoft.OpenApi/2.13.0": {
         "type": "package",
         "compile": {
           "lib/net8.0/Microsoft.OpenApi.dll": {
@@ -1033,10 +1028,29 @@
         "microsoft.aspnetcore.authentication.jwtbearer.nuspec"
       ]
     },
-    "Microsoft.AspNetCore.OpenApi/10.0.12": {
-      "sha512": "7RnQ/UKn+kK3JDLmTpW+vVqNErWthGPAVAy1aIiBzv4ucQ6g9NFvOJUuT0PHcpvcJxGVxctMxj6t+NESWMrgHQ==",
+    "Microsoft.AspNetCore.Authorization/10.0.15": {
+      "sha512": "1yF1VHbykhh+lSJpZcMlzicUqJ4J5xdexDpbTcar2w9t6Azwb74gYV8V4TYPF9UT+eBwHFSEjfHuL1ZeKMVLjA==",
       "type": "package",
-      "path": "microsoft.aspnetcore.openapi/10.0.12",
+      "path": "microsoft.aspnetcore.authorization/10.0.15",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "THIRD-PARTY-NOTICES.TXT",
+        "lib/net10.0/Microsoft.AspNetCore.Authorization.dll",
+        "lib/net10.0/Microsoft.AspNetCore.Authorization.xml",
+        "lib/net462/Microsoft.AspNetCore.Authorization.dll",
+        "lib/net462/Microsoft.AspNetCore.Authorization.xml",
+        "lib/netstandard2.0/Microsoft.AspNetCore.Authorization.dll",
+        "lib/netstandard2.0/Microsoft.AspNetCore.Authorization.xml",
+        "microsoft.aspnetcore.authorization.10.0.15.nupkg.sha512",
+        "microsoft.aspnetcore.authorization.nuspec"
+      ]
+    },
+    "Microsoft.AspNetCore.OpenApi/10.0.15": {
+      "sha512": "pptFDPMWyPDDtt68s/HsvLYeHJ0WQtntjyve6ztp/5MrLOEzdZvafYIyWSeErtexIGaB8XGYCnnUK8T/Vn4MwQ==",
+      "type": "package",
+      "path": "microsoft.aspnetcore.openapi/10.0.15",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -1047,7 +1061,7 @@
         "build/Microsoft.AspNetCore.OpenApi.targets",
         "lib/net10.0/Microsoft.AspNetCore.OpenApi.dll",
         "lib/net10.0/Microsoft.AspNetCore.OpenApi.xml",
-        "microsoft.aspnetcore.openapi.10.0.12.nupkg.sha512",
+        "microsoft.aspnetcore.openapi.10.0.15.nupkg.sha512",
         "microsoft.aspnetcore.openapi.nuspec"
       ]
     },
@@ -1361,25 +1375,6 @@
         "microsoft.extensions.servicediscovery.abstractions.nuspec"
       ]
     },
-    "Microsoft.Extensions.ServiceDiscovery.Yarp/10.11.0": {
-      "sha512": "/WFmKuw690WfThW7Zym/mWZ27C7bHGB494W4ZZk2IURB7sBT6c6U2uFsHb5xAGK3qToXyAgQQpz9iXSt4OIaqg==",
-      "type": "package",
-      "path": "microsoft.extensions.servicediscovery.yarp/10.11.0",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "Icon.png",
-        "README.md",
-        "lib/net10.0/Microsoft.Extensions.ServiceDiscovery.Yarp.dll",
-        "lib/net10.0/Microsoft.Extensions.ServiceDiscovery.Yarp.xml",
-        "lib/net8.0/Microsoft.Extensions.ServiceDiscovery.Yarp.dll",
-        "lib/net8.0/Microsoft.Extensions.ServiceDiscovery.Yarp.xml",
-        "lib/net9.0/Microsoft.Extensions.ServiceDiscovery.Yarp.dll",
-        "lib/net9.0/Microsoft.Extensions.ServiceDiscovery.Yarp.xml",
-        "microsoft.extensions.servicediscovery.yarp.10.11.0.nupkg.sha512",
-        "microsoft.extensions.servicediscovery.yarp.nuspec"
-      ]
-    },
     "Microsoft.Extensions.Telemetry/11.0.1": {
       "sha512": "9uuA8entTC9m00m59h6CACSt4IQh9KknB+hPvCteXUTiG67lqJ8BI65fEUJSPSfT3ZDDi01Zg2aY5kRUvD4HPw==",
       "type": "package",
@@ -1593,10 +1588,10 @@
         "microsoft.identitymodel.tokens.nuspec"
       ]
     },
-    "Microsoft.OpenApi/2.12.0": {
-      "sha512": "0xB/be+f6qYOhvQPUrVsLrau+fkowYv6gt9RIkajMhwT7sZnqtcA797yW3bS5kgSje+AQW4xZgyLnW641YFioQ==",
+    "Microsoft.OpenApi/2.13.0": {
+      "sha512": "wavlgBYnn7uU/ZGhFHNl0UlDOlwz+6KRduKkqdCCbfxxANaQ1rmBpETVGdwXanAM6twQOxsvI3CBEGF4OScbeQ==",
       "type": "package",
-      "path": "microsoft.openapi/2.12.0",
+      "path": "microsoft.openapi/2.13.0",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -1607,7 +1602,7 @@
         "lib/netstandard2.0/Microsoft.OpenApi.dll",
         "lib/netstandard2.0/Microsoft.OpenApi.pdb",
         "lib/netstandard2.0/Microsoft.OpenApi.xml",
-        "microsoft.openapi.2.12.0.nupkg.sha512",
+        "microsoft.openapi.2.13.0.nupkg.sha512",
         "microsoft.openapi.nuspec"
       ]
     },
@@ -2422,8 +2417,8 @@
   "projectFileDependencyGroups": {
     "net10.0": [
       "AspNetCore.HealthChecks.Uris >= 9.0.0",
-      "Microsoft.AspNetCore.OpenApi >= 10.0.12",
-      "Microsoft.Extensions.ServiceDiscovery.Yarp >= 10.11.0",
+      "Microsoft.AspNetCore.Authorization >= 10.0.15",
+      "Microsoft.AspNetCore.OpenApi >= 10.0.15",
       "Platform.ServiceDefaults >= 1.0.0",
       "Yarp.ReverseProxy >= 2.3.0"
     ]
@@ -2489,13 +2484,13 @@
             "target": "Package",
             "version": "[9.0.0, )"
           },
+          "Microsoft.AspNetCore.Authorization": {
+            "target": "Package",
+            "version": "[10.0.15, )"
+          },
           "Microsoft.AspNetCore.OpenApi": {
             "target": "Package",
-            "version": "[10.0.12, )"
-          },
-          "Microsoft.Extensions.ServiceDiscovery.Yarp": {
-            "target": "Package",
-            "version": "[10.11.0, )"
+            "version": "[10.0.15, )"
           },
           "Yarp.ReverseProxy": {
             "target": "Package",
@@ -2940,6 +2935,16 @@
     }
   },
   "logs": [
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "PackageReference Microsoft.AspNetCore.Authorization will not be pruned. This package is automatically available and does not need to be referenced explicitly. Remove the PackageReference item.",
+      "libraryId": "Microsoft.AspNetCore.Authorization",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
     {
       "code": "NU1902",
       "level": "Warning",

@@ -17,6 +17,8 @@ public interface IProductService
     Task<PagedResultDto<ProductListItemDto>> GetListingAsync(ListingQuery query, CancellationToken ct = default);
     Task<IReadOnlyList<ProductListItemDto>> GetTopRatedAsync(int count, CancellationToken ct = default);
     Task<ProductDetailsDto> GetDetailsBySlugAsync(string slug, CancellationToken ct = default);
+    Task<ProductDto> PublishAsync(Guid id, CancellationToken ct = default);
+
 
     // адмін-частина
     Task<ProductDto> GetByIdAsync(Guid id, CancellationToken ct = default);

@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "wHWRKemysvo=",
+  "dgSpecHash": "rwUHEMXfEJU=",
   "success": true,
   "projectFilePath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.Aggregator\\Platform.Aggregator.csproj",
   "expectedPackageFiles": [
@@ -10,6 +10,8 @@
     "C:\\Users\\krnkr\\.nuget\\packages\\aspnetcore.healthchecks.uris\\9.0.0\\aspnetcore.healthchecks.uris.9.0.0.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\dnsclient\\1.6.1\\dnsclient.1.6.1.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\google.protobuf\\3.36.2\\google.protobuf.3.36.2.nupkg.sha512",
+    "C:\\Users\\krnkr\\.nuget\\packages\\grpc.aspnetcore.healthchecks\\2.85.0\\grpc.aspnetcore.healthchecks.2.85.0.nupkg.sha512",
+    "C:\\Users\\krnkr\\.nuget\\packages\\grpc.aspnetcore.server\\2.85.0\\grpc.aspnetcore.server.2.85.0.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\grpc.core.api\\2.85.0\\grpc.core.api.2.85.0.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\grpc.healthcheck\\2.85.0\\grpc.healthcheck.2.85.0.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\grpc.net.client\\2.85.0\\grpc.net.client.2.85.0.nupkg.sha512",

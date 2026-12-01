@@ -1,13 +1,14 @@
 {
   "version": 2,
-  "dgSpecHash": "1wljSZcc8yk=",
+  "dgSpecHash": "S4TcmPZ2nRQ=",
   "success": true,
   "projectFilePath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.ApiGateway\\Platform.ApiGateway.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\krnkr\\.nuget\\packages\\aspnetcore.healthchecks.uris\\9.0.0\\aspnetcore.healthchecks.uris.9.0.0.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\dnsclient\\1.6.1\\dnsclient.1.6.1.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\microsoft.aspnetcore.authentication.jwtbearer\\10.0.15\\microsoft.aspnetcore.authentication.jwtbearer.10.0.15.nupkg.sha512",
-    "C:\\Users\\krnkr\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.12\\microsoft.aspnetcore.openapi.10.0.12.nupkg.sha512",
+    "C:\\Users\\krnkr\\.nuget\\packages\\microsoft.aspnetcore.authorization\\10.0.15\\microsoft.aspnetcore.authorization.10.0.15.nupkg.sha512",
+    "C:\\Users\\krnkr\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.15\\microsoft.aspnetcore.openapi.10.0.15.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\microsoft.bcl.cryptography\\10.0.2\\microsoft.bcl.cryptography.10.0.2.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\microsoft.extensions.ambientmetadata.application\\11.0.1\\microsoft.extensions.ambientmetadata.application.11.0.1.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\microsoft.extensions.compliance.abstractions\\11.0.1\\microsoft.extensions.compliance.abstractions.11.0.1.nupkg.sha512",
@@ -20,7 +21,6 @@
     "C:\\Users\\krnkr\\.nuget\\packages\\microsoft.extensions.resilience\\11.0.1\\microsoft.extensions.resilience.11.0.1.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\microsoft.extensions.servicediscovery\\11.0.1\\microsoft.extensions.servicediscovery.11.0.1.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\microsoft.extensions.servicediscovery.abstractions\\11.0.1\\microsoft.extensions.servicediscovery.abstractions.11.0.1.nupkg.sha512",
-    "C:\\Users\\krnkr\\.nuget\\packages\\microsoft.extensions.servicediscovery.yarp\\10.11.0\\microsoft.extensions.servicediscovery.yarp.10.11.0.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\microsoft.extensions.telemetry\\11.0.1\\microsoft.extensions.telemetry.11.0.1.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\microsoft.extensions.telemetry.abstractions\\11.0.1\\microsoft.extensions.telemetry.abstractions.11.0.1.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\microsoft.identitymodel.abstractions\\8.19.2\\microsoft.identitymodel.abstractions.8.19.2.nupkg.sha512",
@@ -29,7 +29,7 @@
     "C:\\Users\\krnkr\\.nuget\\packages\\microsoft.identitymodel.protocols\\8.19.2\\microsoft.identitymodel.protocols.8.19.2.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\microsoft.identitymodel.protocols.openidconnect\\8.19.2\\microsoft.identitymodel.protocols.openidconnect.8.19.2.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\microsoft.identitymodel.tokens\\8.19.2\\microsoft.identitymodel.tokens.8.19.2.nupkg.sha512",
-    "C:\\Users\\krnkr\\.nuget\\packages\\microsoft.openapi\\2.12.0\\microsoft.openapi.2.12.0.nupkg.sha512",
+    "C:\\Users\\krnkr\\.nuget\\packages\\microsoft.openapi\\2.13.0\\microsoft.openapi.2.13.0.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\mongodb.bson\\3.0.0\\mongodb.bson.3.0.0.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\mongodb.driver\\3.0.0\\mongodb.driver.3.0.0.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\mongodb.driver.core.extensions.diagnosticsources\\3.0.0\\mongodb.driver.core.extensions.diagnosticsources.3.0.0.nupkg.sha512",
@@ -65,6 +65,18 @@
     "C:\\Users\\krnkr\\.nuget\\packages\\zstdsharp.port\\0.7.3\\zstdsharp.port.0.7.3.nupkg.sha512"
   ],
   "logs": [
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "message": "PackageReference Microsoft.AspNetCore.Authorization will not be pruned. This package is automatically available and does not need to be referenced explicitly. Remove the PackageReference item.",
+      "projectPath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.ApiGateway\\Platform.ApiGateway.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\krnkr\\OneDrive\\Рабочий стол\\bakery-project\\Platform\\Platform.ApiGateway\\Platform.ApiGateway.csproj",
+      "libraryId": "Microsoft.AspNetCore.Authorization",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
     {
       "code": "NU1902",
       "level": "Warning",

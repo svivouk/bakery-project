@@ -30,13 +30,9 @@ try
     builder.AddServiceDefaults();
     builder.AddBearerTokenForwarding();
    
-    builder.Services.AddAuthentication()
-    .AddKeycloakJwtBearer(serviceName: "keycloak", realm: "DevRealmDrivers", options =>
-    {
-        options.Audience = "orders_api";                 
-        if (builder.Environment.IsDevelopment())
-            options.RequireHttpsMetadata = false;         
-    });
+    builder.Services.AddAuthentication();
+    builder.AddPlatformKeycloakAuthentication("orders-api");       
+    builder.AddPlatformPermissions();
 
     builder.Services.AddAuthorization();
     builder.Services.AddScoped<ICurrentCustomer, CurrentCustomer>();
@@ -111,6 +107,7 @@ try
     var runSeed = dbOptions.ShouldSeed(isProduction);
     app.MapGrpcService<OrdersGrpcService>();
     app.MapGrpcHealthChecksService();
+   
     if (dbOptions.SeedOnStartup && !runSeed)
         app.Logger.LogWarning(
             "Database:SeedOnStartup ігнорується в Production: програмний сідінг пропущено. " +

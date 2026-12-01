@@ -234,4 +234,4 @@ C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.IdentityServer\obj\Debug\net10.0\Platform.IdentityServer.pdb
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.IdentityServer\obj\Debug\net10.0\Platform.IdentityServer.genruntimeconfig.cache
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.IdentityServer\obj\Debug\net10.0\ref\Platform.IdentityServer.dll
-C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.IdentityServer\obj\Debug\net10.0\compressed\hy5zbxupjx-{0}-wzwnuy1f8w-wzwnuy1f8w.gz
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Platform.IdentityServer\obj\Debug\net10.0\compressed\hy5zbxupjx-{0}-bvw8ssw48h-bvw8ssw48h.gz

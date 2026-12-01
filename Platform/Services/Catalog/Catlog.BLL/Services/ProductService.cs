@@ -35,7 +35,41 @@ public sealed class ProductService : IProductService
         var product = await _uow.Products.GetByIdAsync(productId, ct);
         await InvalidateAsync(reason, ct, lists: true, product?.Slug);
     }
+    public async Task<ProductDto> PublishAsync(Guid id, CancellationToken ct = default)
+    {
+        string? slug = null;
 
+        await _uow.InTransactionAsync(async () =>
+        {
+            var existing = await _uow.Products.GetByIdAsync(id, ct)
+                           ?? throw new NotFoundException("Product", id);
+            slug = existing.Slug;
+
+            if (existing.Status == ProductStatus.Active) return;          
+
+            var published = new Product
+            {
+                ProductId = existing.ProductId,
+                CategoryId = existing.CategoryId,
+                Name = existing.Name,
+                Slug = existing.Slug,
+                Description = existing.Description,
+                ImageUrl = existing.ImageUrl,
+                BasePrice = existing.BasePrice,
+                WeightGrams = existing.WeightGrams,
+                ShelfLifeHours = existing.ShelfLifeHours,
+                Status = ProductStatus.Active,
+                RowVersion = existing.RowVersion
+            };
+
+            if (!await _uow.Products.UpdateAsync(published, ct))
+                throw new ConcurrencyException("Product", id);
+        }, ct);
+
+        await InvalidateAsync("ProductPublished", ct, lists: true, slug);   
+
+        return await GetByIdAsync(id, ct);
+    }
     public async Task<PagedResultDto<ProductListItemDto>> GetListingAsync(ListingQuery query,
         CancellationToken ct = default)
     {

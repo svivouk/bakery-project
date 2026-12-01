@@ -23,7 +23,7 @@ public sealed class CorrelationIdMiddleware(RequestDelegate next, ILogger<Correl
         var id = value.ToString();
         context.Response.OnStarting(() =>
         {
-            context.Response.Headers[HeaderName] = id;     // перезаписує заголовок від downstream
+            context.Response.Headers[HeaderName] = id;     
             return Task.CompletedTask;
         });
         Activity.Current?.SetTag("correlation_id", id);

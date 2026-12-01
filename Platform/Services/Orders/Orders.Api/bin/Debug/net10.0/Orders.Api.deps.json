@@ -1865,6 +1865,7 @@
           "AspNetCore.HealthChecks.Uris": "9.0.0",
           "Aspire.StackExchange.Redis.DistributedCaching": "13.6.4",
           "Google.Protobuf": "3.36.2",
+          "Grpc.AspNetCore.HealthChecks": "2.85.0",
           "Grpc.HealthCheck": "2.85.0",
           "Grpc.Net.ClientFactory": "2.85.0",
           "Microsoft.AspNetCore.OpenApi": "10.0.14",

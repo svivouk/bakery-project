@@ -247,4 +247,4 @@ C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Catalog\Catlog.API\obj\Debug\net10.0\Catalog.API.pdb
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Catalog\Catlog.API\obj\Debug\net10.0\Catalog.API.genruntimeconfig.cache
 C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Catalog\Catlog.API\obj\Debug\net10.0\ref\Catalog.API.dll
-C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Catalog\Catlog.API\obj\Debug\net10.0\compressed\nblceqmrti-{0}-yvc6hptcse-yvc6hptcse.gz
+C:\Users\krnkr\OneDrive\Рабочий стол\bakery-project\Platform\Services\Catalog\Catlog.API\obj\Debug\net10.0\compressed\nblceqmrti-{0}-h5ml0fkq3k-h5ml0fkq3k.gz

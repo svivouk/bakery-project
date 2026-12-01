@@ -1,7 +1,6 @@
 using Grpc.Core;
 using Grpc.Health.V1;
 using Microsoft.Extensions.Diagnostics.HealthChecks;
-using Platform.Aggregator.Clients;
 using Platform.Aggregator.GrpcClients;
 using Platform.Aggregator.Health;
 using Platform.Aggregator.Services;
@@ -10,8 +9,9 @@ using System.Text.Json.Serialization;
 var builder = WebApplication.CreateBuilder(args);
 
 builder.AddServiceDefaults();
-builder.AddGatewayJwtAuthentication();
+builder.AddGatewayKeycloakAuthentication(); 
 builder.AddBearerTokenForwarding();
+builder.Services.AddAuthorization();
 
 
 builder.Services.AddProblemDetails();
@@ -36,11 +36,20 @@ foreach (var name in new[] { "catalog-api", "orders-api", "reviews-api" })
 
 builder.Services.AddHealthChecks()
     .AddTypeActivatedCheck<GrpcServiceHealthCheck>("catalog-api",
-        failureStatus: HealthStatus.Unhealthy, tags: ["grpc", "downstream", "ready"], args: ["catalog-api"])
-    .AddTypeActivatedCheck<GrpcServiceHealthCheck>("orders-api",
-        failureStatus: HealthStatus.Unhealthy, tags: ["grpc", "downstream", "ready"], args: ["orders-api"])
+        failureStatus: HealthStatus.Unhealthy, 
+        tags: ["grpc", "downstream", "ready"], 
+        args: ["catalog-api"],
+        timeout: TimeSpan.FromSeconds(3))
+     .AddTypeActivatedCheck<GrpcServiceHealthCheck>("orders-api",
+        failureStatus: HealthStatus.Unhealthy,
+        tags: ["grpc", "downstream", "ready"],
+        args: ["orders-api"],
+        timeout: TimeSpan.FromSeconds(3))
     .AddTypeActivatedCheck<GrpcServiceHealthCheck>("reviews-api",
-        failureStatus: HealthStatus.Degraded, tags: ["grpc", "downstream"], args: ["reviews-api"]);
+        failureStatus: HealthStatus.Degraded, 
+        tags: ["grpc", "downstream"], 
+        args: ["reviews-api"],
+        timeout: TimeSpan.FromSeconds(3));
 
 var app = builder.Build();
 app.UseAuthentication();
@@ -68,7 +77,6 @@ app.MapGet("/api/aggregator/orders/{id:guid}/full",
             return Results.Problem(statusCode: 503, title: "orders-api недоступний");
         }
     });
-
 if (app.Environment.IsDevelopment())
 {
     app.MapDelete("/api/aggregator/orders/{id:guid}/cache",
@@ -78,7 +86,6 @@ if (app.Environment.IsDevelopment())
             return Results.NoContent();
         });
 }
-
 app.MapDefaultEndpoints();
 app.MapGrpcCheckEndpoints();
 app.Run();

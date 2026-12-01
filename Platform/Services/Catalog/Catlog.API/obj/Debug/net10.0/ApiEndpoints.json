@@ -342,6 +342,32 @@
   },
   {
     "ContainingType": "Catalog.Api.Controllers.ProductsController",
+    "Method": "Publish",
+    "RelativePath": "api/products/{id}/publish",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Catalog.Bll.Dto.ProductDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Catalog.Api.Controllers.ProductsController",
     "Method": "AddVariant",
     "RelativePath": "api/products/{id}/variants",
     "HttpMethod": "POST",

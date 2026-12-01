@@ -105,6 +105,45 @@
           }
         }
       },
+      "Grpc.AspNetCore.HealthChecks/2.85.0": {
+        "type": "package",
+        "dependencies": {
+          "Grpc.AspNetCore.Server": "2.85.0",
+          "Grpc.HealthCheck": "2.85.0"
+        },
+        "compile": {
+          "lib/net10.0/Grpc.AspNetCore.HealthChecks.dll": {
+            "related": ".pdb;.xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/Grpc.AspNetCore.HealthChecks.dll": {
+            "related": ".pdb;.xml"
+          }
+        },
+        "frameworkReferences": [
+          "Microsoft.AspNetCore.App"
+        ]
+      },
+      "Grpc.AspNetCore.Server/2.85.0": {
+        "type": "package",
+        "dependencies": {
+          "Grpc.Net.Common": "2.85.0"
+        },
+        "compile": {
+          "lib/net10.0/Grpc.AspNetCore.Server.dll": {
+            "related": ".pdb;.xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/Grpc.AspNetCore.Server.dll": {
+            "related": ".pdb;.xml"
+          }
+        },
+        "frameworkReferences": [
+          "Microsoft.AspNetCore.App"
+        ]
+      },
       "Grpc.Core.Api/2.85.0": {
         "type": "package",
         "compile": {
@@ -1264,6 +1303,49 @@
         "lib/netstandard2.0/Google.Protobuf.dll",
         "lib/netstandard2.0/Google.Protobuf.pdb",
         "lib/netstandard2.0/Google.Protobuf.xml"
+      ]
+    },
+    "Grpc.AspNetCore.HealthChecks/2.85.0": {
+      "sha512": "MKnaKAEf1JHf3QjT4r3SSmn1TUeu+2PrLEit2SuToeehPJ9vO2VOAF2PzFxXUD7/AzOu0C02mBuLFmtEUHlc/A==",
+      "type": "package",
+      "path": "grpc.aspnetcore.healthchecks/2.85.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "grpc.aspnetcore.healthchecks.2.85.0.nupkg.sha512",
+        "grpc.aspnetcore.healthchecks.nuspec",
+        "lib/net10.0/Grpc.AspNetCore.HealthChecks.dll",
+        "lib/net10.0/Grpc.AspNetCore.HealthChecks.pdb",
+        "lib/net10.0/Grpc.AspNetCore.HealthChecks.xml",
+        "lib/net8.0/Grpc.AspNetCore.HealthChecks.dll",
+        "lib/net8.0/Grpc.AspNetCore.HealthChecks.pdb",
+        "lib/net8.0/Grpc.AspNetCore.HealthChecks.xml",
+        "lib/net9.0/Grpc.AspNetCore.HealthChecks.dll",
+        "lib/net9.0/Grpc.AspNetCore.HealthChecks.pdb",
+        "lib/net9.0/Grpc.AspNetCore.HealthChecks.xml",
+        "packageIcon.png"
+      ]
+    },
+    "Grpc.AspNetCore.Server/2.85.0": {
+      "sha512": "0ECGrMKizFFYCqgHP7SMcOmC0z3eCIRekExrgp9rPj6Lner+0ZyCTjiArJ6h5vfBV7W13D1ypPY2uwyTkBbnMg==",
+      "type": "package",
+      "path": "grpc.aspnetcore.server/2.85.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "grpc.aspnetcore.server.2.85.0.nupkg.sha512",
+        "grpc.aspnetcore.server.nuspec",
+        "lib/net10.0/Grpc.AspNetCore.Server.dll",
+        "lib/net10.0/Grpc.AspNetCore.Server.pdb",
+        "lib/net10.0/Grpc.AspNetCore.Server.xml",
+        "lib/net8.0/Grpc.AspNetCore.Server.dll",
+        "lib/net8.0/Grpc.AspNetCore.Server.pdb",
+        "lib/net8.0/Grpc.AspNetCore.Server.xml",
+        "lib/net9.0/Grpc.AspNetCore.Server.dll",
+        "lib/net9.0/Grpc.AspNetCore.Server.pdb",
+        "lib/net9.0/Grpc.AspNetCore.Server.xml",
+        "packageIcon.png"
       ]
     },
     "Grpc.Core.Api/2.85.0": {
@@ -2884,6 +2966,7 @@
       "AspNetCore.HealthChecks.Uris >= 9.0.0",
       "Aspire.StackExchange.Redis.DistributedCaching >= 13.6.4",
       "Google.Protobuf >= 3.36.2",
+      "Grpc.AspNetCore.HealthChecks >= 2.85.0",
       "Grpc.HealthCheck >= 2.85.0",
       "Grpc.Net.ClientFactory >= 2.85.0",
       "Grpc.Tools >= 2.85.0",
@@ -2963,6 +3046,10 @@
           "Google.Protobuf": {
             "target": "Package",
             "version": "[3.36.2, )"
+          },
+          "Grpc.AspNetCore.HealthChecks": {
+            "target": "Package",
+            "version": "[2.85.0, )"
           },
           "Grpc.HealthCheck": {
             "target": "Package",
