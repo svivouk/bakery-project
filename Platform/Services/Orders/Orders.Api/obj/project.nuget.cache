@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "Exn52SfLxJQ=",
+  "dgSpecHash": "nwTHzBYJdsw=",
   "success": true,
   "projectFilePath": "C:\\dev\\bakery-project\\Platform\\Services\\Orders\\Orders.Api\\Orders.Api.csproj",
   "expectedPackageFiles": [
@@ -128,8 +128,7 @@
     "C:\\Users\\krnkr\\.nuget\\packages\\system.io.hashing\\10.0.12\\system.io.hashing.10.0.12.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\system.security.cryptography.pkcs\\9.0.21\\system.security.cryptography.pkcs.9.0.21.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\system.security.cryptography.protecteddata\\9.0.21\\system.security.cryptography.protecteddata.9.0.21.nupkg.sha512",
-    "C:\\Users\\krnkr\\.nuget\\packages\\zstdsharp.port\\0.7.3\\zstdsharp.port.0.7.3.nupkg.sha512",
-    "C:\\Users\\krnkr\\.nuget\\packages\\microsoft.netcore.app.host.linux-x64\\10.0.15\\microsoft.netcore.app.host.linux-x64.10.0.15.nupkg.sha512"
+    "C:\\Users\\krnkr\\.nuget\\packages\\zstdsharp.port\\0.7.3\\zstdsharp.port.0.7.3.nupkg.sha512"
   ],
   "logs": [
     {
@@ -153,8 +152,7 @@
       "filePath": "C:\\dev\\bakery-project\\Platform\\Services\\Orders\\Orders.Api\\Orders.Api.csproj",
       "libraryId": "AutoMapper",
       "targetGraphs": [
-        "net10.0",
-        "net10.0/linux-x64"
+        "net10.0"
       ]
     },
     {
@@ -166,8 +164,7 @@
       "filePath": "C:\\dev\\bakery-project\\Platform\\Services\\Orders\\Orders.Api\\Orders.Api.csproj",
       "libraryId": "AutoMapper",
       "targetGraphs": [
-        "net10.0",
-        "net10.0/linux-x64"
+        "net10.0"
       ]
     },
     {
@@ -179,8 +176,7 @@
       "filePath": "C:\\dev\\bakery-project\\Platform\\Services\\Orders\\Orders.Api\\Orders.Api.csproj",
       "libraryId": "SharpCompress",
       "targetGraphs": [
-        "net10.0",
-        "net10.0/linux-x64"
+        "net10.0"
       ]
     },
     {
@@ -192,8 +188,7 @@
       "filePath": "C:\\dev\\bakery-project\\Platform\\Services\\Orders\\Orders.Api\\Orders.Api.csproj",
       "libraryId": "Snappier",
       "targetGraphs": [
-        "net10.0",
-        "net10.0/linux-x64"
+        "net10.0"
       ]
     }
   ]

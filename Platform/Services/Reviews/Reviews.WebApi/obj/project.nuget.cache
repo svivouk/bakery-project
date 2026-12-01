@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "536ruQdEa2g=",
+  "dgSpecHash": "I6Cuz6PtEr0=",
   "success": true,
   "projectFilePath": "C:\\dev\\bakery-project\\Platform\\Services\\Reviews\\Reviews.WebApi\\Reviews.WebApi.csproj",
   "expectedPackageFiles": [
@@ -124,8 +124,7 @@
     "C:\\Users\\krnkr\\.nuget\\packages\\system.io.pipelines\\11.0.0\\system.io.pipelines.11.0.0.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\system.text.encodings.web\\11.0.0\\system.text.encodings.web.11.0.0.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\system.text.json\\11.0.0\\system.text.json.11.0.0.nupkg.sha512",
-    "C:\\Users\\krnkr\\.nuget\\packages\\zstdsharp.port\\0.7.3\\zstdsharp.port.0.7.3.nupkg.sha512",
-    "C:\\Users\\krnkr\\.nuget\\packages\\microsoft.netcore.app.host.linux-x64\\10.0.15\\microsoft.netcore.app.host.linux-x64.10.0.15.nupkg.sha512"
+    "C:\\Users\\krnkr\\.nuget\\packages\\zstdsharp.port\\0.7.3\\zstdsharp.port.0.7.3.nupkg.sha512"
   ],
   "logs": [
     {

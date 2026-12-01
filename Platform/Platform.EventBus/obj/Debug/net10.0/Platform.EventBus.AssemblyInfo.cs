@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Platform.EventBus")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+709d9de1a239b049e7512c625c736f1eff5b7042")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b9d1a6ac49e9258adb8521c74e9e0fdd4388ee49")]
 [assembly: System.Reflection.AssemblyProductAttribute("Platform.EventBus")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Platform.EventBus")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "TLsO7YA32aU=",
+  "dgSpecHash": "lCRNyw+3/aE=",
   "success": true,
   "projectFilePath": "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catlog.BLL\\Catalog.BLL.csproj",
   "expectedPackageFiles": [
@@ -63,8 +63,7 @@
       "filePath": "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catlog.BLL\\Catalog.BLL.csproj",
       "libraryId": "AutoMapper",
       "targetGraphs": [
-        "net10.0",
-        "net10.0/linux-x64"
+        "net10.0"
       ]
     },
     {
@@ -76,8 +75,7 @@
       "filePath": "C:\\dev\\bakery-project\\Platform\\Services\\Catalog\\Catlog.BLL\\Catalog.BLL.csproj",
       "libraryId": "AutoMapper",
       "targetGraphs": [
-        "net10.0",
-        "net10.0/linux-x64"
+        "net10.0"
       ]
     }
   ]

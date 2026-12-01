@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "/dX+AiN+FGM=",
+  "dgSpecHash": "h6ylj7g6doE=",
   "success": true,
   "projectFilePath": "C:\\dev\\bakery-project\\Platform\\Platform.Aggregator\\Platform.Aggregator.csproj",
   "expectedPackageFiles": [
@@ -75,8 +75,7 @@
     "C:\\Users\\krnkr\\.nuget\\packages\\system.diagnostics.diagnosticsource\\11.0.0\\system.diagnostics.diagnosticsource.11.0.0.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\system.identitymodel.tokens.jwt\\8.19.2\\system.identitymodel.tokens.jwt.8.19.2.nupkg.sha512",
     "C:\\Users\\krnkr\\.nuget\\packages\\system.io.hashing\\10.0.12\\system.io.hashing.10.0.12.nupkg.sha512",
-    "C:\\Users\\krnkr\\.nuget\\packages\\zstdsharp.port\\0.7.3\\zstdsharp.port.0.7.3.nupkg.sha512",
-    "C:\\Users\\krnkr\\.nuget\\packages\\microsoft.netcore.app.host.linux-x64\\10.0.15\\microsoft.netcore.app.host.linux-x64.10.0.15.nupkg.sha512"
+    "C:\\Users\\krnkr\\.nuget\\packages\\zstdsharp.port\\0.7.3\\zstdsharp.port.0.7.3.nupkg.sha512"
   ],
   "logs": [
     {
@@ -88,8 +87,7 @@
       "filePath": "C:\\dev\\bakery-project\\Platform\\Platform.Aggregator\\Platform.Aggregator.csproj",
       "libraryId": "SharpCompress",
       "targetGraphs": [
-        "net10.0",
-        "net10.0/linux-x64"
+        "net10.0"
       ]
     },
     {
@@ -101,8 +99,7 @@
       "filePath": "C:\\dev\\bakery-project\\Platform\\Platform.Aggregator\\Platform.Aggregator.csproj",
       "libraryId": "Snappier",
       "targetGraphs": [
-        "net10.0",
-        "net10.0/linux-x64"
+        "net10.0"
       ]
     }
   ]

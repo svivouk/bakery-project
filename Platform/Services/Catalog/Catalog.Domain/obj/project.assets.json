@@ -15,21 +15,6 @@
           }
         }
       }
-    },
-    "net10.0/linux-x64": {
-      "Dapper/2.1.89": {
-        "type": "package",
-        "compile": {
-          "lib/net10.0/Dapper.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net10.0/Dapper.dll": {
-            "related": ".xml"
-          }
-        }
-      }
     }
   },
   "libraries": {
@@ -409,11 +394,6 @@
           "System.Xml.XPath": "(,4.3.32767]",
           "System.Xml.XPath.XDocument": "(,5.0.32767]"
         }
-      }
-    },
-    "runtimes": {
-      "linux-x64": {
-        "#import": []
       }
     }
   }
