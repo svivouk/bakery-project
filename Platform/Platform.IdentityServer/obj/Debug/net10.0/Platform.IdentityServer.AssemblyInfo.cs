@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Platform.IdentityServer")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3fe95abf4440674cd7ebffaef84ec8871301b95f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+17b25cc72cc6b297efc6bf1720922e464df231c3")]
 [assembly: System.Reflection.AssemblyProductAttribute("Platform.IdentityServer")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Platform.IdentityServer")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
