@@ -1,0 +1,11 @@
+# Окремий ConfigMap для catalog-api (раніше цей Deployment брав gateway-config - це помилка:
+# чужі адреси й налаштування не повинні потрапляти в інший сервіс).
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: catalog-config
+data:
+  ASPNETCORE_ENVIRONMENT: "Production"
+  HTTP_PORTS: "8080"
+  Keycloak__Authority: "http://keycloak-service.bakery:8080/realms/bakery"
+  Keycloak__RequireHttpsMetadata: "false"

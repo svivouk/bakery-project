@@ -12,22 +12,13 @@ using System;
 using System.Reflection;
 
 [assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("87031c82-a757-42ac-99c0-e848bd6171d3")]
-[assembly: System.Reflection.AssemblyMetadata("dcpclipath", "C:\\Users\\krnkr\\.dotnet\\tools\\.store\\aspire.cli\\17.0.0\\aspire.cli.win-x64\\17.0.0\\t" +
-    "ools\\any\\win-x64\\bundle\\dcp\\dcp.exe")]
-[assembly: System.Reflection.AssemblyMetadata("dcpextensionpaths", "C:\\Users\\krnkr\\.dotnet\\tools\\.store\\aspire.cli\\17.0.0\\aspire.cli.win-x64\\17.0.0\\t" +
-    "ools\\any\\win-x64\\bundle\\dcp\\ext\\")]
 [assembly: System.Reflection.AssemblyMetadata("apphostprojectpath", "C:\\dev\\bakery-project\\Platform\\Platform.AppHost")]
 [assembly: System.Reflection.AssemblyMetadata("apphostprojectname", "Platform.AppHost.csproj")]
-[assembly: System.Reflection.AssemblyMetadata("aspiredashboardpath", "C:\\Users\\krnkr\\.dotnet\\tools\\.store\\aspire.cli\\17.0.0\\aspire.cli.win-x64\\17.0.0\\t" +
-    "ools\\any\\win-x64\\bundle\\dashboard\\Aspire.Dashboard.exe")]
-[assembly: System.Reflection.AssemblyMetadata("aspireterminalhostpath", "C:\\Users\\krnkr\\.dotnet\\tools\\.store\\aspire.cli\\17.0.0\\aspire.cli.win-x64\\17.0.0\\t" +
-    "ools\\any\\win-x64\\bundle\\managed\\aspire-managed.exe")]
-[assembly: System.Reflection.AssemblyMetadata("aspireterminalhostinvocationargs", "terminalhost")]
 [assembly: System.Reflection.AssemblyMetadataAttribute("apphostprojectbaseintermediateoutputpath", "C:\\dev\\bakery-project\\Platform\\Platform.AppHost\\obj\\")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("Platform.AppHost")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b9d1a6ac49e9258adb8521c74e9e0fdd4388ee49")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a10c38b8d521e8763f78d91f96a099d9101a72c2")]
 [assembly: System.Reflection.AssemblyProductAttribute("Platform.AppHost")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Platform.AppHost")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
